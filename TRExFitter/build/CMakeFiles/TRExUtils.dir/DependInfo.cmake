@@ -1,0 +1,21 @@
+
+# Consider dependencies only in project.
+set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)
+
+# The set of languages for which implicit dependencies are needed:
+set(CMAKE_DEPENDS_LANGUAGES
+  )
+
+# The set of dependency files which are needed:
+set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/StyleUtils/TRExLabels.C" "CMakeFiles/TRExUtils.dir/StyleUtils/TRExLabels.C.o" "gcc" "CMakeFiles/TRExUtils.dir/StyleUtils/TRExLabels.C.o.d"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/StyleUtils/TRExStyle.C" "CMakeFiles/TRExUtils.dir/StyleUtils/TRExStyle.C.o" "gcc" "CMakeFiles/TRExUtils.dir/StyleUtils/TRExStyle.C.o.d"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/StyleUtils/TRExUtils.C" "CMakeFiles/TRExUtils.dir/StyleUtils/TRExUtils.C.o" "gcc" "CMakeFiles/TRExUtils.dir/StyleUtils/TRExUtils.C.o.d"
+  )
+
+# Targets to which this target links which contain Fortran sources.
+set(CMAKE_Fortran_TARGET_LINKED_INFO_FILES
+  )
+
+# Fortran module output directory.
+set(CMAKE_Fortran_TARGET_MODULE_DIR "")

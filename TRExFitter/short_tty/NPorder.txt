@@ -1,0 +1,8 @@
+lumi 0.017
+Prompt_y_ttbar_norm 0.2
+tty_decay_norm 0.2
+Prompt_Wg_Wjets_norm 0.5
+Wty_norm 0.5
+Prompt_y_others_norm 0.5
+Prompt_y_Zg_Zjets_norm 0.5
+Prompt_tW_norm 0.5

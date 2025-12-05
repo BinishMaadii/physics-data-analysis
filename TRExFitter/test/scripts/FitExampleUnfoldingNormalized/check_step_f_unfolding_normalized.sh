@@ -1,0 +1,2 @@
+#!/bin/bash
+diff -w -I "Version:" FitExampleUnfoldingNormalized/Fits/FitExampleUnfoldingNormalized.txt test/reference/FitExampleUnfoldingNormalized/Fits/FitExampleUnfoldingNormalized.txt && diff -w FitExampleUnfoldingNormalized/Fits/Unfolding_UnfoldedResults.txt test/reference/FitExampleUnfoldingNormalized/Fits/Unfolding_UnfoldedResults.txt && for file in `ls FitExampleUnfoldingNormalized/Fits/*.txt`; do diff -w $file test/reference/$file; done

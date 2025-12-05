@@ -1,0 +1,14 @@
+[ libxRooFit.so ]
+# List of selected classes
+class xRooBrowser
+class xRooFit
+class xRooFit::StoredFitResult
+class xRooHypoSpace
+class xRooNLLVar
+class xRooNode
+class xRooNode::InteractiveObject
+header xRooFit/xRooBrowser.h
+header xRooFit/xRooFit.h
+header xRooFit/xRooHypoSpace.h
+header xRooFit/xRooNLLVar.h
+header xRooFit/xRooNode.h

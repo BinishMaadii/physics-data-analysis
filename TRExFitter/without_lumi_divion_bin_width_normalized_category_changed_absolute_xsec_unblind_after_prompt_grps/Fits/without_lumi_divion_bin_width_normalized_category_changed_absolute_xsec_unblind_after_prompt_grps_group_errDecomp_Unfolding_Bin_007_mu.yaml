@@ -1,0 +1,28 @@
+- Category: Experimental
+  Impact: 0.08397436180956531
+  ImpactUp: 0.08397436180956531
+  ImpactDown: 0.08397436180956531
+- Category: other-background
+  Impact: 0.1160999474406442
+  ImpactUp: 0.1160999474406442
+  ImpactDown: 0.1160999474406442
+- Category: signal-modelling
+  Impact: 0.009192794935176576
+  ImpactUp: 0.009192794935176576
+  ImpactDown: 0.009192794935176576
+- Category: tty-decay-modelling
+  Impact: 0.01732805100120869
+  ImpactUp: 0.01732805100120869
+  ImpactDown: 0.01732805100120869
+- Category: MC stat.
+  Impact: 0.028354996177868037
+  ImpactUp: 0.028354996177868037
+  ImpactDown: -0.028354996177868037
+- Category: Total syst.
+  Impact: 0.14737593384101672
+  ImpactUp: 0.14737593384101672
+  ImpactDown: -0.14737593384101672
+- Category: Stat unc.
+  Impact: 0.04081056019730596
+  ImpactUp: 0.04081056019730596
+  ImpactDown: -0.04081056019730596

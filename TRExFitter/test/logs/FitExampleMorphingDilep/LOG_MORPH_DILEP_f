@@ -1,0 +1,166 @@
+[1mxRooFit -- Create/Explore/Modify Workspaces -- Development ongoing[0m 
+                xRooFit : http://gitlab.cern.ch/will/xroofit
+                Version: 976b336 [2024-12-10 12:03:20 +0000]
+                    No rights reserved, feel free to use and modify it ;)
+
+
+[1;32m=== INFO::ConfigReader::ConfigReader: Started reading the config[0m
+[1;32m=== INFO::ConfigParser::ReadFile: Reading config file: test/configs/FitExampleMorphingDilep.config[0m
+[1;32m=== INFO::trex-fitter::FitExample: Successfully read config file.[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Job name: FitExampleMorphingDilep[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following regions:[0m
+[1;32m=== INFO::Region::Print:     Region: SR_emu[0m
+[1;32m=== INFO::Region::Print:     Region: CR_ll[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following samples:[0m
+[1;32m=== INFO::Sample::Print::      Nom_emu[0m
+[1;32m=== INFO::Sample::Print::      Nom_mbb[0m
+[1;32m=== INFO::Sample::Print::      PseudoData[0m
+[1;32m=== INFO::Sample::Print::      PseudoData[0m
+[1;32m=== INFO::Sample::Print::      Bkg_SR[0m
+[1;32m=== INFO::Sample::Print::      Bkg_CR[0m
+[1;32m=== INFO::Sample::Print::      Signal_0p7[0m
+[1;32m=== INFO::Sample::Print::      Signal_1p0[0m
+[1;32m=== INFO::Sample::Print::      Signal_1p5[0m
+[1;32m=== INFO::Sample::Print::      Signal_2p0[0m
+[1;32m=== INFO::Sample::Print::      Control_mbb[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following systematics:[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  bTagSF_B_0[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  CategoryReduction_JET_JER_EffectiveNP_2[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+Fitting...
+[1;32m=== INFO::TRExFit::Fit: [0m
+[1;32m=== INFO::TRExFit::Fit: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::Fit: Performing nominal fit...[0m
+[1;32m=== INFO::FittingTool::SetNLLOffset: Likelihood offset set to: initial[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: topWidth[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 1.320000[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:  ---> Setting ttbarXsec to 1.000000[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: Fit try no.1[0m
+[1;32m=== INFO::FittingTool::FitPDF: ======================[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+Minuit2Minimizer: Minimize with max-calls 18000 convergence for edm < 0.01 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = 430.368153860797349
+Edm   = 4.02664375108561376e-07
+Nfcn  = 997
+alpha_bTagSF_B_0	  = 5.07355e-05	 +/-  0.198109	(limited)
+gamma_shape_stat_Bkg_CR_CR_ll_bin_0	  = 1	 +/-  0.0461159	(limited)
+gamma_shape_stat_Bkg_CR_CR_ll_bin_1	  = 1	 +/-  0.0504487	(limited)
+gamma_shape_stat_Bkg_CR_CR_ll_bin_10	  = 1	 +/-  0.0390959	(limited)
+gamma_shape_stat_Bkg_CR_CR_ll_bin_11	  = 1	 +/-  0.0332591	(limited)
+gamma_shape_stat_Bkg_CR_CR_ll_bin_12	  = 1	 +/-  0.0393762	(limited)
+gamma_shape_stat_Bkg_CR_CR_ll_bin_13	  = 1	 +/-  0.0360095	(limited)
+gamma_shape_stat_Bkg_CR_CR_ll_bin_14	  = 1	 +/-  0.0487328	(limited)
+gamma_shape_stat_Bkg_CR_CR_ll_bin_15	  = 1	 +/-  0.0448693	(limited)
+gamma_shape_stat_Bkg_CR_CR_ll_bin_16	  = 1	 +/-  0.0546309	(limited)
+gamma_shape_stat_Bkg_CR_CR_ll_bin_17	  = 1	 +/-  0.0503626	(limited)
+gamma_shape_stat_Bkg_CR_CR_ll_bin_18	  = 1	 +/-  0.0656821	(limited)
+gamma_shape_stat_Bkg_CR_CR_ll_bin_2	  = 1	 +/-  0.031695	(limited)
+gamma_shape_stat_Bkg_CR_CR_ll_bin_4	  = 1	 +/-  0.0401727	(limited)
+gamma_shape_stat_Bkg_CR_CR_ll_bin_6	  = 1	 +/-  0.0331127	(limited)
+gamma_shape_stat_Bkg_CR_CR_ll_bin_7	  = 1	 +/-  0.0375084	(limited)
+gamma_shape_stat_Bkg_CR_CR_ll_bin_9	  = 1	 +/-  0.0526305	(limited)
+gamma_shape_stat_Bkg_SR_SR_emu_bin_0	  = 0.999983	 +/-  0.203213	(limited)
+gamma_shape_stat_Bkg_SR_SR_emu_bin_1	  = 1.00001	 +/-  0.0780627	(limited)
+gamma_shape_stat_Bkg_SR_SR_emu_bin_10	  = 1	 +/-  0.0358397	(limited)
+gamma_shape_stat_Bkg_SR_SR_emu_bin_11	  = 1	 +/-  0.0335973	(limited)
+gamma_shape_stat_Bkg_SR_SR_emu_bin_12	  = 1	 +/-  0.0353308	(limited)
+gamma_shape_stat_Bkg_SR_SR_emu_bin_14	  = 0.999998	 +/-  0.0338485	(limited)
+gamma_shape_stat_Bkg_SR_SR_emu_bin_15	  = 0.999997	 +/-  0.0299824	(limited)
+gamma_shape_stat_Bkg_SR_SR_emu_bin_17	  = 0.999998	 +/-  0.0308245	(limited)
+gamma_shape_stat_Bkg_SR_SR_emu_bin_18	  = 1	 +/-  0.0306181	(limited)
+gamma_shape_stat_Bkg_SR_SR_emu_bin_2	  = 1	 +/-  0.0617386	(limited)
+gamma_shape_stat_Bkg_SR_SR_emu_bin_3	  = 1	 +/-  0.0480418	(limited)
+gamma_shape_stat_Bkg_SR_SR_emu_bin_4	  = 1	 +/-  0.0513419	(limited)
+gamma_shape_stat_Bkg_SR_SR_emu_bin_5	  = 1	 +/-  0.0532301	(limited)
+gamma_shape_stat_Bkg_SR_SR_emu_bin_6	  = 0.999998	 +/-  0.0381962	(limited)
+gamma_shape_stat_Bkg_SR_SR_emu_bin_7	  = 1.00001	 +/-  0.0381431	(limited)
+gamma_shape_stat_Bkg_SR_SR_emu_bin_8	  = 1	 +/-  0.0346751	(limited)
+gamma_shape_stat_Bkg_SR_SR_emu_bin_9	  = 1	 +/-  0.0412013	(limited)
+topWidth	  = 1.32175	 +/-  0.209921	(limited)
+ttbarXsec	  = 1	 +/-  0.0046933	(limited)
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS LOWER error for parameter #34 : topWidth using max-calls 18000, tolerance 0.01
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS UPPER error for parameter #34 : topWidth using max-calls 18000, tolerance 0.01
+Minos: Lower error for parameter topWidth  :  -0.213645
+Minos: Upper error for parameter topWidth  :  0.214824
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF:          FIT FINALIZED SUCCESSFULLY : [0m
+[1;32m=== INFO::FittingTool::FitPDF:             - minuit status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - hess status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - Edm = 0.000000[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - minos status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF:   Final value of the NLL = 349330.591610[0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit: -----------------------     ERROR DECOMPOSITION    -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit:   POI :  +/-tot.err  (+/-stat  +/-syst)[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit:   topWidth :  +/-0.209919  (+/-0.209471  +/-0.0137138)[0m
+[1;32m=== INFO::TRExFit::PerformFit:   Full breakdown will be written to file in the Fits/ folder.[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- GOODNESS OF FIT EVALUATION -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit:   probability = 1.000000[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::FittingTool::ExportErrorDecompositionGroupInTextFile: Producing group uncertainty breakdown for POI: topWidth[0m
+[1;32m=== INFO::FittingTool::ExportErrorDecompositionGroupInTextFile: The txt file will be stored here: FitExampleMorphingDilep/Fits/FitExampleMorphingDilep_group_errDecomp_topWidth.txt[0m
+[1;32m=== INFO::YamlConverter::Write: Writing impact yaml file to: FitExampleMorphingDilep/Fits/FitExampleMorphingDilep_group_errDecomp_topWidth.yaml[0m
+[1;32m=== INFO::YamlConverter::Write: Writing ranking yaml file to: FitExampleMorphingDilep/Ranking_topWidth_Breakdown.yaml[0m
+[1;32m=== INFO::TRExFit::GetLikelihoodScan: Running likelihood scan for the parameter = topWidth[0m
+[1;32m=== INFO::LikelihoodScanManager::SetNLLOffset: Likelihood offset set to: initial[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: topWidth[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 1.320000[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:  ---> Setting ttbarXsec to 1.000000[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: GetLikelihoodScan for NP = topWidth[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 1 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 2 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 3 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 4 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 5 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 6 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 7 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 8 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 9 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 10 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 11 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 12 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 13 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 14 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 15 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 16 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 17 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 18 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 19 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 20 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 21 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 22 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 23 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 24 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 25 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 26 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 27 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 28 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 29 out of 30 points[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 30 out of 30 points[0m
+[1;32m=== INFO::YamlConverter::Write: Writing LikelihoodScan yaml file to: FitExampleMorphingDilep/LHoodPlots/NLLscan_topWidth.yaml[0m
+[1;32m=== INFO::TRExFit::ReadFitResults: ------------------------------------------------------[0m
+[1;32m=== INFO::TRExFit::ReadFitResults: Reading fit results from file [0m
+[1;32m=== INFO::TRExFit::ReadFitResults: ------------------------------------------------------[0m
+[1;32m=== INFO::TRExFit::ReadFitResults: Reading fit results from file [0m
+[1;32m=== INFO::YamlConverter::Write: Writing correlation yaml file to: FitExampleMorphingDilep/CorrelationMatrix.yaml[0m

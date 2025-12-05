@@ -1,0 +1,20 @@
+- Category: experimental
+  Impact: 0.0606765164519164
+  ImpactUp: 0.0606765164519164
+  ImpactDown: 0.0606765164519164
+- Category: lumi
+  Impact: 0.024905121039830988
+  ImpactUp: 0.024905121039830988
+  ImpactDown: 0.024905121039830988
+- Category: MC stat.
+  Impact: 0
+  ImpactUp: 0
+  ImpactDown: -0
+- Category: Total syst.
+  Impact: 0.0655889068573971
+  ImpactUp: 0.0655889068573971
+  ImpactDown: -0.0655889068573971
+- Category: Stat unc.
+  Impact: 0.045181346112927276
+  ImpactUp: 0.045181346112927276
+  ImpactDown: -0.045181346112927276

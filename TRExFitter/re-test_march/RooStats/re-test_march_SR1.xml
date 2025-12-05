@@ -1,0 +1,235 @@
+<!--
+This xml file created automatically on: 
+2025-4-3
+-->
+<!DOCTYPE Channel  SYSTEM 'HistFactorySchema.dtd'>  
+
+  <Channel Name="SR1" InputFile="" >
+
+    <Data HistoName="SR1_Data_regBin" InputFile="re-test_march/Histograms/re-test_march_histos.root" HistoPath="SR1/Data/nominal/"  /> 
+
+    <StatErrorConfig RelErrorThreshold="0" ConstraintType="Poisson" /> 
+
+    <Sample Name="Hfakes"  HistoPath="SR1/Hfakes/nominal/"  HistoName="SR1_Hfakes_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="Hfakes_sys"  High="1.34152"  Low="0.658479"   /> 
+      <HistoSys Name="Hfakes_sys"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Hfakes_Hfakes_sys_Shape_Down_regBin"  HistoPathLow="SR1/Hfakes/Hfakes_sys/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Hfakes_Hfakes_sys_Shape_Up_regBin"  HistoPathHigh="SR1/Hfakes/Hfakes_sys/"   /> 
+    </Sample>
+
+
+    <Sample Name="Efakes"  HistoPath="SR1/Efakes/nominal/"  HistoName="SR1_Efakes_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="Efakes_sys"  High="1.11936"  Low="0.880643"   /> 
+      <HistoSys Name="Efakes_sys"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Efakes_Efakes_sys_Shape_Down_regBin"  HistoPathLow="SR1/Efakes/Efakes_sys/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Efakes_Efakes_sys_Shape_Up_regBin"  HistoPathHigh="SR1/Efakes/Efakes_sys/"   /> 
+    </Sample>
+
+
+    <Sample Name="lep_fakes"  HistoPath="SR1/lep_fakes/nominal/"  HistoName="SR1_lep_fakes_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="lep_fakes_sys"  High="1.21764"  Low="0.782362"   /> 
+      <HistoSys Name="lep_fakes_sys"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_lep_fakes_lep_fakes_sys_Shape_Down_regBin"  HistoPathLow="SR1/lep_fakes/lep_fakes_sys/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_lep_fakes_lep_fakes_sys_Shape_Up_regBin"  HistoPathHigh="SR1/lep_fakes/lep_fakes_sys/"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_Wy"  HistoPath="SR1/Prompt_Wy/nominal/"  HistoName="SR1_Prompt_Wy_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="Prompt_Wy_norm"  High="1.5"  Low="0.5"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_Zy"  HistoPath="SR1/Prompt_Zy/nominal/"  HistoName="SR1_Prompt_Zy_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="Prompt_Zy_norm"  High="1.5"  Low="0.5"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_ty"  HistoPath="SR1/Prompt_ty/nominal/"  HistoName="SR1_Prompt_ty_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="Prompt_ty_norm"  High="1.5"  Low="0.5"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_others"  HistoPath="SR1/Prompt_others/nominal/"  HistoName="SR1_Prompt_others_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="Prompt_others_norm"  High="1.5"  Low="0.5"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_wt"  HistoPath="SR1/Prompt_wt/nominal/"  HistoName="SR1_Prompt_wt_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="Prompt_wt_norm"  High="1.5"  Low="0.5"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_y_ttbar"  HistoPath="SR1/Prompt_y_ttbar/nominal/"  HistoName="SR1_Prompt_y_ttbar_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="ttbar_aMC"  High="0.969013"  Low="1.03099"   /> 
+      <OverallSys Name="ttbar_hdamp_var"  High="1.02837"  Low="0.971631"   /> 
+      <OverallSys Name="ttbar_Herwig7"  High="0.932108"  Low="1.06789"   /> 
+      <OverallSys Name="Prompt_y_ttbar_norm"  High="1.2"  Low="0.8"   /> 
+      <HistoSys Name="ttbar_aMC"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Prompt_y_ttbar_ttbar_aMC_Shape_Down_regBin"  HistoPathLow="SR1/Prompt_y_ttbar/ttbar_aMC/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Prompt_y_ttbar_ttbar_aMC_Shape_Up_regBin"  HistoPathHigh="SR1/Prompt_y_ttbar/ttbar_aMC/"   /> 
+      <HistoSys Name="ttbar_hdamp_var"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Prompt_y_ttbar_ttbar_hdamp_var_Shape_Down_regBin"  HistoPathLow="SR1/Prompt_y_ttbar/ttbar_hdamp_var/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Prompt_y_ttbar_ttbar_hdamp_var_Shape_Up_regBin"  HistoPathHigh="SR1/Prompt_y_ttbar/ttbar_hdamp_var/"   /> 
+      <HistoSys Name="ttbar_Herwig7"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Prompt_y_ttbar_ttbar_Herwig7_Shape_Down_regBin"  HistoPathLow="SR1/Prompt_y_ttbar/ttbar_Herwig7/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Prompt_y_ttbar_ttbar_Herwig7_Shape_Up_regBin"  HistoPathHigh="SR1/Prompt_y_ttbar/ttbar_Herwig7/"   /> 
+    </Sample>
+
+
+    <Sample Name="tty_decay"  HistoPath="SR1/tty_decay/nominal/"  HistoName="SR1_tty_decay_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="tty_decay_norm"  High="1.2"  Low="0.8"   /> 
+    </Sample>
+
+
+    <Sample Name="Wty"  HistoPath="SR1/Wty/nominal/"  HistoName="SR1_Wty_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="Wty_norm"  High="1.5"  Low="0.5"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_1"  HistoPath="SR1/Unfolding_SR1_Truth_bin_1/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_1_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_var3c"  High="0.997935"  Low="1.00206"   /> 
+      <OverallSys Name="tty_mu_R"  High="1.00646"  Low="0.993539"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.990076"  Low="1.00992"   /> 
+      <OverallSys Name="tty_H7"  High="0.9835"  Low="1.0165"   /> 
+      <NormFactor Name="Unfolding_Bin_001_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_1_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_1/tty_var3c/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_1_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_1/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_1_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_1/tty_mu_R/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_1_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_1/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_1_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_1/tty_mu_F/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_1_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_1/tty_mu_F/"   /> 
+      <HistoSys Name="JET_EtaIntercalibration_NonClosure_2018data"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_1_JET_EtaIntercalibration_NonClosure_2018data_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_1/JET_EtaIntercalibration_NonClosure_2018data/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_1_JET_EtaIntercalibration_NonClosure_2018data_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_1/JET_EtaIntercalibration_NonClosure_2018data/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_1_SR1"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_1_stat_Unfolding_SR1_Truth_bin_1_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_1/stat_Unfolding_SR1_Truth_bin_1/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_2"  HistoPath="SR1/Unfolding_SR1_Truth_bin_2/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_2_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_mu_R"  High="1.00558"  Low="0.994419"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.995662"  Low="1.00434"   /> 
+      <OverallSys Name="tty_H7"  High="0.981219"  Low="1.01878"   /> 
+      <NormFactor Name="Unfolding_Bin_002_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_2_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_2/tty_var3c/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_2_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_2/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_2_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_2/tty_mu_R/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_2_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_2/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_2_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_2/tty_mu_F/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_2_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_2/tty_mu_F/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_2_SR1"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_2_stat_Unfolding_SR1_Truth_bin_2_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_2/stat_Unfolding_SR1_Truth_bin_2/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_3"  HistoPath="SR1/Unfolding_SR1_Truth_bin_3/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_3_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_var3c"  High="0.990247"  Low="1.00975"   /> 
+      <OverallSys Name="tty_mu_R"  High="1.00356"  Low="0.996439"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.996803"  Low="1.0032"   /> 
+      <OverallSys Name="tty_H7"  High="0.978471"  Low="1.02153"   /> 
+      <NormFactor Name="Unfolding_Bin_003_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_3_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_3/tty_var3c/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_3_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_3/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_3_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_3/tty_mu_R/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_3_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_3/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_3_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_3/tty_mu_F/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_3_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_3/tty_mu_F/"   /> 
+      <HistoSys Name="tty_H7"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_3_tty_H7_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_3/tty_H7/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_3_tty_H7_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_3/tty_H7/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_3_SR1"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_3_stat_Unfolding_SR1_Truth_bin_3_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_3/stat_Unfolding_SR1_Truth_bin_3/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_4"  HistoPath="SR1/Unfolding_SR1_Truth_bin_4/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_4_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_var3c"  High="0.992911"  Low="1.00709"   /> 
+      <OverallSys Name="tty_mu_R"  High="1.00826"  Low="0.991738"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.995421"  Low="1.00458"   /> 
+      <OverallSys Name="tty_H7"  High="0.984114"  Low="1.01589"   /> 
+      <OverallSys Name="JET_EtaIntercalibration_NonClosure_2018data"  High="1.00105"  Low="0.99895"   /> 
+      <NormFactor Name="Unfolding_Bin_004_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_4_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_4/tty_var3c/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_4_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_4/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_4_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_4/tty_mu_R/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_4_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_4/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_4_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_4/tty_mu_F/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_4_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_4/tty_mu_F/"   /> 
+      <HistoSys Name="tty_H7"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_4_tty_H7_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_4/tty_H7/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_4_tty_H7_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_4/tty_H7/"   /> 
+      <HistoSys Name="JET_EtaIntercalibration_NonClosure_2018data"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_4_JET_EtaIntercalibration_NonClosure_2018data_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_4/JET_EtaIntercalibration_NonClosure_2018data/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_4_JET_EtaIntercalibration_NonClosure_2018data_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_4/JET_EtaIntercalibration_NonClosure_2018data/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_4_SR1"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_4_stat_Unfolding_SR1_Truth_bin_4_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_4/stat_Unfolding_SR1_Truth_bin_4/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_5"  HistoPath="SR1/Unfolding_SR1_Truth_bin_5/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_5_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_var3c"  High="0.994457"  Low="1.00554"   /> 
+      <OverallSys Name="tty_mu_R"  High="1.00726"  Low="0.992742"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.997128"  Low="1.00287"   /> 
+      <OverallSys Name="tty_H7"  High="0.983625"  Low="1.01637"   /> 
+      <NormFactor Name="Unfolding_Bin_005_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_5_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_5/tty_var3c/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_5_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_5/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_5_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_5/tty_mu_R/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_5_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_5/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_5_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_5/tty_mu_F/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_5_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_5/tty_mu_F/"   /> 
+      <HistoSys Name="JET_EtaIntercalibration_NonClosure_2018data"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_5_JET_EtaIntercalibration_NonClosure_2018data_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_5/JET_EtaIntercalibration_NonClosure_2018data/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_5_JET_EtaIntercalibration_NonClosure_2018data_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_5/JET_EtaIntercalibration_NonClosure_2018data/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_5_SR1"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_5_stat_Unfolding_SR1_Truth_bin_5_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_5/stat_Unfolding_SR1_Truth_bin_5/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_6"  HistoPath="SR1/Unfolding_SR1_Truth_bin_6/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_6_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_var3c"  High="1.01112"  Low="0.988878"   /> 
+      <OverallSys Name="tty_mu_R"  High="1.00759"  Low="0.992413"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.996109"  Low="1.00389"   /> 
+      <OverallSys Name="tty_H7"  High="0.974374"  Low="1.02563"   /> 
+      <NormFactor Name="Unfolding_Bin_006_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_6_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_6/tty_var3c/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_6_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_6/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_6_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_6/tty_mu_R/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_6_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_6/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_6_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_6/tty_mu_F/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_6_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_6/tty_mu_F/"   /> 
+      <HistoSys Name="tty_H7"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_6_tty_H7_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_6/tty_H7/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_6_tty_H7_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_6/tty_H7/"   /> 
+      <HistoSys Name="JET_EtaIntercalibration_NonClosure_2018data"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_6_JET_EtaIntercalibration_NonClosure_2018data_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_6/JET_EtaIntercalibration_NonClosure_2018data/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_6_JET_EtaIntercalibration_NonClosure_2018data_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_6/JET_EtaIntercalibration_NonClosure_2018data/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_6_SR1"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_6_stat_Unfolding_SR1_Truth_bin_6_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_6/stat_Unfolding_SR1_Truth_bin_6/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_7"  HistoPath="SR1/Unfolding_SR1_Truth_bin_7/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_7_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_var3c"  High="1.00173"  Low="0.998272"   /> 
+      <OverallSys Name="tty_mu_R"  High="1.00735"  Low="0.992648"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.991573"  Low="1.00843"   /> 
+      <OverallSys Name="tty_H7"  High="0.981659"  Low="1.01834"   /> 
+      <OverallSys Name="JET_EtaIntercalibration_NonClosure_2018data"  High="1.00121"  Low="0.998787"   /> 
+      <NormFactor Name="Unfolding_Bin_007_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_7_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_7/tty_var3c/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_7_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_7/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_7_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_7/tty_mu_R/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_7_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_7/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_7_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_7/tty_mu_F/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_7_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_7/tty_mu_F/"   /> 
+      <HistoSys Name="tty_H7"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_7_tty_H7_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_7/tty_H7/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_7_tty_H7_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_7/tty_H7/"   /> 
+      <HistoSys Name="JET_EtaIntercalibration_NonClosure_2018data"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_7_JET_EtaIntercalibration_NonClosure_2018data_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_7/JET_EtaIntercalibration_NonClosure_2018data/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_7_JET_EtaIntercalibration_NonClosure_2018data_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_7/JET_EtaIntercalibration_NonClosure_2018data/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_7_SR1"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_7_stat_Unfolding_SR1_Truth_bin_7_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_7/stat_Unfolding_SR1_Truth_bin_7/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_8"  HistoPath="SR1/Unfolding_SR1_Truth_bin_8/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_8_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_var3c"  High="0.987413"  Low="1.01259"   /> 
+      <OverallSys Name="tty_mu_R"  High="1.0111"  Low="0.988899"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.990848"  Low="1.00915"   /> 
+      <OverallSys Name="tty_H7"  High="0.987779"  Low="1.01222"   /> 
+      <NormFactor Name="Unfolding_Bin_008_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_8_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_8/tty_var3c/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_8_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_8/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_8_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_8/tty_mu_R/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_8_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_8/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_8_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_8/tty_mu_F/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_8_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_8/tty_mu_F/"   /> 
+      <HistoSys Name="tty_H7"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_8_tty_H7_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_8/tty_H7/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_8_tty_H7_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_8/tty_H7/"   /> 
+      <HistoSys Name="JET_EtaIntercalibration_NonClosure_2018data"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_8_JET_EtaIntercalibration_NonClosure_2018data_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_8/JET_EtaIntercalibration_NonClosure_2018data/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_8_JET_EtaIntercalibration_NonClosure_2018data_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_8/JET_EtaIntercalibration_NonClosure_2018data/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_8_SR1"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_8_stat_Unfolding_SR1_Truth_bin_8_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_8/stat_Unfolding_SR1_Truth_bin_8/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_9"  HistoPath="SR1/Unfolding_SR1_Truth_bin_9/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_9_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_var3c"  High="0.991986"  Low="1.00801"   /> 
+      <OverallSys Name="tty_mu_R"  High="1.01112"  Low="0.988881"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.98865"  Low="1.01135"   /> 
+      <OverallSys Name="tty_H7"  High="0.991306"  Low="1.00869"   /> 
+      <NormFactor Name="Unfolding_Bin_009_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_9_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_9/tty_var3c/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_9_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_9/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_9_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_9/tty_mu_R/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_9_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_9/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_9_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_9/tty_mu_F/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_9_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_9/tty_mu_F/"   /> 
+      <HistoSys Name="tty_H7"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_9_tty_H7_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_9/tty_H7/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_9_tty_H7_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_9/tty_H7/"   /> 
+      <HistoSys Name="JET_EtaIntercalibration_NonClosure_2018data"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_9_JET_EtaIntercalibration_NonClosure_2018data_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_9/JET_EtaIntercalibration_NonClosure_2018data/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_9_JET_EtaIntercalibration_NonClosure_2018data_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_9/JET_EtaIntercalibration_NonClosure_2018data/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_9_SR1"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_9_stat_Unfolding_SR1_Truth_bin_9_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_9/stat_Unfolding_SR1_Truth_bin_9/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_10"  HistoPath="SR1/Unfolding_SR1_Truth_bin_10/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_10_regBin"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_var3c"  High="0.996554"  Low="1.00345"   /> 
+      <OverallSys Name="tty_mu_R"  High="1.00702"  Low="0.992978"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.982729"  Low="1.01727"   /> 
+      <OverallSys Name="tty_H7"  High="1.0101"  Low="0.989904"   /> 
+      <NormFactor Name="Unfolding_Bin_010_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_10_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_10/tty_var3c/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_10_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_10/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_10_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_10/tty_mu_R/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_10_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_10/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_10_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_10/tty_mu_F/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_10_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_10/tty_mu_F/"   /> 
+      <HistoSys Name="tty_H7"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_10_tty_H7_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_10/tty_H7/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_10_tty_H7_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_10/tty_H7/"   /> 
+      <HistoSys Name="JET_EtaIntercalibration_NonClosure_2018data"  HistoFileLow="re-test_march/Histograms/re-test_march_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_10_JET_EtaIntercalibration_NonClosure_2018data_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_10/JET_EtaIntercalibration_NonClosure_2018data/"  HistoFileHigh="re-test_march/Histograms/re-test_march_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_10_JET_EtaIntercalibration_NonClosure_2018data_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_10/JET_EtaIntercalibration_NonClosure_2018data/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_10_SR1"  InputFile="re-test_march/Histograms/re-test_march_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_10_stat_Unfolding_SR1_Truth_bin_10_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_10/stat_Unfolding_SR1_Truth_bin_10/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+
+  </Channel>  

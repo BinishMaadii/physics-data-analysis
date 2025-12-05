@@ -1,0 +1,21 @@
+ |       | Bkg      | t#bar{t}      | t#bar{t}      | t#bar{t}      | t#bar{t} |
+ | gamma_shape_stat_Bkg_SR_SR_emu_bin_0 | 0.00147718 / -0.00147718 |    NA    | 0 / 0 | 0 / 0 |    NA    |
+ | gamma_shape_stat_Bkg_SR_SR_emu_bin_1 | 0.00125822 / -0.00125822 |    NA    | 0 / 0 | 0 / 0 |    NA    |
+ | gamma_shape_stat_Bkg_SR_SR_emu_bin_2 | 0.00169184 / -0.00169184 |    NA    | 0 / 0 | 0 / 0 |    NA    |
+ | gamma_shape_stat_Bkg_SR_SR_emu_bin_3 | 0.00153851 / -0.00153851 |    NA    | 0 / 0 | 0 / 0 |    NA    |
+ | gamma_shape_stat_Bkg_SR_SR_emu_bin_4 | 0.00190993 / -0.00190993 |    NA    | 0 / 0 | 0 / 0 |    NA    |
+ | gamma_shape_stat_Bkg_SR_SR_emu_bin_5 | 0.00244623 / -0.00244623 |    NA    | 0 / 0 | 0 / 0 |    NA    |
+ | gamma_shape_stat_Bkg_SR_SR_emu_bin_6 | 0.00205026 / -0.00205026 |    NA    | 0 / 0 | 0 / 0 |    NA    |
+ | gamma_shape_stat_Bkg_SR_SR_emu_bin_7 | 0.00212562 / -0.00212562 |    NA    | 0 / 0 | 0 / 0 |    NA    |
+ | gamma_shape_stat_Bkg_SR_SR_emu_bin_8 | 0.00236366 / -0.00236366 |    NA    | 0 / 0 | 0 / 0 |    NA    |
+ | gamma_shape_stat_Bkg_SR_SR_emu_bin_9 | 0.00284919 / -0.00284919 |    NA    | 0 / 0 | 0 / 0 |    NA    |
+ | gamma_shape_stat_Bkg_SR_SR_emu_bin_10 | 0.00256157 / -0.00256157 |    NA    | 0 / 0 | 0 / 0 |    NA    |
+ | gamma_shape_stat_Bkg_SR_SR_emu_bin_11 | 0.00227798 / -0.00227798 |    NA    | 0 / 0 | 0 / 0 |    NA    |
+ | gamma_shape_stat_Bkg_SR_SR_emu_bin_12 | 0.00246471 / -0.00246471 |    NA    | 0 / 0 | 0 / 0 |    NA    |
+ | gamma_shape_stat_Bkg_SR_SR_emu_bin_14 | 0.00221683 / -0.00221683 |    NA    | 0 / 0 | 0 / 0 |    NA    |
+ | gamma_shape_stat_Bkg_SR_SR_emu_bin_15 | 0.00177495 / -0.00177495 |    NA    | 0 / 0 | 0 / 0 |    NA    |
+ | gamma_shape_stat_Bkg_SR_SR_emu_bin_17 | 0.00155722 / -0.00155722 |    NA    | 0 / 0 | 0 / 0 |    NA    |
+ | gamma_shape_stat_Bkg_SR_SR_emu_bin_18 | 0.00130742 / -0.00130742 |    NA    | 0 / 0 | 0 / 0 |    NA    |
+ | bTagSF_B_0 | 0 / 0 |    NA    | 0.00446626 / -0.00448281 | 0.00446876 / -0.00448533 |    NA    |
+ | topWidth | 0 / 0 |    NA    | -1 / 1.19855 | 0.440354 / -0.664018 |    NA    |
+ | ttbarXsec | 0 / 0 |    NA    | 0.00469373 / -0.00469373 | 0.00469373 / -0.00469373 |    NA    |

@@ -1,0 +1,703 @@
+[1mxRooFit -- Create/Explore/Modify Workspaces -- Development ongoing[0m 
+                xRooFit : http://gitlab.cern.ch/will/xroofit
+                Version: 976b336 [2024-12-10 12:03:20 +0000]
+                    No rights reserved, feel free to use and modify it ;)
+
+
+[1;32m=== INFO::ConfigReader::ConfigReader: Started reading the config[0m
+[1;32m=== INFO::ConfigParser::ReadFile: Reading config file: test/configs/FitExampleEFT.config[0m
+=== DEBUG::ConfigReader::SetJobPlot: PlotOptionsSummary not specified setting Summary values to 'PlotOptions'
+=== DEBUG::ConfigReader::ReadGeneralOptions: You do not have 'Options' option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadLimitOptions: You do not have Limit option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadSignificanceOptions: You do not have Significance option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::SetRegionNTUP: Have a usual variable in reg SR : 
+=== DEBUG::ConfigReader::SetRegionNTUP: 2*(cos_theta_x>0)+(cos_theta_y>0) and size of corrVar=1
+=== DEBUG::ConfigReader::ReadSampleOptions: Found EFT SM Reference sample singletop_tchan_PowPy8_FS
+=== DEBUG::ConfigReader::ReadSampleOptions:    Created new Sample SM_singletop_tchan_PowPy8_FS_SR_bin0
+=== DEBUG::ConfigReader::ReadSampleOptions:     Adding EFT mu NormFactor: Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin0
+=== DEBUG::ConfigReader::ReadSampleOptions:    Created new Sample SM_singletop_tchan_PowPy8_FS_SR_bin1
+=== DEBUG::ConfigReader::ReadSampleOptions:     Adding EFT mu NormFactor: Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin1
+=== DEBUG::ConfigReader::ReadSampleOptions:    Created new Sample SM_singletop_tchan_PowPy8_FS_SR_bin2
+=== DEBUG::ConfigReader::ReadSampleOptions:     Adding EFT mu NormFactor: Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin2
+=== DEBUG::ConfigReader::ReadSampleOptions:    Created new Sample SM_singletop_tchan_PowPy8_FS_SR_bin3
+=== DEBUG::ConfigReader::ReadSampleOptions:     Adding EFT mu NormFactor: Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin3
+[1;32m=== INFO::trex-fitter::FitExample: Successfully read config file.[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Job name: FitExampleEFT[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following regions:[0m
+[1;32m=== INFO::Region::Print:     Region: SR[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following samples:[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_PowPy8_FS_GHOST[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_PowPy8_FS[0m
+[1;32m=== INFO::Sample::Print::      SM_singletop_tchan_PowPy8_FS_SR_bin0[0m
+[1;32m=== INFO::Sample::Print::      SM_singletop_tchan_PowPy8_FS_SR_bin1[0m
+[1;32m=== INFO::Sample::Print::      SM_singletop_tchan_PowPy8_FS_SR_bin2[0m
+[1;32m=== INFO::Sample::Print::      SM_singletop_tchan_PowPy8_FS_SR_bin3[0m
+[1;32m=== INFO::Sample::Print::      ttbar[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following systematics:[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  JVT[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+Processing EFT inputs...
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new EFT sample: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW+ctW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=-3.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new operator: ctW
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new term: ctW
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new term: ctW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = -3.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW+ctW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=-2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = -2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW+ctW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = 2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW+ctW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=3.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = 3.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: citW+citW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: citW=-1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new operator: citW
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new term: citW
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new term: citW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = -1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: citW+citW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: citW=-1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = -1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: citW + citW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: citW=c_{itW} 
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: citW=1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = 1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: citW + citW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: citW=1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = 1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: singletop_tchan_ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=-3.0,citW=-1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new term: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = -3.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = -1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=-3.0,citW=1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = -3.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = 1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=-2.0,citW=-1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = -2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = -1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=-2.0,citW=-1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = -2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = -1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=-2.0,citW=1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = -2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = 1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=-2.0,citW=1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = -2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = 1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=2.0,citW=-1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = 2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = -1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=2.0,citW=-1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = 2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = -1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=2.0,citW=1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = 2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = 1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=2.0,citW=1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = 2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = 1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=3.0,citW=-1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = 3.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = -1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=3.0,citW=1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = 3.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = 1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: ------------------------------------------------------------------------[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: f(x[]) = [0] + [1]*x[0] + [2]*x[0]*x[0] + [3]*x[1] + [4]*x[1]*x[1] + [5]*x[0]*x[1][0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: [0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: x[0] : ctW[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: x[1] : citW[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: [0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: [0] = 0[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: [1] coefficient for:[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap:       ctW^1[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: [2] coefficient for:[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap:       ctW^2[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: [3] coefficient for:[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap:       citW^1[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: [4] coefficient for:[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap:       citW^2[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: [5] coefficient for:[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap:       ctW^1[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap:       citW^1[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: ------------------------------------------------------------------------[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: ------------------------------------------------------------------------[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameters  : x[0]	x[1]	[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Coefficients: ctW	citW	[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : -3.000000	0.000000	singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : -2.000000	0.000000	singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 2.000000	0.000000	singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 3.000000	0.000000	singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 0.000000	-1.500000	singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 0.000000	-1.000000	singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 0.000000	1.000000	singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 0.000000	1.500000	singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : -3.000000	-1.000000	singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : -3.000000	1.000000	singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : -2.000000	-1.500000	singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : -2.000000	-1.000000	singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : -2.000000	1.000000	singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : -2.000000	1.500000	singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 2.000000	-1.500000	singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 2.000000	-1.000000	singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 2.000000	1.000000	singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 2.000000	1.500000	singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 3.000000	-1.000000	singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 3.000000	1.000000	singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: ------------------------------------------------------------------------[0m
+=== DEBUG::TRExFit::ProcessEFTInputs:  ==== singletop_tchan_PowPy8_FS ====
+=== DEBUG::TRExFit::ProcessEFTInputs:  Trying to open FitExampleEFT/EFT/EFT_Fit_results_singletop_tchan_PowPy8_FS.txt...
+=== DEBUG::TRExFit::ProcessEFTInputs:  Reading EFT fit results from file (FitExampleEFT/EFT/EFT_Fit_results_singletop_tchan_PowPy8_FS.txt not found)
+=== DEBUG::EFTProcessor::ReadEFTFitResults:  Opening file "FitExampleEFT/EFT/EFT_Fit_results_singletop_tchan_PowPy8_FS.txt"
+=== DEBUG::EFTProcessor::ReadEFTFitResults: --------------------
+=== DEBUG::EFTProcessor::ReadEFTFitResults: Reading Norm Factors...
+=== DEBUG::EFTProcessor::ReadEFTFitResults: --------------------
+Fitting...
+[#2] INFO:HistFactory -- full list of observables:
+(obs_x_SR)
+[#2] PROGRESS:HistFactory -- 
+-----------------------------------------
+	Entering combination
+-----------------------------------------
+
+
+RooWorkspace(combined) combined contents
+
+variables
+---------
+(channelCat,nom_alpha_JVT,nom_gamma_stat_SR_bin_0,nom_gamma_stat_SR_bin_1,nom_gamma_stat_SR_bin_2,nom_gamma_stat_SR_bin_3,nominalLumi,obs_x_SR)
+
+named sets
+----------
+ModelConfig_GlobalObservables:(nominalLumi,nom_alpha_JVT,nom_gamma_stat_SR_bin_0,nom_gamma_stat_SR_bin_1,nom_gamma_stat_SR_bin_2,nom_gamma_stat_SR_bin_3)
+ModelConfig_Observables:(obs_x_SR,channelCat)
+globalObservables:(nominalLumi,nom_alpha_JVT,nom_gamma_stat_SR_bin_0,nom_gamma_stat_SR_bin_1,nom_gamma_stat_SR_bin_2,nom_gamma_stat_SR_bin_3)
+observables:(obs_x_SR,channelCat)
+
+[#2] PROGRESS:HistFactory -- 
+-----------------------------------------
+	Importing combined model
+-----------------------------------------
+
+[#2] INFO:HistFactory -- setting Lumi constant
+[#2] PROGRESS:HistFactory -- 
+-----------------------------------------
+	create toy data
+-----------------------------------------
+
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(SR_model_Int[obs_x_SR]) using numeric integrator RooBinIntegrator to calculate Int(obs_x_SR)
+RooDataSet::AsimovData0[obs_x_SR,channelCat,weight:binWeightAsimov] = 4 entries (1318.73 weighted)
+[#2] INFO:HistFactory -- Setting Parameter(s) of Interest as: ctW citW ttbar_NORM 
+
+=== Using the following for ModelConfig ===
+Observables:             RooArgSet:: = (obs_x_SR,channelCat)
+Parameters of Interest:  RooArgSet:: = (ctW,citW,ttbar_NORM)
+Nuisance Parameters:     RooArgSet:: = (alpha_JVT,gamma_stat_SR_bin_0,gamma_stat_SR_bin_1,gamma_stat_SR_bin_2,gamma_stat_SR_bin_3)
+Global Observables:      RooArgSet:: = (nominalLumi,nom_alpha_JVT,nom_gamma_stat_SR_bin_0,nom_gamma_stat_SR_bin_1,nom_gamma_stat_SR_bin_2,nom_gamma_stat_SR_bin_3)
+PDF:                     RooSimultaneous::simPdf[ indexCat=channelCat SR=model_SR ] = 3.755e-06
+
+=== DEBUG::TRExFit::DumpData: Dumping data with the following parameters
+=== DEBUG::TRExFit::DumpData:     * Regions data type 
+=== DEBUG::TRExFit::DumpData:        - Region: SR       DataType: 1
+=== DEBUG::TRExFit::DumpData:     * No NP values injected 
+=== DEBUG::TRExFit::DumpData:     * Injected POI values 
+=== DEBUG::TRExFit::DumpData:        - POI: citW       Value: 0.000000
+=== DEBUG::TRExFit::DumpData:        - POI: ctW       Value: 0.000000
+=== DEBUG::FitUtils::SetBinnedLikelihoodOptimisation: Activating binned likelihood attribute for SR_model
+[#1] INFO:ObjectHandling -- RooWorkspace::import(combined) importing RooRealVar::weightVar
+RooDataSet::combAsimovData0[obs_x_SR,channelCat,weight:weightVar] = 4 entries (1318.73 weighted)
+[1;32m=== INFO::TRExFit::Fit: [0m
+[1;32m=== INFO::TRExFit::Fit: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::Fit: Performing nominal fit...[0m
+[1;32m=== INFO::FittingTool::SetNLLOffset: Likelihood offset set to: initial[0m
+[#1] INFO:ObjectHandling -- RooWorkspace::import(combined) importing dataset newasimovData
+=== DEBUG::FittingTool::FitPDF: -> Entering in FitPDF function
+
+=== Using the following for ModelConfig ===
+Observables:             RooArgSet:: = (obs_x_SR,channelCat)
+Parameters of Interest:  RooArgSet:: = (ctW,citW,ttbar_NORM)
+Nuisance Parameters:     RooArgSet:: = (alpha_JVT,gamma_stat_SR_bin_0,gamma_stat_SR_bin_1,gamma_stat_SR_bin_2,gamma_stat_SR_bin_3)
+Global Observables:      RooArgSet:: = (nominalLumi,nom_alpha_JVT,nom_gamma_stat_SR_bin_0,nom_gamma_stat_SR_bin_1,nom_gamma_stat_SR_bin_2,nom_gamma_stat_SR_bin_3)
+PDF:                     RooSimultaneous::simPdf[ indexCat=channelCat SR=model_SR ] = 2.89916e-06
+
+[#1] INFO:Minimization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:Minimization --  Including the following constraint terms in minimization: (lumiConstraint,alpha_JVTConstraint,gamma_stat_SR_bin_0_constraint,gamma_stat_SR_bin_1_constraint,gamma_stat_SR_bin_2_constraint,gamma_stat_SR_bin_3_constraint)
+[#1] INFO:Minimization -- The following global observables have been defined and their values are taken from the model: (nominalLumi,nom_alpha_JVT,nom_gamma_stat_SR_bin_0,nom_gamma_stat_SR_bin_1,nom_gamma_stat_SR_bin_2,nom_gamma_stat_SR_bin_3)
+[#1] INFO:Fitting -- RooAbsPdf::fitTo(simPdf) fixing normalization set for coefficient determination to observables in data
+[#1] INFO:Fitting -- using CPU computation library compiled with -mavx512
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: ctW[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 0.000000[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: citW[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 0.000000[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: ttbar_NORM[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 1.000000[0m
+=== DEBUG::FittingTool::FitPDF:    -> Initial value of the NLL = 33.198353
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: Fit try no.1[0m
+[1;32m=== INFO::FittingTool::FitPDF: ======================[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+Minuit2Minimizer: Minimize with max-calls 4000 convergence for edm < 0.01 strategy 1
+Info in <Minuit2>: MnSeedGenerator Computing seed using NumericalGradient calculator
+Info in <Minuit2>: MnSeedGenerator Initial state: FCN =       17.94363925 Edm =   3.908605121e-13 NCalls =     35
+Info in <Minuit2>: MnSeedGenerator Initial state  
+  Minimum value : 17.94363925
+  Edm           : 3.908605121e-13
+  Internal parameters:	[                0                0                0     0.9089975646     0.9103574016      0.867524392     0.8692796989    -0.6435011088]	
+  Internal gradient  :	[ -1.917101639e-10  1.456669994e-06  4.408771468e-06 -6.650007072e-06  -6.66509375e-06 -6.260653961e-06 -6.277593497e-06  2.552469407e-06]	
+  Internal covariance matrix:
+[[    0.079972917              0              0              0              0              0              0              0]
+ [              0   0.0021599514              0              0              0              0              0              0]
+ [              0              0  0.00066749899              0              0              0              0              0]
+ [              0              0              0   0.0078243648              0              0              0              0]
+ [              0              0              0              0   0.0077789341              0              0              0]
+ [              0              0              0              0              0   0.0089290047              0              0]
+ [              0              0              0              0              0              0   0.0088857678              0]
+ [              0              0              0              0              0              0              0    0.023660759]]]
+Info in <Minuit2>: VariableMetricBuilder Start iterating until Edm is < 1e-05 with call limit = 4000
+Info in <Minuit2>: VariableMetricBuilder    0 - FCN =       17.94363925 Edm =   3.908605121e-13 NCalls =     35
+Warning in <Minuit2>: VariableMetricBuilder No improvement in line search
+Info in <Minuit2>: VariableMetricBuilder    1 - FCN =       17.94363925 Edm =   3.908605121e-13 NCalls =     36
+Info in <Minuit2>: VariableMetricBuilder After Hessian
+Info in <Minuit2>: VariableMetricBuilder    2 - FCN =       17.94363925 Edm =   8.721536986e-17 NCalls =    113
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = 17.9436392542404803
+Edm   = 8.72153698628863216e-17
+Nfcn  = 113
+alpha_JVT	  = 0	 +/-  0.993344	(limited)
+citW	  = 0	 +/-  0.360905	(limited)
+ctW	  = 0	 +/-  0.429145	(limited)
+gamma_stat_SR_bin_0	  = 1	 +/-  0.0230196	(limited)
+gamma_stat_SR_bin_1	  = 1	 +/-  0.0230338	(limited)
+gamma_stat_SR_bin_2	  = 1	 +/-  0.0261884	(limited)
+gamma_stat_SR_bin_3	  = 1	 +/-  0.0262914	(limited)
+ttbar_NORM	  = 1	 +/-  0.505485	(limited)
+Info in <Minuit2>: Minuit2Minimizer::Hesse Using max-calls 4000
+Info in <Minuit2>: Minuit2Minimizer::Hesse Hesse is valid - matrix is accurate
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF:          FIT FINALIZED SUCCESSFULLY : [0m
+[1;32m=== INFO::FittingTool::FitPDF:             - minuit status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - hess status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - Edm = 0.000000[0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+Real time 0:00:00, CP time 0.040
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF:   Final value of the NLL = 33.198353[0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit: -----------------------     ERROR DECOMPOSITION    -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit:   POI :  +/-tot.err  (+/-stat  +/-syst)[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit:   ctW :  +/-0.429306  (+/-0.390859  +/-0.177575)[0m
+[1;32m=== INFO::TRExFit::PerformFit:   citW :  +/-0.360916  (+/-0.328623  +/-0.149223)[0m
+[1;32m=== INFO::TRExFit::PerformFit:   ttbar_NORM :  +/-0.505663  (+/-0.460504  +/-0.208882)[0m
+[1;32m=== INFO::TRExFit::PerformFit:   Full breakdown will be written to file in the Fits/ folder.[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+=== DEBUG::FitUtils::SaturatedModelGoF: Goodness-of-fit evaluation
+=== DEBUG::FitUtils::SaturatedModelGoF: 	Best fit NLL: 33.198353
+=== DEBUG::FitUtils::SaturatedModelGoF: 	Saturated model NLL: 33.198353
+=== DEBUG::FitUtils::SaturatedModelGoF: 	NDOF: 1
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- GOODNESS OF FIT EVALUATION -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit:   probability = 0.999999[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+=== DEBUG::TRExFit::ProduceSystSubCategoryMap: filling SubCategory map
+=== DEBUG::FittingTool::SetSubCategories: finding unique SubCategories
+[1;32m=== INFO::FittingTool::ExportErrorDecompositionGroupInTextFile: Producing group uncertainty breakdown for POI: ctW[0m
+[1;32m=== INFO::FittingTool::ExportErrorDecompositionGroupInTextFile: The txt file will be stored here: FitExampleEFT/Fits/FitExampleEFT_group_errDecomp_ctW.txt[0m
+[1;32m=== INFO::YamlConverter::Write: Writing impact yaml file to: FitExampleEFT/Fits/FitExampleEFT_group_errDecomp_ctW.yaml[0m
+[1;32m=== INFO::FittingTool::ExportErrorDecompositionGroupInTextFile: Producing group uncertainty breakdown for POI: citW[0m
+[1;32m=== INFO::FittingTool::ExportErrorDecompositionGroupInTextFile: The txt file will be stored here: FitExampleEFT/Fits/FitExampleEFT_group_errDecomp_citW.txt[0m
+[1;32m=== INFO::YamlConverter::Write: Writing impact yaml file to: FitExampleEFT/Fits/FitExampleEFT_group_errDecomp_citW.yaml[0m
+[1;32m=== INFO::FittingTool::ExportErrorDecompositionGroupInTextFile: Producing group uncertainty breakdown for POI: ttbar_NORM[0m
+[1;32m=== INFO::FittingTool::ExportErrorDecompositionGroupInTextFile: The txt file will be stored here: FitExampleEFT/Fits/FitExampleEFT_group_errDecomp_ttbar_NORM.txt[0m
+[1;32m=== INFO::YamlConverter::Write: Writing impact yaml file to: FitExampleEFT/Fits/FitExampleEFT_group_errDecomp_ttbar_NORM.yaml[0m
+[1;32m=== INFO::YamlConverter::Write: Writing ranking yaml file to: FitExampleEFT/Ranking_ctW_Breakdown.yaml[0m
+=== DEBUG::RankingManager::PlotRanking: NP ordering...
+Info in <TCanvas::Print>: pdf file FitExampleEFT/Ranking_ctW_Breakdown.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/Ranking_ctW_Breakdown.png has been created
+[1;32m=== INFO::YamlConverter::Write: Writing ranking yaml file to: FitExampleEFT/Ranking_citW_Breakdown.yaml[0m
+=== DEBUG::RankingManager::PlotRanking: NP ordering...
+Info in <TCanvas::Print>: pdf file FitExampleEFT/Ranking_citW_Breakdown.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/Ranking_citW_Breakdown.png has been created
+[1;32m=== INFO::YamlConverter::Write: Writing ranking yaml file to: FitExampleEFT/Ranking_ttbar_NORM_Breakdown.yaml[0m
+=== DEBUG::RankingManager::PlotRanking: NP ordering...
+Info in <TCanvas::Print>: pdf file FitExampleEFT/Ranking_ttbar_NORM_Breakdown.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/Ranking_ttbar_NORM_Breakdown.png has been created
+[1;32m=== INFO::TRExFit::GetLikelihoodScan: Running likelihood scan for the parameter = ctW[0m
+[1;32m=== INFO::LikelihoodScanManager::SetNLLOffset: Likelihood offset set to: initial[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: ctW[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 0.000000[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: citW[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 0.000000[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: ttbar_NORM[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 1.000000[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: GetLikelihoodScan for NP = ctW[0m
+[#1] INFO:Minimization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:Minimization --  Including the following constraint terms in minimization: (lumiConstraint,alpha_JVTConstraint,gamma_stat_SR_bin_0_constraint,gamma_stat_SR_bin_1_constraint,gamma_stat_SR_bin_2_constraint,gamma_stat_SR_bin_3_constraint)
+[#1] INFO:Minimization -- The following global observables have been defined and their values are taken from the model: (nominalLumi,nom_alpha_JVT,nom_gamma_stat_SR_bin_0,nom_gamma_stat_SR_bin_1,nom_gamma_stat_SR_bin_2,nom_gamma_stat_SR_bin_3)
+[#1] INFO:Fitting -- RooAbsPdf::fitTo(simPdf) fixing normalization set for coefficient determination to observables in data
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 1 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: -0.500000, nll: 15.000373
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 2 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: -0.388889, nll: 14.771598
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 3 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: -0.277778, nll: 14.592931
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 4 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: -0.166667, nll: 14.469048
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 5 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: -0.055556, nll: 14.404751
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 6 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 0.055556, nll: 14.404960
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 7 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 0.166667, nll: 14.474708
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 8 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 0.277778, nll: 14.619127
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 9 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 0.388889, nll: 14.843445
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 10 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 0.500000, nll: 15.152971
+[1;32m=== INFO::YamlConverter::Write: Writing LikelihoodScan yaml file to: FitExampleEFT/LHoodPlots/NLLscan_ctW.yaml[0m
+Info in <TCanvas::Print>: pdf file FitExampleEFT/LHoodPlots/NLLscan_ctW.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/LHoodPlots/NLLscan_ctW.png has been created
+[1;32m=== INFO::TRExFit::GetLikelihoodScan: Running likelihood scan for the parameter = citW[0m
+[1;32m=== INFO::LikelihoodScanManager::SetNLLOffset: Likelihood offset set to: initial[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: ctW[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 0.000000[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: citW[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 0.000000[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: ttbar_NORM[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 1.000000[0m
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: GetLikelihoodScan for NP = citW[0m
+[#1] INFO:Minimization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:Minimization --  Including the following constraint terms in minimization: (lumiConstraint,alpha_JVTConstraint,gamma_stat_SR_bin_0_constraint,gamma_stat_SR_bin_1_constraint,gamma_stat_SR_bin_2_constraint,gamma_stat_SR_bin_3_constraint)
+[#1] INFO:Minimization -- The following global observables have been defined and their values are taken from the model: (nominalLumi,nom_alpha_JVT,nom_gamma_stat_SR_bin_0,nom_gamma_stat_SR_bin_1,nom_gamma_stat_SR_bin_2,nom_gamma_stat_SR_bin_3)
+[#1] INFO:Fitting -- RooAbsPdf::fitTo(simPdf) fixing normalization set for coefficient determination to observables in data
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 1 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: -0.500000, nll: 17.732692
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 2 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: -0.388889, nll: 17.362107
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 3 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: -0.277778, nll: 17.081801
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 4 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: -0.166667, nll: 16.893720
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 5 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: -0.055556, nll: 16.799255
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 6 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 0.055556, nll: 16.799269
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 7 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 0.166667, nll: 16.894049
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 8 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 0.277778, nll: 17.083341
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 9 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 0.388889, nll: 17.366340
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 10 out of 10 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 0.500000, nll: 17.741707
+[1;32m=== INFO::YamlConverter::Write: Writing LikelihoodScan yaml file to: FitExampleEFT/LHoodPlots/NLLscan_citW.yaml[0m
+Info in <TCanvas::Print>: pdf file FitExampleEFT/LHoodPlots/NLLscan_citW.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/LHoodPlots/NLLscan_citW.png has been created
+[1;32m=== INFO::TRExFit::ReadFitResults: ------------------------------------------------------[0m
+[1;32m=== INFO::TRExFit::ReadFitResults: Reading fit results from file [0m
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: Reading Nuisance Parameters...
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: Reading Correlation Matrix...
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: Reading Negative Log-Likelihood (NLL) value...
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: Found 8 systematics.
+=== DEBUG::FitResults::ReadFromTXT: Negative Log-Likelihood value NLL = 33.198350
+Info in <TCanvas::Print>: pdf file FitExampleEFT/Pulls/All/NuisPar_Instrumental.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/Pulls/All/NuisPar_Instrumental.png has been created
+Info in <TCanvas::Print>: pdf file FitExampleEFT/Pulls/PullSig/NuisParSig_Instrumental.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/Pulls/PullSig/NuisParSig_Instrumental.png has been created
+Info in <TCanvas::Print>: pdf file FitExampleEFT/Pulls/RankedPullSig/NuisParSigRank_Instrumental.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/Pulls/RankedPullSig/NuisParSigRank_Instrumental.png has been created
+Info in <TCanvas::Print>: pdf file FitExampleEFT/Pulls/All/NuisPar.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/Pulls/All/NuisPar.png has been created
+Info in <TCanvas::Print>: pdf file FitExampleEFT/Pulls/PullSig/NuisParSig.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/Pulls/PullSig/NuisParSig.png has been created
+Info in <TCanvas::Print>: pdf file FitExampleEFT/Pulls/RankedPullSig/NuisParSigRank.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/Pulls/RankedPullSig/NuisParSigRank.png has been created
+Info in <TCanvas::Print>: pdf file FitExampleEFT/Gammas.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/Gammas.png has been created
+Info in <TCanvas::Print>: pdf file FitExampleEFT/EFTParams.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/EFTParams.png has been created
+Info in <TCanvas::Print>: pdf file FitExampleEFT/NormFactors.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/NormFactors.png has been created
+[1;32m=== INFO::TRExFit::ReadFitResults: ------------------------------------------------------[0m
+[1;32m=== INFO::TRExFit::ReadFitResults: Reading fit results from file [0m
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: Reading Nuisance Parameters...
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: Reading Correlation Matrix...
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: Reading Negative Log-Likelihood (NLL) value...
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: Found 8 systematics.
+=== DEBUG::FitResults::ReadFromTXT: Negative Log-Likelihood value NLL = 33.198350
+[1;32m=== INFO::YamlConverter::Write: Writing correlation yaml file to: FitExampleEFT/CorrelationMatrix.yaml[0m
+Info in <TCanvas::Print>: pdf file FitExampleEFT/CorrMatrix.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/CorrMatrix.png has been created
+[1;32m=== INFO::YamlConverter::Write: Writing correlation yaml file to: FitExampleEFT/EFT_CorrelationMatrix.yaml[0m
+Info in <TCanvas::Print>: pdf file FitExampleEFT/EFT_CorrMatrix.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/EFT_CorrMatrix.png has been created

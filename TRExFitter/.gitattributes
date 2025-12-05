@@ -1,0 +1,8 @@
+test/inputs/EFT/**/Histograms/*.root filter=lfs diff=lfs merge=lfs -text
+test/inputs/Expression filter=lfs diff=lfs merge=lfs -text
+test/inputs/Histo filter=lfs diff=lfs merge=lfs -text
+test/inputs/Morph filter=lfs diff=lfs merge=lfs -text
+test/inputs/Morph_dilep filter=lfs diff=lfs merge=lfs -text
+test/inputs/Ntuple filter=lfs diff=lfs merge=lfs -text
+test/inputs/Template filter=lfs diff=lfs merge=lfs -text
+test/inputs/Unfolding filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,82 @@
+<!--
+This xml file created automatically on: 
+2025-2-16
+-->
+<!DOCTYPE Channel  SYSTEM 'HistFactorySchema.dtd'>  
+
+  <Channel Name="ph_pt" InputFile="" >
+
+    <Data HistoName="ph_pt_Data_regBin" InputFile="short_tty/Histograms/short_tty_ph_pt_histos.root" HistoPath="ph_pt/Data/nominal/"  /> 
+
+    <StatErrorConfig RelErrorThreshold="0" ConstraintType="Poisson" /> 
+
+    <Sample Name="tty_NLO"  HistoPath="ph_pt/tty_NLO/nominal/"  HistoName="ph_pt_tty_NLO_regBin"  InputFile="short_tty/Histograms/short_tty_ph_pt_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <NormFactor Name="SigXsecOverSM"  Val="1"  High="100"  Low="-100"   /> 
+    </Sample>
+
+
+    <Sample Name="tty_decay"  HistoPath="ph_pt/tty_decay/nominal/"  HistoName="ph_pt_tty_decay_regBin"  InputFile="short_tty/Histograms/short_tty_ph_pt_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="tty_decay_norm"  High="1.2"  Low="0.8"   /> 
+    </Sample>
+
+
+    <Sample Name="lepton_fake"  HistoPath="ph_pt/lepton_fake/nominal/"  HistoName="ph_pt_lepton_fake_regBin"  InputFile="short_tty/Histograms/short_tty_ph_pt_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+    </Sample>
+
+
+    <Sample Name="Hfakes"  HistoPath="ph_pt/Hfakes/nominal/"  HistoName="ph_pt_Hfakes_regBin"  InputFile="short_tty/Histograms/short_tty_ph_pt_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+    </Sample>
+
+
+    <Sample Name="Efakes"  HistoPath="ph_pt/Efakes/nominal/"  HistoName="ph_pt_Efakes_regBin"  InputFile="short_tty/Histograms/short_tty_ph_pt_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_y_ttbar"  HistoPath="ph_pt/Prompt_y_ttbar/nominal/"  HistoName="ph_pt_Prompt_y_ttbar_regBin"  InputFile="short_tty/Histograms/short_tty_ph_pt_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="Prompt_y_ttbar_norm"  High="1.2"  Low="0.8"   /> 
+    </Sample>
+
+
+    <Sample Name="Wty"  HistoPath="ph_pt/Wty/nominal/"  HistoName="ph_pt_Wty_regBin"  InputFile="short_tty/Histograms/short_tty_ph_pt_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="Wty_norm"  High="1.5"  Low="0.5"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_y_ty"  HistoPath="ph_pt/Prompt_y_ty/nominal/"  HistoName="ph_pt_Prompt_y_ty_regBin"  InputFile="short_tty/Histograms/short_tty_ph_pt_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_y_others"  HistoPath="ph_pt/Prompt_y_others/nominal/"  HistoName="ph_pt_Prompt_y_others_regBin"  InputFile="short_tty/Histograms/short_tty_ph_pt_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="Prompt_y_others_norm"  High="1.5"  Low="0.5"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_Wg_Wjets"  HistoPath="ph_pt/Prompt_Wg_Wjets/nominal/"  HistoName="ph_pt_Prompt_Wg_Wjets_regBin"  InputFile="short_tty/Histograms/short_tty_ph_pt_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="Prompt_Wg_Wjets_norm"  High="1.5"  Low="0.5"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_y_Zg_Zjets"  HistoPath="ph_pt/Prompt_y_Zg_Zjets/nominal/"  HistoName="ph_pt_Prompt_y_Zg_Zjets_regBin"  InputFile="short_tty/Histograms/short_tty_ph_pt_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="Prompt_y_Zg_Zjets_norm"  High="1.5"  Low="0.5"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_tW"  HistoPath="ph_pt/Prompt_tW/nominal/"  HistoName="ph_pt_Prompt_tW_regBin"  InputFile="short_tty/Histograms/short_tty_ph_pt_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="Prompt_tW_norm"  High="1.5"  Low="0.5"   /> 
+    </Sample>
+
+
+
+  </Channel>  

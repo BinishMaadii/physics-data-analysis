@@ -1,0 +1,366 @@
+[1mxRooFit -- Create/Explore/Modify Workspaces -- Development ongoing[0m 
+                xRooFit : http://gitlab.cern.ch/will/xroofit
+                Version: 976b336 [2024-12-10 12:03:20 +0000]
+                    No rights reserved, feel free to use and modify it ;)
+
+
+[1;32m=== INFO::ConfigReader::ConfigReader: Started reading the config[0m
+[1;32m=== INFO::ConfigParser::ReadFile: Reading config file: test/configs/FitExampleEFT.config[0m
+=== DEBUG::ConfigReader::SetJobPlot: PlotOptionsSummary not specified setting Summary values to 'PlotOptions'
+=== DEBUG::ConfigReader::ReadGeneralOptions: You do not have 'Options' option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadLimitOptions: You do not have Limit option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadSignificanceOptions: You do not have Significance option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::SetRegionNTUP: Have a usual variable in reg SR : 
+=== DEBUG::ConfigReader::SetRegionNTUP: 2*(cos_theta_x>0)+(cos_theta_y>0) and size of corrVar=1
+=== DEBUG::ConfigReader::ReadSampleOptions: Found EFT SM Reference sample singletop_tchan_PowPy8_FS
+=== DEBUG::ConfigReader::ReadSampleOptions:    Created new Sample SM_singletop_tchan_PowPy8_FS_SR_bin0
+=== DEBUG::ConfigReader::ReadSampleOptions:     Adding EFT mu NormFactor: Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin0
+=== DEBUG::ConfigReader::ReadSampleOptions:    Created new Sample SM_singletop_tchan_PowPy8_FS_SR_bin1
+=== DEBUG::ConfigReader::ReadSampleOptions:     Adding EFT mu NormFactor: Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin1
+=== DEBUG::ConfigReader::ReadSampleOptions:    Created new Sample SM_singletop_tchan_PowPy8_FS_SR_bin2
+=== DEBUG::ConfigReader::ReadSampleOptions:     Adding EFT mu NormFactor: Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin2
+=== DEBUG::ConfigReader::ReadSampleOptions:    Created new Sample SM_singletop_tchan_PowPy8_FS_SR_bin3
+=== DEBUG::ConfigReader::ReadSampleOptions:     Adding EFT mu NormFactor: Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin3
+[1;32m=== INFO::trex-fitter::FitExample: Successfully read config file.[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Job name: FitExampleEFT[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following regions:[0m
+[1;32m=== INFO::Region::Print:     Region: SR[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following samples:[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_PowPy8_FS_GHOST[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_PowPy8_FS[0m
+[1;32m=== INFO::Sample::Print::      SM_singletop_tchan_PowPy8_FS_SR_bin0[0m
+[1;32m=== INFO::Sample::Print::      SM_singletop_tchan_PowPy8_FS_SR_bin1[0m
+[1;32m=== INFO::Sample::Print::      SM_singletop_tchan_PowPy8_FS_SR_bin2[0m
+[1;32m=== INFO::Sample::Print::      SM_singletop_tchan_PowPy8_FS_SR_bin3[0m
+[1;32m=== INFO::Sample::Print::      ttbar[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following systematics:[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  JVT[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+Reading ntuples...
+[1;32m=== INFO::TRExFit::CreateRootFiles: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::CreateRootFiles: Creating/updating file FitExampleEFT/Histograms/FitExampleEFT_histos.root ...[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples: -------------------------------------------[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples: Reading ntuples...[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples: -------------------------------------------[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples:   Reading region SR ...[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight)
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_PowPy8_FS_GHOST[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight)
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[538]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[562]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[448]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[530]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[62]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[106]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[320]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[365]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[0]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[12]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[23]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[211]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[38]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[57]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[371]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[390]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[505]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[524]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[525]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * (((1/weight_mc)*reweights[536]))
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample singletop_tchan_PowPy8_FS[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight)
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample SM_singletop_tchan_PowPy8_FS_SR_bin0[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight)
+=== DEBUG::NtupleReader::ReadNtuples: Found EFT SM ReferenceSM_singletop_tchan_PowPy8_FS_SR_bin0
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin0
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin0 - Keep this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin1
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin0 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin2
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin0 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin3
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin0 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Adding NormFactor Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin0
+=== DEBUG::NtupleReader::ReadNtuples:     Reading systematic JVT
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * ((weight_jvt_UP/weight_jvt))
+=== DEBUG::NtupleReader::ReadNtuples: Found EFT SM ReferenceSM_singletop_tchan_PowPy8_FS_SR_bin0
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin0
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin0 - Keep this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin1
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin0 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin2
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin0 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin3
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin0 - Delete this bin
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * ((weight_jvt_DOWN/weight_jvt))
+=== DEBUG::NtupleReader::ReadNtuples: Found EFT SM ReferenceSM_singletop_tchan_PowPy8_FS_SR_bin0
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin0
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin0 - Keep this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin1
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin0 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin2
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin0 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin3
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin0 - Delete this bin
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample SM_singletop_tchan_PowPy8_FS_SR_bin1[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight)
+=== DEBUG::NtupleReader::ReadNtuples: Found EFT SM ReferenceSM_singletop_tchan_PowPy8_FS_SR_bin1
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin0
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin1 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin1
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin1 - Keep this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin2
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin1 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin3
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin1 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Adding NormFactor Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin1
+=== DEBUG::NtupleReader::ReadNtuples:     Reading systematic JVT
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * ((weight_jvt_UP/weight_jvt))
+=== DEBUG::NtupleReader::ReadNtuples: Found EFT SM ReferenceSM_singletop_tchan_PowPy8_FS_SR_bin1
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin0
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin1 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin1
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin1 - Keep this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin2
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin1 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin3
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin1 - Delete this bin
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * ((weight_jvt_DOWN/weight_jvt))
+=== DEBUG::NtupleReader::ReadNtuples: Found EFT SM ReferenceSM_singletop_tchan_PowPy8_FS_SR_bin1
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin0
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin1 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin1
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin1 - Keep this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin2
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin1 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin3
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin1 - Delete this bin
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample SM_singletop_tchan_PowPy8_FS_SR_bin2[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight)
+=== DEBUG::NtupleReader::ReadNtuples: Found EFT SM ReferenceSM_singletop_tchan_PowPy8_FS_SR_bin2
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin0
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin2 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin1
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin2 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin2
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin2 - Keep this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin3
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin2 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Adding NormFactor Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin2
+=== DEBUG::NtupleReader::ReadNtuples:     Reading systematic JVT
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * ((weight_jvt_UP/weight_jvt))
+=== DEBUG::NtupleReader::ReadNtuples: Found EFT SM ReferenceSM_singletop_tchan_PowPy8_FS_SR_bin2
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin0
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin2 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin1
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin2 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin2
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin2 - Keep this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin3
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin2 - Delete this bin
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * ((weight_jvt_DOWN/weight_jvt))
+=== DEBUG::NtupleReader::ReadNtuples: Found EFT SM ReferenceSM_singletop_tchan_PowPy8_FS_SR_bin2
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin0
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin2 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin1
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin2 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin2
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin2 - Keep this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin3
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin2 - Delete this bin
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample SM_singletop_tchan_PowPy8_FS_SR_bin3[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight)
+=== DEBUG::NtupleReader::ReadNtuples: Found EFT SM ReferenceSM_singletop_tchan_PowPy8_FS_SR_bin3
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin0
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin3 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin1
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin3 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin2
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin3 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin3
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin3 - Keep this bin
+=== DEBUG::NtupleReader::ReadNtuples: Adding NormFactor Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin3
+=== DEBUG::NtupleReader::ReadNtuples:     Reading systematic JVT
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * ((weight_jvt_UP/weight_jvt))
+=== DEBUG::NtupleReader::ReadNtuples: Found EFT SM ReferenceSM_singletop_tchan_PowPy8_FS_SR_bin3
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin0
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin3 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin1
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin3 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin2
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin3 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin3
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin3 - Keep this bin
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * ((weight_jvt_DOWN/weight_jvt))
+=== DEBUG::NtupleReader::ReadNtuples: Found EFT SM ReferenceSM_singletop_tchan_PowPy8_FS_SR_bin3
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin0
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin3 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin1
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin3 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin2
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin3 - Delete this bin
+=== DEBUG::NtupleReader::ReadNtuples: Checking _SR_bin3
+=== DEBUG::NtupleReader::ReadNtuples: Sample SM_singletop_tchan_PowPy8_FS_SR_bin3 - Keep this bin
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample ttbar[0m
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight)
+=== DEBUG::NtupleReader::ReadNtuples: Adding NormFactor ttbar_NORM
+=== DEBUG::NtupleReader::ReadNtuples:     Reading systematic JVT
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * ((weight_jvt_UP/weight_jvt))
+=== DEBUG::TRExFit::FullWeight: Full weight expression : (combined_weight) * ((weight_jvt_DOWN/weight_jvt))
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_PowPy8_FS_GHOST in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_PowPy8_FS in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist SM_singletop_tchan_PowPy8_FS_SR_bin0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   found hist SM_singletop_tchan_PowPy8_FS_SR_bin0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist SM_singletop_tchan_PowPy8_FS_SR_bin1 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   found hist SM_singletop_tchan_PowPy8_FS_SR_bin1 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist SM_singletop_tchan_PowPy8_FS_SR_bin2 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   found hist SM_singletop_tchan_PowPy8_FS_SR_bin2 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist SM_singletop_tchan_PowPy8_FS_SR_bin3 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   found hist SM_singletop_tchan_PowPy8_FS_SR_bin3 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist ttbar in region SR
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::CorrectHistograms: multiplying singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::TRExFit::CorrectHistograms: dividing singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 by sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST from sample singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+[1;32m=== INFO::TRExFit::SmoothSystematics: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::SmoothSystematics: Smoothing and/or Symmetrising Systematic Variations ...[0m
+[1;33m=== WARNING::SmoothSyst: Systematic: JVT, histogram: SR_SM_singletop_tchan_PowPy8_FS_SR_bin0, chi^2 between original and smoothed variation gives probability 0.000000 (up) and 0.000000 (down), please check smoothing![0m
+[1;33m=== WARNING::SmoothSyst: Systematic: JVT, histogram: SR_SM_singletop_tchan_PowPy8_FS_SR_bin1, chi^2 between original and smoothed variation gives probability 0.000000 (up) and 0.000000 (down), please check smoothing![0m
+[1;33m=== WARNING::SmoothSyst: Systematic: JVT, histogram: SR_SM_singletop_tchan_PowPy8_FS_SR_bin2, chi^2 between original and smoothed variation gives probability 0.000000 (up) and 0.000000 (down), please check smoothing![0m
+[1;33m=== WARNING::SmoothSyst: Systematic: JVT, histogram: SR_SM_singletop_tchan_PowPy8_FS_SR_bin3, chi^2 between original and smoothed variation gives probability 0.000000 (up) and 0.000000 (down), please check smoothing![0m
+=== DEBUG::TRExFit::CreateCustomAsimov: Running CreateCustomAsimov
+[1;32m=== INFO::TRExFit::WriteHistos: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::WriteHistos: Writing histograms to file FitExampleEFT/Histograms/FitExampleEFT_histos.root ...[0m
+[1;32m=== INFO::TRExFit::WriteHistos: -------------------------------------------[0m
+Info in <TCanvas::Print>: pdf file FitExampleEFT/Systematics/JVT/SR_SM_singletop_tchan_PowPy8_FS_SR_bin0_JVT.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/Systematics/JVT/SR_SM_singletop_tchan_PowPy8_FS_SR_bin0_JVT.png has been created
+Info in <TCanvas::Print>: pdf file FitExampleEFT/Systematics/JVT/SR_SM_singletop_tchan_PowPy8_FS_SR_bin1_JVT.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/Systematics/JVT/SR_SM_singletop_tchan_PowPy8_FS_SR_bin1_JVT.png has been created
+Info in <TCanvas::Print>: pdf file FitExampleEFT/Systematics/JVT/SR_SM_singletop_tchan_PowPy8_FS_SR_bin2_JVT.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/Systematics/JVT/SR_SM_singletop_tchan_PowPy8_FS_SR_bin2_JVT.png has been created
+Info in <TCanvas::Print>: pdf file FitExampleEFT/Systematics/JVT/SR_SM_singletop_tchan_PowPy8_FS_SR_bin3_JVT.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/Systematics/JVT/SR_SM_singletop_tchan_PowPy8_FS_SR_bin3_JVT.png has been created
+Info in <TCanvas::Print>: pdf file FitExampleEFT/Systematics/JVT/SR_ttbar_JVT.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/Systematics/JVT/SR_ttbar_JVT.png has been created

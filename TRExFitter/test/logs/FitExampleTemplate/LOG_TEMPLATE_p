@@ -1,0 +1,335 @@
+[1mxRooFit -- Create/Explore/Modify Workspaces -- Development ongoing[0m 
+                xRooFit : http://gitlab.cern.ch/will/xroofit
+                Version: 976b336 [2024-12-10 12:03:20 +0000]
+                    No rights reserved, feel free to use and modify it ;)
+
+
+[1;32m=== INFO::ConfigReader::ConfigReader: Started reading the config[0m
+[1;32m=== INFO::ConfigParser::ReadFile: Reading config file: test/configs/FitExampleTemplate.config[0m
+=== DEBUG::ConfigReader::SetJobPlot: PlotOptionsSummary not specified setting Summary values to 'PlotOptions'
+=== DEBUG::ConfigReader::ReadGeneralOptions: You do not have 'Options' option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadLimitOptions: You do not have Limit option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadSignificanceOptions: You do not have Significance option in the config. It is ok, we just want to let you know.
+[1;32m=== INFO::ConfigReader::PostConfig: StatOnly option is setting to OFF the MC-stat (gammas) as well.[0m
+[1;32m=== INFO::ConfigReader::PostConfig: To keep them on use the command line option 'Systematics=NONE'[0m
+[1;32m=== INFO::ConfigReader::PostConfig: or comment out all Systematics in config file.[0m
+[1;32m=== INFO::trex-fitter::FitExample: Successfully read config file.[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Job name: FitExampleTemplate[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following regions:[0m
+[1;32m=== INFO::Region::Print:     Region: SR_emu[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following samples:[0m
+[1;32m=== INFO::Sample::Print::      Signal_0p7_170[0m
+[1;32m=== INFO::Sample::Print::      Signal_0p7_172p5[0m
+[1;32m=== INFO::Sample::Print::      Signal_0p7_175[0m
+[1;32m=== INFO::Sample::Print::      Signal_1p0_170[0m
+[1;32m=== INFO::Sample::Print::      Signal_1p0_172p5[0m
+[1;32m=== INFO::Sample::Print::      Signal_1p0_175[0m
+[1;32m=== INFO::Sample::Print::      Signal_2p0_170[0m
+[1;32m=== INFO::Sample::Print::      Signal_2p0_172p5[0m
+[1;32m=== INFO::Sample::Print::      Signal_2p0_175[0m
+[1;32m=== INFO::Sample::Print::      PseudoData[0m
+[1;32m=== INFO::Sample::Print::      Bkg_SR[0m
+[1;32m=== INFO::Sample::Print::      Signal_1p5_172p5[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following systematics:[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  Dummy[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  bTagSF_B_0[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  CategoryReduction_JET_JER_EffectiveNP_2[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::HistoReader::ReadTRExProducedHistograms: -----------------------------[0m
+[1;32m=== INFO::HistoReader::ReadTRExProducedHistograms: Reading histograms from file FitExampleTemplate/Histograms/FitExampleTemplate_histos.root ...[0m
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:   Reading region SR_emu
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Signal_0p7_170
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Signal_0p7_172p5
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Signal_0p7_175
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Signal_1p0_170
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Signal_1p0_172p5
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Signal_1p0_175
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Signal_2p0_170
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Signal_2p0_172p5
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Signal_2p0_175
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample PseudoData
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Bkg_SR
+=== DEBUG::HistoReader::ReadTRExProducedHistograms: adding separate gammas as SHAPE systematic stat_Bkg_SR
+=== DEBUG::TRExFit::ReadHistos: adding separate gammas as SHAPE systematic stat_Bkg_SR
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Signal_1p5_172p5
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm ttbarXsec
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading shape templateSF_SR_emu_Signal_1p5_172p5
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst Dummy
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst bTagSF_B_0
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst CategoryReduction_JET_JER_EffectiveNP_2
+[1;32m=== INFO::TemplateMorpher::ReadParametrizationFile: Reading file: FitExampleTemplate/Templates/Parametrization.txt for region: SR_emu[0m
+[1;32m=== INFO::TRExFit::ProcessShapeFactorReparametrization: Adding NormFactor: topWidth used in the ShapeFactor reparametrization[0m
+[1;32m=== INFO::TRExFit::ProcessShapeFactorReparametrization: Adding NormFactor: topMass used in the ShapeFactor reparametrization[0m
+[1;32m=== INFO::trex-fitter::FitExample: Drawing plots from the workspace: FitExampleTemplate/RooStats/FitExampleTemplate_combined_FitExampleTemplate_model.root[0m
+Warning in <xRooNode::xRooNode>: Inferring initial errors of 20 parameters (gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_0,...) (give all nuisance parameters an error to avoid this msg)
+Warning in <xRooNode::xRooNode>: Inferring initial errors of 20 parameters (gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_0,...) (give all nuisance parameters an error to avoid this msg)
+Drawing post-fit plots...
+[1;32m=== INFO::TRExFit::ReadFitResults: ------------------------------------------------------[0m
+[1;32m=== INFO::TRExFit::ReadFitResults: Reading fit results from file [0m
+Warning in <xRooNode::xRooNode>: Inferring initial errors of 20 parameters (gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_8,...) (give all nuisance parameters an error to avoid this msg)
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: Reading Nuisance Parameters...
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: Reading Correlation Matrix...
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: Reading Negative Log-Likelihood (NLL) value...
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: Found 3 systematics.
+=== DEBUG::FitResults::ReadFromTXT: Negative Log-Likelihood value NLL = 113.151200
+
+20x20 matrix is as follows
+
+     |       0    |       1    |       2    |       3    |       4    |
+----------------------------------------------------------------------
+   0 |       2064       235.8       309.6       397.5       362.2 
+   1 |      235.8        4490       679.3       883.1       725.9 
+   2 |      309.6       679.3        7205        1141        1015 
+   3 |      397.5       883.1        1141   1.019e+04        1294 
+   4 |      362.2       725.9        1015        1294   1.254e+04 
+   5 |      352.9       663.5       978.1        1237        1441 
+   6 |      372.8       708.8        1043        1328        1539 
+   7 |      388.7       768.7        1107        1425        1584 
+   8 |      278.6         469       781.5       993.9        1389 
+   9 |      131.2       81.55       347.9       421.4        1088 
+  10 |      131.5       168.9       391.9       514.5       963.9 
+  11 |      17.48      -78.39       77.25       116.4         630 
+  12 |     -37.25      -137.4      -47.77      -19.04       366.1 
+  13 |       -145      -361.3      -345.7      -396.1       10.94 
+  14 |     -287.4      -704.5      -761.8      -942.1      -385.5 
+  15 |     -271.1      -583.7      -685.8      -818.2      -515.1 
+  16 |     -306.2      -650.9      -788.7        -953      -680.6 
+  17 |       -185      -273.6      -411.7        -438      -558.5 
+  18 |     -34.54       159.1       42.48       171.5      -337.3 
+  19 |      169.2       732.5       656.9         995        7.03 
+
+
+     |       5    |       6    |       7    |       8    |       9    |
+----------------------------------------------------------------------
+   0 |      352.9       372.8       388.7       278.6       131.2 
+   1 |      663.5       708.8       768.7         469       81.55 
+   2 |      978.1        1043        1107       781.5       347.9 
+   3 |       1237        1328        1425       993.9       421.4 
+   4 |       1441        1539        1584        1389        1088 
+   5 |  1.546e+04        1719        1750        1686        1531 
+   6 |       1719   1.855e+04        1917        1861        1709 
+   7 |       1750        1917   2.141e+04        1934        1736 
+   8 |       1686        1861        1934   2.397e+04        2288 
+   9 |       1531        1709        1736        2288    2.67e+04 
+  10 |       1302        1506        1628        2027        2424 
+  11 |       1004        1211        1339        1893        2486 
+  12 |      674.9       890.2        1076        1584        2134 
+  13 |      326.6       532.3         719        1333        2024 
+  14 |    -0.7938       181.4       322.1        1163        2140 
+  15 |     -270.2      -95.01       103.2       722.9        1450 
+  16 |     -464.4      -315.1      -136.2       470.2        1192 
+  17 |     -557.4      -416.8      -163.5       15.96       237.1 
+  18 |     -549.8      -420.1      -101.9      -373.7      -686.1 
+  19 |       -464        -337       72.08      -764.2       -1748 
+
+
+     |      10    |      11    |      12    |      13    |      14    |
+----------------------------------------------------------------------
+   0 |      131.5       17.48      -37.25        -145      -287.4 
+   1 |      168.9      -78.39      -137.4      -361.3      -704.5 
+   2 |      391.9       77.25      -47.77      -345.7      -761.8 
+   3 |      514.5       116.4      -19.04      -396.1      -942.1 
+   4 |      963.9         630       366.1       10.94      -385.5 
+   5 |       1302        1004       674.9       326.6     -0.7938 
+   6 |       1506        1211       890.2       532.3       181.4 
+   7 |       1628        1339        1076         719       322.1 
+   8 |       2027        1893        1584        1333        1163 
+   9 |       2424        2486        2134        2024        2140 
+  10 |  2.754e+04        2335        2167        2088        2103 
+  11 |       2335   2.855e+04        2457        2500        2672 
+  12 |       2167        2457   2.862e+04        2628        2803 
+  13 |       2088        2500        2628   2.806e+04        3167 
+  14 |       2103        2672        2803        3167   2.731e+04 
+  15 |       1646        2174        2455        2818        3227 
+  16 |       1395        1937        2238        2630        3069 
+  17 |      742.8        1108        1552        1838        1969 
+  18 |       94.1       244.4       796.7       944.2       734.8 
+  19 |     -621.7        -747      -64.31      -102.8      -753.6 
+
+
+     |      15    |      16    |      17    |      18    |      19    |
+----------------------------------------------------------------------
+   0 |     -271.1      -306.2        -185      -34.54       169.2 
+   1 |     -583.7      -650.9      -273.6       159.1       732.5 
+   2 |     -685.8      -788.7      -411.7       42.48       656.9 
+   3 |     -818.2        -953        -438       171.5         995 
+   4 |     -515.1      -680.6      -558.5      -337.3        7.03 
+   5 |     -270.2      -464.4      -557.4      -549.8        -464 
+   6 |     -95.01      -315.1      -416.8      -420.1        -337 
+   7 |      103.2      -136.2      -163.5      -101.9       72.08 
+   8 |      722.9       470.2       15.96      -373.7      -764.2 
+   9 |       1450        1192       237.1      -686.1       -1748 
+  10 |       1646        1395       742.8        94.1      -621.7 
+  11 |       2174        1937        1108       244.4        -747 
+  12 |       2455        2238        1552       796.7      -64.31 
+  13 |       2818        2630        1838       944.2      -102.8 
+  14 |       3227        3069        1969       734.8      -753.6 
+  15 |   2.42e+04        2887        2169        1306       273.1 
+  16 |       2887   2.095e+04        2109        1272       259.4 
+  17 |       2169        2109   1.674e+04        1924        1755 
+  18 |       1306        1272        1924   1.341e+04        3180 
+  19 |      273.1       259.4        1755        3180   1.252e+04 
+
+
+20x20 matrix is as follows
+
+     |       0    |       1    |       2    |       3    |       4    |
+----------------------------------------------------------------------
+   0 |  0.0004977  -1.493e-05  -1.225e-05  -1.142e-05    -8.1e-06 
+   1 | -1.493e-05   0.0002362  -1.331e-05  -1.256e-05  -8.023e-06 
+   2 | -1.225e-05  -1.331e-05   0.0001474  -1.014e-05  -7.018e-06 
+   3 | -1.142e-05  -1.256e-05  -1.014e-05   0.0001052  -6.493e-06 
+   4 |   -8.1e-06  -8.023e-06  -7.018e-06  -6.493e-06   8.408e-05 
+   5 | -6.369e-06   -5.91e-06   -5.46e-06  -5.012e-06  -4.563e-06 
+   6 | -5.591e-06  -5.248e-06  -4.839e-06   -4.47e-06   -4.05e-06 
+   7 | -5.023e-06  -4.908e-06  -4.427e-06  -4.137e-06  -3.592e-06 
+   8 |   -3.2e-06  -2.655e-06  -2.777e-06  -2.564e-06  -2.807e-06 
+   9 | -1.387e-06  -4.147e-07  -1.137e-06  -9.995e-07  -2.025e-06 
+  10 | -1.317e-06  -8.331e-07  -1.215e-06  -1.158e-06  -1.696e-06 
+  11 | -1.865e-07   3.643e-07  -2.483e-07  -2.696e-07  -1.091e-06 
+  12 |  3.342e-07   6.324e-07   1.178e-07   1.674e-08  -6.441e-07 
+  13 |  1.414e-06   1.753e-06   1.035e-06   8.554e-07  -5.236e-08 
+  14 |  3.019e-06   3.674e-06    2.47e-06   2.214e-06    6.76e-07 
+  15 |  3.169e-06   3.377e-06    2.47e-06   2.133e-06   1.027e-06 
+  16 |  4.183e-06   4.399e-06   3.323e-06   2.909e-06     1.6e-06 
+  17 |  3.114e-06   2.245e-06   2.123e-06   1.625e-06   1.635e-06 
+  18 |  7.335e-07  -1.908e-06  -3.686e-07  -9.549e-07   1.329e-06 
+  19 | -5.704e-06  -1.224e-05  -6.857e-06  -7.542e-06   -3.03e-08 
+
+
+     |       5    |       6    |       7    |       8    |       9    |
+----------------------------------------------------------------------
+   0 | -6.369e-06  -5.591e-06  -5.023e-06    -3.2e-06  -1.387e-06 
+   1 |  -5.91e-06  -5.248e-06  -4.908e-06  -2.655e-06  -4.147e-07 
+   2 |  -5.46e-06  -4.839e-06  -4.427e-06  -2.777e-06  -1.137e-06 
+   3 | -5.012e-06   -4.47e-06  -4.137e-06  -2.564e-06  -9.995e-07 
+   4 | -4.563e-06   -4.05e-06  -3.592e-06  -2.807e-06  -2.025e-06 
+   5 |  6.804e-05  -3.659e-06  -3.207e-06  -2.755e-06  -2.303e-06 
+   6 | -3.659e-06   5.662e-05  -2.921e-06  -2.528e-06  -2.136e-06 
+   7 | -3.207e-06  -2.921e-06   4.891e-05  -2.262e-06   -1.87e-06 
+   8 | -2.755e-06  -2.528e-06  -2.262e-06   4.357e-05  -2.191e-06 
+   9 | -2.303e-06  -2.136e-06   -1.87e-06  -2.191e-06   3.943e-05 
+  10 | -1.851e-06  -1.778e-06  -1.656e-06  -1.833e-06  -2.008e-06 
+  11 | -1.399e-06    -1.4e-06  -1.333e-06   -1.67e-06  -2.005e-06 
+  12 | -9.457e-07  -1.033e-06  -1.073e-06  -1.395e-06  -1.716e-06 
+  13 | -4.932e-07  -6.548e-07  -7.552e-07  -1.223e-06  -1.688e-06 
+  14 | -4.052e-08  -2.661e-07  -3.833e-07  -1.147e-06  -1.907e-06 
+  15 |  4.127e-07    9.37e-08  -1.609e-07  -8.031e-07  -1.443e-06 
+  16 |  8.635e-07   4.691e-07   1.495e-07  -6.201e-07  -1.387e-06 
+  17 |  1.316e-06    8.04e-07   2.467e-07  -5.233e-08  -3.531e-07 
+  18 |   1.77e-06   1.114e-06   2.098e-07   7.579e-07   1.297e-06 
+  19 |  2.223e-06   1.341e-06  -2.441e-07   2.314e-06   4.847e-06 
+
+
+     |      10    |      11    |      12    |      13    |      14    |
+----------------------------------------------------------------------
+   0 | -1.317e-06  -1.865e-07   3.342e-07   1.414e-06   3.019e-06 
+   1 | -8.331e-07   3.643e-07   6.324e-07   1.753e-06   3.674e-06 
+   2 | -1.215e-06  -2.483e-07   1.178e-07   1.035e-06    2.47e-06 
+   3 | -1.158e-06  -2.696e-07   1.674e-08   8.554e-07   2.214e-06 
+   4 | -1.696e-06  -1.091e-06  -6.441e-07  -5.236e-08    6.76e-07 
+   5 | -1.851e-06  -1.399e-06  -9.457e-07  -4.932e-07  -4.052e-08 
+   6 | -1.778e-06    -1.4e-06  -1.033e-06  -6.548e-07  -2.661e-07 
+   7 | -1.656e-06  -1.333e-06  -1.073e-06  -7.552e-07  -3.833e-07 
+   8 | -1.833e-06   -1.67e-06  -1.395e-06  -1.223e-06  -1.147e-06 
+   9 | -2.008e-06  -2.005e-06  -1.716e-06  -1.688e-06  -1.907e-06 
+  10 |  3.779e-05  -1.778e-06  -1.643e-06  -1.642e-06  -1.767e-06 
+  11 | -1.778e-06   3.658e-05  -1.809e-06  -1.907e-06  -2.174e-06 
+  12 | -1.643e-06  -1.809e-06   3.645e-05  -1.993e-06  -2.266e-06 
+  13 | -1.642e-06  -1.907e-06  -1.993e-06   3.744e-05  -2.646e-06 
+  14 | -1.767e-06  -2.174e-06  -2.266e-06  -2.646e-06   3.906e-05 
+  15 | -1.543e-06  -1.972e-06  -2.211e-06  -2.623e-06  -3.198e-06 
+  16 | -1.527e-06  -2.049e-06   -2.35e-06  -2.853e-06  -3.545e-06 
+  17 | -1.012e-06  -1.454e-06   -2.02e-06  -2.472e-06  -2.816e-06 
+  18 | -1.818e-07  -4.351e-07  -1.393e-06  -1.705e-06  -1.409e-06 
+  19 |  1.619e-06   1.891e-06   1.489e-07   2.527e-07   2.092e-06 
+
+
+     |      15    |      16    |      17    |      18    |      19    |
+----------------------------------------------------------------------
+   0 |  3.169e-06   4.183e-06   3.114e-06   7.335e-07  -5.704e-06 
+   1 |  3.377e-06   4.399e-06   2.245e-06  -1.908e-06  -1.224e-05 
+   2 |   2.47e-06   3.323e-06   2.123e-06  -3.686e-07  -6.857e-06 
+   3 |  2.133e-06   2.909e-06   1.625e-06  -9.549e-07  -7.542e-06 
+   4 |  1.027e-06     1.6e-06   1.635e-06   1.329e-06   -3.03e-08 
+   5 |  4.127e-07   8.635e-07   1.316e-06    1.77e-06   2.223e-06 
+   6 |   9.37e-08   4.691e-07    8.04e-07   1.114e-06   1.341e-06 
+   7 | -1.609e-07   1.495e-07   2.467e-07   2.098e-07  -2.441e-07 
+   8 | -8.031e-07  -6.201e-07  -5.233e-08   7.579e-07   2.314e-06 
+   9 | -1.443e-06  -1.387e-06  -3.531e-07   1.297e-06   4.847e-06 
+  10 | -1.543e-06  -1.527e-06  -1.012e-06  -1.818e-07   1.619e-06 
+  11 | -1.972e-06  -2.049e-06  -1.454e-06  -4.351e-07   1.891e-06 
+  12 | -2.211e-06   -2.35e-06   -2.02e-06  -1.393e-06   1.489e-07 
+  13 | -2.623e-06  -2.853e-06  -2.472e-06  -1.705e-06   2.527e-07 
+  14 | -3.198e-06  -3.545e-06  -2.816e-06  -1.409e-06   2.092e-06 
+  15 |  4.388e-05  -3.713e-06  -3.459e-06  -2.797e-06  -8.765e-07 
+  16 | -3.713e-06   5.088e-05   -3.92e-06  -3.177e-06  -9.717e-07 
+  17 | -3.459e-06   -3.92e-06   6.341e-05  -5.968e-06  -7.952e-06 
+  18 | -2.797e-06  -3.177e-06  -5.968e-06   8.114e-05  -1.927e-05 
+  19 | -8.765e-07  -9.717e-07  -7.952e-06  -1.927e-05   8.892e-05 
+
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- ---------------------------- -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- POST-FIT AGREEMENT EVALUATION -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: --- REGION SR_emu:[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit:   chi2        = 0.000556[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit:   ndof        = 20[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- ---------------------------- -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- ---------------------------- -----------------------[0m
+[1;32m=== INFO::YamlConverter::Write: Writing postfit plot SR_emu yaml file to: FitExampleTemplate/Plots/SR_emu_postfit.yaml[0m
+=== DEBUG::Region::DrawPrePostFit: --------------------
+=== DEBUG::Region::DrawPrePostFit: Final bin contents
+=== DEBUG::Region::DrawPrePostFit: --------------------
+=== DEBUG::Region::DrawPrePostFit: 1:	1954.412330 +9.827098 -9.827098
+=== DEBUG::Region::DrawPrePostFit: 2:	3951.856527 +23.104351 -23.104351
+=== DEBUG::Region::DrawPrePostFit: 3:	6321.383554 +28.520819 -28.520819
+=== DEBUG::Region::DrawPrePostFit: 4:	8711.996514 +37.252046 -37.252046
+=== DEBUG::Region::DrawPrePostFit: 5:	11184.785502 +35.884589 -35.884589
+=== DEBUG::Region::DrawPrePostFit: 6:	13859.852470 +39.490636 -39.490636
+=== DEBUG::Region::DrawPrePostFit: 7:	16691.766074 +42.646029 -42.646029
+=== DEBUG::Region::DrawPrePostFit: 8:	19390.689224 +44.967973 -44.967973
+=== DEBUG::Region::DrawPrePostFit: 9:	21837.413974 +45.575520 -45.575520
+=== DEBUG::Region::DrawPrePostFit: 10:	23845.332342 +53.648945 -53.648945
+=== DEBUG::Region::DrawPrePostFit: 11:	25283.600024 +47.348117 -47.348117
+=== DEBUG::Region::DrawPrePostFit: 12:	25990.090488 +49.693275 -49.693275
+=== DEBUG::Region::DrawPrePostFit: 13:	26115.444093 +48.981571 -48.981571
+=== DEBUG::Region::DrawPrePostFit: 14:	25202.099711 +51.609093 -51.609093
+=== DEBUG::Region::DrawPrePostFit: 15:	23606.259593 +61.028221 -61.028221
+=== DEBUG::Region::DrawPrePostFit: 16:	21186.102989 +55.740421 -55.740421
+=== DEBUG::Region::DrawPrePostFit: 17:	18157.946124 +53.033251 -53.033251
+=== DEBUG::Region::DrawPrePostFit: 18:	14657.678798 +44.766130 -44.766130
+=== DEBUG::Region::DrawPrePostFit: 19:	10939.110726 +49.530866 -49.530866
+=== DEBUG::Region::DrawPrePostFit: 20:	7526.170635 +69.311716 -69.311716
+[1;32m=== INFO::Region::DrawPrePostFit: Writing file FitExampleTemplate/Histograms/SR_emu_postFit.root[0m
+Info in <TCanvas::Print>: png file FitExampleTemplate/Plots/SR_emu_postFit.png has been created
+[1;32m=== INFO::TRExFit::DrawSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::DrawSummary: Building Summary Plot...[0m
+Warning in <xRooNode::xRooNode>: Inferring initial errors of 20 parameters (gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_2,...) (give all nuisance parameters an error to avoid this msg)
+Info in <TCanvas::Print>: png file FitExampleTemplate/Plots/Summary_postFit.png has been created
+=== DEBUG::TRExFit::DrawSummary: 1:	326413.991692	+571.000975	-571.000975
+[1;32m=== INFO::TRExFit::DrawSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::DrawSummary: Building Summary Plot...[0m
+Warning in <xRooNode::xRooNode>: Inferring initial errors of 20 parameters (gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_1,...) (give all nuisance parameters an error to avoid this msg)
+Info in <TCanvas::Print>: png file FitExampleTemplate/Plots/Summary_postFit_VR.png has been created
+=== DEBUG::TRExFit::DrawSummary: 1:	326413.991692	+571.000975	-571.000975
+[1;32m=== INFO::TRExFit::BuildYieldTable: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::BuildYieldTable: Building Yields Table...[0m
+Warning in <xRooNode::xRooNode>: Inferring initial errors of 20 parameters (gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_8,...) (give all nuisance parameters an error to avoid this msg)
+[1;32m=== INFO::YamlConverter::Write: Writing postfit yield tables yaml file to: FitExampleTemplate/Tables/Table_postfit.yaml[0m
+[1;32m=== INFO::TRExFit::PrintSystTables: Printing syst tables[0m
+Warning in <xRooNode::xRooNode>: Inferring initial errors of 20 parameters (gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_9,...) (give all nuisance parameters an error to avoid this msg)

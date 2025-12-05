@@ -1,0 +1,14 @@
+ |       | t#bar{t}#gamma | 
+ | Hfakes | 3512.45 pm 783.979 | 
+ | Efakes | 7019.17 pm 651.016 | 
+ | lep-fakes | 401.049 pm 86.0031 | 
+ | Prompt-#gamma W | 2756.03 pm 802.257 | 
+ | Prompt-#gamma Z | 1219.02 pm 517.286 | 
+ | Prompt-#gamma t | 439.896 pm 212.144 | 
+ | Prompt-#gamma others | 221.759 pm 145.808 | 
+ | Prompt-#gamma wt | 36.2446 pm 18.1163 | 
+ | Prompt-#gamma t#bar{t} | 801.076 pm 91.3229 | 
+ | Prompt-#gamma t#bar{t}#gamma-decay | 9682.47 pm 981.503 | 
+ | Wt#gamma | 884.242 pm 402.033 | 
+ | t#bar{t}#gamma-prod | 12067.9 pm 912.234 | 
+ | Total | 39041.3 pm 197.794 | 

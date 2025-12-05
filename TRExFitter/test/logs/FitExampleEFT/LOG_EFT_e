@@ -1,0 +1,707 @@
+[1mxRooFit -- Create/Explore/Modify Workspaces -- Development ongoing[0m 
+                xRooFit : http://gitlab.cern.ch/will/xroofit
+                Version: 976b336 [2024-12-10 12:03:20 +0000]
+                    No rights reserved, feel free to use and modify it ;)
+
+
+[1;32m=== INFO::ConfigReader::ConfigReader: Started reading the config[0m
+[1;32m=== INFO::ConfigParser::ReadFile: Reading config file: test/configs/FitExampleEFT.config[0m
+=== DEBUG::ConfigReader::SetJobPlot: PlotOptionsSummary not specified setting Summary values to 'PlotOptions'
+=== DEBUG::ConfigReader::ReadGeneralOptions: You do not have 'Options' option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadLimitOptions: You do not have Limit option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadSignificanceOptions: You do not have Significance option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::SetRegionNTUP: Have a usual variable in reg SR : 
+=== DEBUG::ConfigReader::SetRegionNTUP: 2*(cos_theta_x>0)+(cos_theta_y>0) and size of corrVar=1
+=== DEBUG::ConfigReader::ReadSampleOptions: Found EFT SM Reference sample singletop_tchan_PowPy8_FS
+=== DEBUG::ConfigReader::ReadSampleOptions:    Created new Sample SM_singletop_tchan_PowPy8_FS_SR_bin0
+=== DEBUG::ConfigReader::ReadSampleOptions:     Adding EFT mu NormFactor: Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin0
+=== DEBUG::ConfigReader::ReadSampleOptions:    Created new Sample SM_singletop_tchan_PowPy8_FS_SR_bin1
+=== DEBUG::ConfigReader::ReadSampleOptions:     Adding EFT mu NormFactor: Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin1
+=== DEBUG::ConfigReader::ReadSampleOptions:    Created new Sample SM_singletop_tchan_PowPy8_FS_SR_bin2
+=== DEBUG::ConfigReader::ReadSampleOptions:     Adding EFT mu NormFactor: Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin2
+=== DEBUG::ConfigReader::ReadSampleOptions:    Created new Sample SM_singletop_tchan_PowPy8_FS_SR_bin3
+=== DEBUG::ConfigReader::ReadSampleOptions:     Adding EFT mu NormFactor: Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin3
+[1;32m=== INFO::trex-fitter::FitExample: Successfully read config file.[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Job name: FitExampleEFT[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following regions:[0m
+[1;32m=== INFO::Region::Print:     Region: SR[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following samples:[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_PowPy8_FS_GHOST[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::Sample::Print::      singletop_tchan_PowPy8_FS[0m
+[1;32m=== INFO::Sample::Print::      SM_singletop_tchan_PowPy8_FS_SR_bin0[0m
+[1;32m=== INFO::Sample::Print::      SM_singletop_tchan_PowPy8_FS_SR_bin1[0m
+[1;32m=== INFO::Sample::Print::      SM_singletop_tchan_PowPy8_FS_SR_bin2[0m
+[1;32m=== INFO::Sample::Print::      SM_singletop_tchan_PowPy8_FS_SR_bin3[0m
+[1;32m=== INFO::Sample::Print::      ttbar[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following systematics:[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  JVT[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::HistoReader::ReadTRExProducedHistograms: -----------------------------[0m
+[1;32m=== INFO::HistoReader::ReadTRExProducedHistograms: Reading histograms from file FitExampleEFT/Histograms/FitExampleEFT_histos.root ...[0m
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:   Reading region SR
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_PowPy8_FS_GHOST
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample singletop_tchan_PowPy8_FS
+=== DEBUG::Region::SetSampleHist: Adding EFT sample.
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample SM_singletop_tchan_PowPy8_FS_SR_bin0
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin0
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst JVT
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample SM_singletop_tchan_PowPy8_FS_SR_bin1
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin1
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst JVT
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample SM_singletop_tchan_PowPy8_FS_SR_bin2
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin2
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst JVT
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample SM_singletop_tchan_PowPy8_FS_SR_bin3
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin3
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst JVT
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample ttbar
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm ttbar_NORM
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst JVT
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW0p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0_GHOST in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_PowPy8_FS_GHOST in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist singletop_tchan_PowPy8_FS in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist SM_singletop_tchan_PowPy8_FS_SR_bin0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   found hist SM_singletop_tchan_PowPy8_FS_SR_bin0 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist SM_singletop_tchan_PowPy8_FS_SR_bin1 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   found hist SM_singletop_tchan_PowPy8_FS_SR_bin1 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist SM_singletop_tchan_PowPy8_FS_SR_bin2 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   found hist SM_singletop_tchan_PowPy8_FS_SR_bin2 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist SM_singletop_tchan_PowPy8_FS_SR_bin3 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   found hist SM_singletop_tchan_PowPy8_FS_SR_bin3 in region SR
+=== DEBUG::TRExFit::CreateEFTNominalSampleMaps:   hist ttbar in region SR
+Processing EFT inputs and fitting to get parametrisation...
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new EFT sample: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW+ctW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=-3.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new operator: ctW
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new term: ctW
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new term: ctW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = -3.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW+ctW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=-2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = -2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW+ctW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = 2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW+ctW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=3.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = 3.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: citW+citW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: citW=-1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new operator: citW
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new term: citW
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new term: citW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = -1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: citW+citW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: citW=-1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = -1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: citW + citW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: citW=c_{itW} 
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: citW=1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = 1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: citW + citW^2
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: citW=1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 2
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = 1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: singletop_tchan_ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=-3.0,citW=-1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new term: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = -3.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = -1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=-3.0,citW=1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = -3.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = 1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=-2.0,citW=-1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = -2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = -1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=-2.0,citW=-1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = -2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = -1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=-2.0,citW=1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = -2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = 1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=-2.0,citW=1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = -2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = 1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=2.0,citW=-1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = 2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = -1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=2.0,citW=-1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = 2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = -1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=2.0,citW=1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = 2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = 1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=2.0,citW=1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = 2.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = 1.5
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=3.0,citW=-1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = 3.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = -1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+=== DEBUG::TRExFit::ProcessEFTInputs: EFT things happening here!
+=== DEBUG::TRExFit::ProcessEFTInputs: Param: ctW*citW
+=== DEBUG::TRExFit::ProcessEFTInputs: Title: ctW=c_{tW},citW=c_{itW}
+=== DEBUG::TRExFit::ProcessEFTInputs: Name:  singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::TRExFit::ProcessEFTInputs: Value: ctW=3.0,citW=1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: SMRef: singletop_tchan_PowPy8_FS
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: ctW (0) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: coeff: citW (1) power: 1
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: ctW = 3.0
+=== DEBUG::TRExFit::ProcessEFTInputs: Found new coeff value setting: citW = 1.0
+=== DEBUG::TRExFit::ProcessEFTInputs: --------------------------------------------------------------------
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: ------------------------------------------------------------------------[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: f(x[]) = [0] + [1]*x[0] + [2]*x[0]*x[0] + [3]*x[1] + [4]*x[1]*x[1] + [5]*x[0]*x[1][0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: [0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: x[0] : ctW[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: x[1] : citW[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: [0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: [0] = 0[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: [1] coefficient for:[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap:       ctW^1[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: [2] coefficient for:[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap:       ctW^2[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: [3] coefficient for:[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap:       citW^1[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: [4] coefficient for:[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap:       citW^2[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: [5] coefficient for:[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap:       ctW^1[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap:       citW^1[0m
+[1;32m=== INFO::EFTProcessor::PrintCoeffMap: ------------------------------------------------------------------------[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: ------------------------------------------------------------------------[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameters  : x[0]	x[1]	[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Coefficients: ctW	citW	[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : -3.000000	0.000000	singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : -2.000000	0.000000	singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 2.000000	0.000000	singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 3.000000	0.000000	singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 0.000000	-1.500000	singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 0.000000	-1.000000	singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 0.000000	1.000000	singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 0.000000	1.500000	singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : -3.000000	-1.000000	singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : -3.000000	1.000000	singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : -2.000000	-1.500000	singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : -2.000000	-1.000000	singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : -2.000000	1.000000	singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : -2.000000	1.500000	singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 2.000000	-1.500000	singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 2.000000	-1.000000	singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 2.000000	1.000000	singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 2.000000	1.500000	singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 3.000000	-1.000000	singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: Parameter   : 3.000000	1.000000	singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0[0m
+[1;32m=== INFO::EFTProcessor::PrintValuesMap: ------------------------------------------------------------------------[0m
+=== DEBUG::TRExFit::ProcessEFTInputs:  ==== singletop_tchan_PowPy8_FS ====
+=== DEBUG::TRExFit::ProcessEFTInputs:  Trying to open FitExampleEFT/EFT/EFT_Fit_results_singletop_tchan_PowPy8_FS.txt...
+=== DEBUG::TRExFit::ProcessEFTInputs:  Overwriting existing EFT plotting an fitting (FitExampleEFT/EFT/EFT_Fit_results_singletop_tchan_PowPy8_FS.txt already exists)
+=== DEBUG::EFTProcessor::DrawEFTInputs: SM Ref: singletop_tchan_PowPy8_FS
+=== DEBUG::EFTProcessor::DrawEFTInputs:   Parameters: ctW+ctW^2(ctW_ctW2)
+=== DEBUG::EFTProcessor::DrawEFTInputs:    Region: SR
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+Info in <TCanvas::Print>: pdf file FitExampleEFT/EFT/SR_singletop_tchan_PowPy8_FS_ctW_ctW2.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/EFT/SR_singletop_tchan_PowPy8_FS_ctW_ctW2.png has been created
+Info in <TCanvas::Print>: pdf file FitExampleEFT/EFT/SR_singletop_tchan_PowPy8_FS_citW_citW2.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/EFT/SR_singletop_tchan_PowPy8_FS_citW_citW2.png has been created
+Info in <TCanvas::Print>: pdf file FitExampleEFT/EFT/SR_singletop_tchan_PowPy8_FS_citW_citW2.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/EFT/SR_singletop_tchan_PowPy8_FS_citW_citW2.png has been created
+Info in <TCanvas::Print>: pdf file FitExampleEFT/EFT/SR_singletop_tchan_PowPy8_FS_ctWcitW.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/EFT/SR_singletop_tchan_PowPy8_FS_ctWcitW.png has been created
+=== DEBUG::EFTProcessor::DrawEFTInputs:   Parameters: citW+citW^2(citW_citW2)
+=== DEBUG::EFTProcessor::DrawEFTInputs:    Region: SR
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:   Parameters: citW + citW^2(citW_citW2)
+=== DEBUG::EFTProcessor::DrawEFTInputs:    Region: SR
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:   Parameters: ctW*citW(ctWcitW)
+=== DEBUG::EFTProcessor::DrawEFTInputs:    Region: SR
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::DrawEFTInputs:     Working on: singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs: Found Header Equation: 0 ctW ctW*ctW citW citW*citW ctWcitW
+=== DEBUG::EFTProcessor::FitEFTInputs: SM Ref: singletop_tchan_PowPy8_FS
+=== DEBUG::EFTProcessor::FitEFTInputs:   Region: SR
+=== DEBUG::EFTProcessor::FitEFTInputs:     Bin: 0
+=== DEBUG::EFTProcessor::FitEFTInputs: N Variations: 21 N Operators: 2
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       - Fitting using Function: [0] + [1]*x[0] + [2]*x[0]*x[0] + [3]*x[1] + [4]*x[1]*x[1] + [5]*x[0]*x[1]
+=== DEBUG::EFTProcessor::FitEFTInputs: N par: 6
+=== DEBUG::EFTProcessor::FitEFTInputs: N dim: 2
+=== DEBUG::EFTProcessor::FitEFTInputs:       - Running fit...
+=== DEBUG::EFTProcessor::FitEFTInputs:       - Fit results:
+****************************************
+Minimizer is Minuit2 / Migrad
+Chi2                      =     0.150964
+NDf                       =           15
+Edm                       =  3.98807e-21
+NCalls                    =          157
+p0                        =       1.0006   +/-   0.0121945   
+p1                        =     0.216369   +/-   0.00837633  
+p2                        =    0.0231683   +/-   0.00351484  
+p3                        =    0.0892769   +/-   0.0151445   
+p4                        =    0.0171433   +/-   0.011814    
+p5                        =    0.0139629   +/-   0.00729315  
+=== DEBUG::EFTProcessor::FitEFTInputs:         - 1D fit results:
+=== DEBUG::EFTProcessor::FitEFTInputs:           [0] + [1]*x[0] + [2]*x[0]*x[0]
+=== DEBUG::EFTProcessor::FitEFTInputs:            [0] (=[0]): 1.00
+=== DEBUG::EFTProcessor::FitEFTInputs:            [1] (=[1]): 0.22
+=== DEBUG::EFTProcessor::FitEFTInputs:            [2] (=[2]): 0.02
+=== DEBUG::EFTProcessor::FitEFTInputs: N terms: 3 eqn [0]+[1]*c_{tW}+[2]*c_{tW}*c_{tW}
+=== DEBUG::EFTProcessor::FitEFTInputs:         - 1D fit results:
+=== DEBUG::EFTProcessor::FitEFTInputs:           [0] + [1]*x[0] + [2]*x[0]*x[0]
+=== DEBUG::EFTProcessor::FitEFTInputs:            [0] (=[0]): 1.00
+=== DEBUG::EFTProcessor::FitEFTInputs:            [1] (=[3]): 0.09
+=== DEBUG::EFTProcessor::FitEFTInputs:            [2] (=[4]): 0.02
+=== DEBUG::EFTProcessor::FitEFTInputs: N terms: 3 eqn [0]+[1]*c_{itW}+[2]*c_{itW}*c_{itW}
+=== DEBUG::EFTProcessor::FitEFTInputs:     Bin: 1
+=== DEBUG::EFTProcessor::FitEFTInputs: N Variations: 21 N Operators: 2
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       - Fitting using Function: [0] + [1]*x[0] + [2]*x[0]*x[0] + [3]*x[1] + [4]*x[1]*x[1] + [5]*x[0]*x[1]
+=== DEBUG::EFTProcessor::FitEFTInputs: N par: 6
+=== DEBUG::EFTProcessor::FitEFTInputs: N dim: 2
+=== DEBUG::EFTProcessor::FitEFTInputs:       - Running fit...
+=== DEBUG::EFTProcessor::FitEFTInputs:       - Fit results:
+****************************************
+Minimizer is Minuit2 / Migrad
+Chi2                      =     0.209336
+NDf                       =           15
+Edm                       =  1.38341e-20
+NCalls                    =          151
+p0                        =      1.00075   +/-   0.0120667   
+p1                        =     0.222231   +/-   0.00812678  
+p2                        =    0.0253085   +/-   0.0034089   
+p3                        =   -0.0910612   +/-   0.0145417   
+p4                        =    0.0171053   +/-   0.011305    
+p5                        =   -0.0146577   +/-   0.00701087  
+=== DEBUG::EFTProcessor::FitEFTInputs:         - 1D fit results:
+=== DEBUG::EFTProcessor::FitEFTInputs:           [0] + [1]*x[0] + [2]*x[0]*x[0]
+=== DEBUG::EFTProcessor::FitEFTInputs:            [0] (=[0]): 1.00
+=== DEBUG::EFTProcessor::FitEFTInputs:            [1] (=[1]): 0.22
+=== DEBUG::EFTProcessor::FitEFTInputs:            [2] (=[2]): 0.03
+=== DEBUG::EFTProcessor::FitEFTInputs: N terms: 3 eqn [0]+[1]*c_{tW}+[2]*c_{tW}*c_{tW}
+=== DEBUG::EFTProcessor::FitEFTInputs:         - 1D fit results:
+=== DEBUG::EFTProcessor::FitEFTInputs:           [0] + [1]*x[0] + [2]*x[0]*x[0]
+=== DEBUG::EFTProcessor::FitEFTInputs:            [0] (=[0]): 1.00
+=== DEBUG::EFTProcessor::FitEFTInputs:            [1] (=[3]): -0.09
+=== DEBUG::EFTProcessor::FitEFTInputs:            [2] (=[4]): 0.02
+=== DEBUG::EFTProcessor::FitEFTInputs: N terms: 3 eqn [0]+[1]*c_{itW}+[2]*c_{itW}*c_{itW}
+=== DEBUG::EFTProcessor::FitEFTInputs:     Bin: 2
+=== DEBUG::EFTProcessor::FitEFTInputs: N Variations: 21 N Operators: 2
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       - Fitting using Function: [0] + [1]*x[0] + [2]*x[0]*x[0] + [3]*x[1] + [4]*x[1]*x[1] + [5]*x[0]*x[1]
+=== DEBUG::EFTProcessor::FitEFTInputs: N par: 6
+=== DEBUG::EFTProcessor::FitEFTInputs: N dim: 2
+=== DEBUG::EFTProcessor::FitEFTInputs:       - Running fit...
+=== DEBUG::EFTProcessor::FitEFTInputs:       - Fit results:
+****************************************
+Minimizer is Minuit2 / Migrad
+Chi2                      =     0.306434
+NDf                       =           15
+Edm                       =  2.16411e-22
+NCalls                    =          153
+p0                        =      1.00016   +/-   0.0141064   
+p1                        =    0.0744436   +/-   0.0083497   
+p2                        =   0.00927469   +/-   0.00389063  
+p3                        =     0.108569   +/-   0.0162709   
+p4                        =    0.0230388   +/-   0.0150946   
+p5                        =    0.0197328   +/-   0.00837427  
+=== DEBUG::EFTProcessor::FitEFTInputs:         - 1D fit results:
+=== DEBUG::EFTProcessor::FitEFTInputs:           [0] + [1]*x[0] + [2]*x[0]*x[0]
+=== DEBUG::EFTProcessor::FitEFTInputs:            [0] (=[0]): 1.00
+=== DEBUG::EFTProcessor::FitEFTInputs:            [1] (=[1]): 0.07
+=== DEBUG::EFTProcessor::FitEFTInputs:            [2] (=[2]): 0.01
+=== DEBUG::EFTProcessor::FitEFTInputs: N terms: 3 eqn [0]+[1]*c_{tW}+[2]*c_{tW}*c_{tW}
+=== DEBUG::EFTProcessor::FitEFTInputs:         - 1D fit results:
+=== DEBUG::EFTProcessor::FitEFTInputs:           [0] + [1]*x[0] + [2]*x[0]*x[0]
+=== DEBUG::EFTProcessor::FitEFTInputs:            [0] (=[0]): 1.00
+=== DEBUG::EFTProcessor::FitEFTInputs:            [1] (=[3]): 0.11
+=== DEBUG::EFTProcessor::FitEFTInputs:            [2] (=[4]): 0.02
+=== DEBUG::EFTProcessor::FitEFTInputs: N terms: 3 eqn [0]+[1]*c_{itW}+[2]*c_{itW}*c_{itW}
+=== DEBUG::EFTProcessor::FitEFTInputs:     Bin: 3
+=== DEBUG::EFTProcessor::FitEFTInputs: N Variations: 21 N Operators: 2
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW3p0_IctW0p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW0p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW0p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW0p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW0p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW-2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW-1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW2p0_IctW1p5_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW3p0_IctW-1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       Reading in EFT variation: singletop_tchan_ctW3p0_IctW1p0_cptb0p0_cbW0p0_IcbW0p0_cqQ0p0
+=== DEBUG::EFTProcessor::FitEFTInputs:       - Fitting using Function: [0] + [1]*x[0] + [2]*x[0]*x[0] + [3]*x[1] + [4]*x[1]*x[1] + [5]*x[0]*x[1]
+=== DEBUG::EFTProcessor::FitEFTInputs: N par: 6
+=== DEBUG::EFTProcessor::FitEFTInputs: N dim: 2
+=== DEBUG::EFTProcessor::FitEFTInputs:       - Running fit...
+=== DEBUG::EFTProcessor::FitEFTInputs:       - Fit results:
+****************************************
+Minimizer is Minuit2 / Migrad
+Chi2                      =     0.221623
+NDf                       =           15
+Edm                       =  9.73566e-22
+NCalls                    =          155
+p0                        =      1.00008   +/-   0.0141491   
+p1                        =    0.0696349   +/-   0.00820177  
+p2                        =   0.00757805   +/-   0.00385743  
+p3                        =   -0.0974514   +/-   0.0160306   
+p4                        =    0.0227056   +/-   0.0150113   
+p5                        =   -0.0156697   +/-   0.00827613  
+Info in <TCanvas::Print>: pdf file FitExampleEFT/EFT/Fits_SR_singletop_tchan_PowPy8_FS_ctW.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/EFT/Fits_SR_singletop_tchan_PowPy8_FS_ctW.png has been created
+Info in <TCanvas::Print>: pdf file FitExampleEFT/EFT/Fits_SR_singletop_tchan_PowPy8_FS_citW.pdf has been created
+Info in <TCanvas::Print>: png file FitExampleEFT/EFT/Fits_SR_singletop_tchan_PowPy8_FS_citW.png has been created
+=== DEBUG::EFTProcessor::FitEFTInputs:         - 1D fit results:
+=== DEBUG::EFTProcessor::FitEFTInputs:           [0] + [1]*x[0] + [2]*x[0]*x[0]
+=== DEBUG::EFTProcessor::FitEFTInputs:            [0] (=[0]): 1.00
+=== DEBUG::EFTProcessor::FitEFTInputs:            [1] (=[1]): 0.07
+=== DEBUG::EFTProcessor::FitEFTInputs:            [2] (=[2]): 0.01
+=== DEBUG::EFTProcessor::FitEFTInputs: N terms: 3 eqn [0]+[1]*c_{tW}+[2]*c_{tW}*c_{tW}
+=== DEBUG::EFTProcessor::FitEFTInputs:         - 1D fit results:
+=== DEBUG::EFTProcessor::FitEFTInputs:           [0] + [1]*x[0] + [2]*x[0]*x[0]
+=== DEBUG::EFTProcessor::FitEFTInputs:            [0] (=[0]): 1.00
+=== DEBUG::EFTProcessor::FitEFTInputs:            [1] (=[3]): -0.10
+=== DEBUG::EFTProcessor::FitEFTInputs:            [2] (=[4]): 0.02
+=== DEBUG::EFTProcessor::FitEFTInputs: N terms: 3 eqn [0]+[1]*c_{itW}+[2]*c_{itW}*c_{itW}
+=== DEBUG::EFTProcessor::ApplyMuFactExpressions:     Defining EFT mu NormFactor Expression for: Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin0
+=== DEBUG::EFTProcessor::ApplyMuFactExpressions:              1.000601 + 0.216369*ctW + 0.023168*ctW*ctW + 0.089277*citW + 0.017143*citW*citW + 0.013963*ctW*citW:ctW[0.000000,-10.000000,10.000000],citW[0.000000,-10.000000,10.000000]
+=== DEBUG::EFTProcessor::ApplyMuFactExpressions:       --> Updating NF Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin0
+=== DEBUG::EFTProcessor::ApplyMuFactExpressions:          --> Now NF Expression_1.000601 + 0.216369*ctW + 0.023168*ctW*ctW + 0.089277*citW + 0.017143*citW*citW + 0.013963*ctW*citW
+=== DEBUG::EFTProcessor::ApplyMuFactExpressions:     Defining EFT mu NormFactor Expression for: Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin1
+=== DEBUG::EFTProcessor::ApplyMuFactExpressions:              1.000747 + 0.222231*ctW + 0.025308*ctW*ctW + -0.091061*citW + 0.017105*citW*citW + -0.014658*ctW*citW:ctW[0.000000,-10.000000,10.000000],citW[0.000000,-10.000000,10.000000]
+=== DEBUG::EFTProcessor::ApplyMuFactExpressions:       --> Updating NF Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin1
+=== DEBUG::EFTProcessor::ApplyMuFactExpressions:          --> Now NF Expression_1.000747 + 0.222231*ctW + 0.025308*ctW*ctW + -0.091061*citW + 0.017105*citW*citW + -0.014658*ctW*citW
+=== DEBUG::EFTProcessor::ApplyMuFactExpressions:     Defining EFT mu NormFactor Expression for: Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin2
+=== DEBUG::EFTProcessor::ApplyMuFactExpressions:              1.000164 + 0.074444*ctW + 0.009275*ctW*ctW + 0.108569*citW + 0.023039*citW*citW + 0.019733*ctW*citW:ctW[0.000000,-10.000000,10.000000],citW[0.000000,-10.000000,10.000000]
+=== DEBUG::EFTProcessor::ApplyMuFactExpressions:       --> Updating NF Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin2
+=== DEBUG::EFTProcessor::ApplyMuFactExpressions:          --> Now NF Expression_1.000164 + 0.074444*ctW + 0.009275*ctW*ctW + 0.108569*citW + 0.023039*citW*citW + 0.019733*ctW*citW
+=== DEBUG::EFTProcessor::ApplyMuFactExpressions:     Defining EFT mu NormFactor Expression for: Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin3
+=== DEBUG::EFTProcessor::ApplyMuFactExpressions:              1.000082 + 0.069635*ctW + 0.007578*ctW*ctW + -0.097451*citW + 0.022706*citW*citW + -0.015670*ctW*citW:ctW[0.000000,-10.000000,10.000000],citW[0.000000,-10.000000,10.000000]
+=== DEBUG::EFTProcessor::ApplyMuFactExpressions:       --> Updating NF Expression_muEFT_singletop_tchan_PowPy8_FS_SR_bin3
+=== DEBUG::EFTProcessor::ApplyMuFactExpressions:          --> Now NF Expression_1.000082 + 0.069635*ctW + 0.007578*ctW*ctW + -0.097451*citW + 0.022706*citW*citW + -0.015670*ctW*citW

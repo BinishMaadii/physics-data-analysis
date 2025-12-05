@@ -1,0 +1,517 @@
+[1mxRooFit -- Create/Explore/Modify Workspaces -- Development ongoing[0m 
+                xRooFit : http://gitlab.cern.ch/will/xroofit
+                Version: 976b336 [2024-12-10 12:03:20 +0000]
+                    No rights reserved, feel free to use and modify it ;)
+
+
+[1;32m=== INFO::ConfigReader::ConfigReader: Started reading the config[0m
+[1;32m=== INFO::ConfigParser::ReadFile: Reading config file: test/configs/FitExampleStatOnly.config[0m
+=== DEBUG::ConfigReader::SetJobPlot: PlotOptionsSummary not specified setting Summary values to 'PlotOptions'
+=== DEBUG::ConfigReader::ReadGeneralOptions: You do not have 'Options' option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadLimitOptions: You do not have Limit option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadSignificanceOptions: You do not have Significance option in the config. It is ok, we just want to let you know.
+[1;32m=== INFO::ConfigReader::PostConfig: StatOnly option is setting to OFF the MC-stat (gammas) as well.[0m
+[1;32m=== INFO::ConfigReader::PostConfig: To keep them on use the command line option 'Systematics=NONE'[0m
+[1;32m=== INFO::ConfigReader::PostConfig: or comment out all Systematics in config file.[0m
+[1;32m=== INFO::trex-fitter::FitExample: Successfully read config file.[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Job name: FitExampleStatOnly[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following regions:[0m
+[1;32m=== INFO::Region::Print:     Region: SR_1[0m
+[1;32m=== INFO::Region::Print:     Region: SR_2[0m
+[1;32m=== INFO::Region::Print:     Region: VR[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following samples:[0m
+[1;32m=== INFO::Sample::Print::      Data[0m
+[1;32m=== INFO::Sample::Print::      Bkg1[0m
+[1;32m=== INFO::Sample::Print::      Bkg2[0m
+[1;32m=== INFO::Sample::Print::      Signal[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following systematics:[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  Dummy[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  JES[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  Bkg1Xsec[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  Bkg2Xsec[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+Fitting...
+[#2] INFO:HistFactory -- full list of observables:
+(obs_x_SR_1,obs_x_SR_2)
+[#2] PROGRESS:HistFactory -- 
+-----------------------------------------
+	Entering combination
+-----------------------------------------
+
+
+RooWorkspace(combined) combined contents
+
+variables
+---------
+(channelCat,nom_alpha_Dummy,nominalLumi,obs_x_SR_1,obs_x_SR_2)
+
+datasets
+--------
+RooDataSet::obsData(obs_x_SR_1,obs_x_SR_2,channelCat)
+
+named sets
+----------
+ModelConfig_GlobalObservables:(nominalLumi,nom_alpha_Dummy)
+ModelConfig_Observables:(obs_x_SR_1,obs_x_SR_2,channelCat)
+globalObservables:(nominalLumi,nom_alpha_Dummy)
+observables:(obs_x_SR_1,obs_x_SR_2,channelCat)
+
+[#2] PROGRESS:HistFactory -- 
+-----------------------------------------
+	Importing combined model
+-----------------------------------------
+
+[#2] INFO:HistFactory -- setting Lumi constant
+[#2] PROGRESS:HistFactory -- 
+-----------------------------------------
+	create toy data
+-----------------------------------------
+
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(SR_1_model_Int[obs_x_SR_1]) using numeric integrator RooBinIntegrator to calculate Int(obs_x_SR_1)
+RooDataSet::AsimovData0[obs_x_SR_1,channelCat,weight:binWeightAsimov] = 4 entries (315.2 weighted)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(SR_2_model_Int[obs_x_SR_2]) using numeric integrator RooBinIntegrator to calculate Int(obs_x_SR_2)
+RooDataSet::AsimovData1[obs_x_SR_2,channelCat,weight:binWeightAsimov] = 4 entries (315.2 weighted)
+[#2] INFO:HistFactory -- Setting Parameter(s) of Interest as: SigXsecOverSM 
+
+=== Using the following for ModelConfig ===
+Observables:             RooArgSet:: = (obs_x_SR_1,obs_x_SR_2,channelCat)
+Parameters of Interest:  RooArgSet:: = (SigXsecOverSM)
+Nuisance Parameters:     RooArgSet:: = (alpha_Dummy)
+Global Observables:      RooArgSet:: = (nominalLumi,nom_alpha_Dummy)
+PDF:                     RooSimultaneous::simPdf[ indexCat=channelCat SR_1=model_SR_1 SR_2=model_SR_2 ] = 0.5505
+
+=== DEBUG::TRExFit::DumpData: Dumping data with the following parameters
+=== DEBUG::TRExFit::DumpData:     * Regions data type 
+=== DEBUG::TRExFit::DumpData:        - Region: SR_1       DataType: 0
+=== DEBUG::TRExFit::DumpData:        - Region: SR_2       DataType: 0
+=== DEBUG::TRExFit::DumpData:     * No NP values injected 
+=== DEBUG::TRExFit::DumpData:     * No POI values injected 
+[#1] INFO:ObjectHandling -- RooWorkspace::import(combined) importing RooRealVar::weightVar
+[1;32m=== INFO::TRExFit::Fit: [0m
+[1;32m=== INFO::TRExFit::Fit: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::Fit: Performing nominal fit...[0m
+[1;32m=== INFO::FittingTool::SetNLLOffset: Likelihood offset set to: initial[0m
+=== DEBUG::TRExFit::PerformFit: Setting the variables to use MINOS with
+[#1] INFO:ObjectHandling -- RooWorkspace::import(combined) importing dataset newasimovData
+=== DEBUG::FittingTool::FitPDF: -> Entering in FitPDF function
+
+=== Using the following for ModelConfig ===
+Observables:             RooArgSet:: = (obs_x_SR_1,obs_x_SR_2,channelCat)
+Parameters of Interest:  RooArgSet:: = (SigXsecOverSM)
+Nuisance Parameters:     RooArgSet:: = (alpha_Dummy)
+Global Observables:      RooArgSet:: = (nominalLumi,nom_alpha_Dummy)
+PDF:                     RooSimultaneous::simPdf[ indexCat=channelCat SR_1=model_SR_1 SR_2=model_SR_2 ] = 0.5505
+
+[#1] INFO:Minimization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:Minimization --  Including the following constraint terms in minimization: (lumiConstraint,alpha_DummyConstraint)
+[#1] INFO:Minimization -- The following global observables have been defined and their values are taken from the model: (nominalLumi,nom_alpha_Dummy)
+[#1] INFO:Fitting -- RooAbsPdf::fitTo(simPdf) fixing normalization set for coefficient determination to observables in data
+[#1] INFO:Fitting -- using CPU computation library compiled with -mavx512
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: SigXsecOverSM[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 1.000000[0m
+=== DEBUG::FitUtils::SetStartingAndConstParams: setting to constant : alpha_Dummy at value 0.000000
+=== DEBUG::FittingTool::FitPDF:    -> Initial value of the NLL = 468.870267
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: Fit try no.1[0m
+[1;32m=== INFO::FittingTool::FitPDF: ======================[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+Minuit2Minimizer: Minimize with max-calls 500 convergence for edm < 0.01 strategy 1
+Info in <Minuit2>: MnSeedGenerator Computing seed using NumericalGradient calculator
+Info in <Minuit2>: MnSeedGenerator Initial state: FCN =     -0.4647080266 Edm =      0.7038912427 NCalls =      5
+Info in <Minuit2>: MnSeedGenerator Initial state  
+  Minimum value : -0.4647080266
+  Edm           : 0.7038912427
+  Internal parameters:	[     -1.370461484]	
+  Internal gradient  :	[      13.25821563]	
+  Internal covariance matrix:
+[[    0.016017525]]]
+Info in <Minuit2>: VariableMetricBuilder Start iterating until Edm is < 1e-05 with call limit = 500
+Info in <Minuit2>: VariableMetricBuilder    0 - FCN =     -0.4647080266 Edm =      0.7038912427 NCalls =      5
+Info in <Minuit2>: VariableMetricBuilder    1 - FCN =      -1.472438869 Edm =   0.0005304824753 NCalls =     13
+Info in <Minuit2>: VariableMetricBuilder    2 - FCN =      -1.474426839 Edm =   1.391185968e-08 NCalls =     17
+Info in <Minuit2>: VariableMetricBuilder After Hessian
+Info in <Minuit2>: VariableMetricBuilder    3 - FCN =      -1.474426839 Edm =   2.856960496e-08 NCalls =     22
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -1.47442683908613303
+Edm   = 2.85696049561963101e-08
+Nfcn  = 22
+SigXsecOverSM	  = 4.30882e-08	 +/-  0.752201	(limited)
+Info in <Minuit2>: Minuit2Minimizer::Hesse Using max-calls 500
+Info in <Minuit2>: Minuit2Minimizer::Hesse Hesse is valid - matrix is accurate
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS LOWER error for parameter #0 : SigXsecOverSM using max-calls 500, tolerance 0.01
+Info in <Minuit2>: MnMinos Determination of lower Minos error for parameter 0
+Info in <Minuit2>: MnFunctionCross Run Migrad with fixed parameters:
+  Pos 0: SigXsecOverSM = 0
+Info in <Minuit2>: MnSeedGenerator Computing seed using NumericalGradient calculator
+Info in <Minuit2>: MnSeedGenerator Initial state: FCN =      -1.474426868 Edm =                 0 NCalls =      1
+Info in <Minuit2>: MnSeedGenerator Initial state  
+  Minimum value : -1.474426868
+  Edm           : 0
+  Internal parameters:	[]	
+  Internal gradient  :	[]	
+  Internal covariance matrix:]]
+Warning in <Minuit2>: VariableMetricBuilder No free parameters.
+Info in <Minuit2>: MnFunctionCross Result after Migrad FCN =      -1.474426868 Edm =      -1.474426868 NCalls =      1 
+  Pos |    Name    |  type   |      Value       |    Error +/-
+    0 | SigXsecOverSM |  fixed  |                0 | 0.7522138604 (at lower limit)
+Warning in <Minuit2>: MnMinos parameter SigXsecOverSM is at Lower limit
+Info in <Minuit2>: MnMinos end of Minos scan for low interval for parameter SigXsecOverSM
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS UPPER error for parameter #0 : SigXsecOverSM using max-calls 500, tolerance 0.01
+Info in <Minuit2>: MnMinos Determination of upper Minos error for parameter 0
+Info in <Minuit2>: MnFunctionCross Run Migrad with fixed parameters:
+  Pos 0: SigXsecOverSM = 0.752214
+Info in <Minuit2>: MnSeedGenerator Computing seed using NumericalGradient calculator
+Info in <Minuit2>: MnSeedGenerator Initial state: FCN =     -0.7760984035 Edm =                 0 NCalls =      1
+Info in <Minuit2>: MnSeedGenerator Initial state  
+  Minimum value : -0.7760984035
+  Edm           : 0
+  Internal parameters:	[]	
+  Internal gradient  :	[]	
+  Internal covariance matrix:]]
+Warning in <Minuit2>: VariableMetricBuilder No free parameters.
+Info in <Minuit2>: MnFunctionCross Result after Migrad FCN =     -0.7760984035 Edm =     -0.7760984035 NCalls =      1 
+  Pos |    Name    |  type   |      Value       |    Error +/-
+    0 | SigXsecOverSM |  fixed  |     0.7522139035 | 0.7522138604
+Info in <Minuit2>: MnFunctionCross Run Migrad again (2nd) with fixed parameters:
+  Pos 0: SigXsecOverSM = 0.636497
+Info in <Minuit2>: MnSeedGenerator Computing seed using NumericalGradient calculator
+Info in <Minuit2>: MnSeedGenerator Initial state: FCN =     -0.9083254556 Edm =                 0 NCalls =      1
+Info in <Minuit2>: MnSeedGenerator Initial state  
+  Minimum value : -0.9083254556
+  Edm           : 0
+  Internal parameters:	[]	
+  Internal gradient  :	[]	
+  Internal covariance matrix:]]
+Warning in <Minuit2>: VariableMetricBuilder No free parameters.
+Info in <Minuit2>: MnFunctionCross Result after 2nd Migrad FCN =     -0.9083254556 Edm =     -0.9083254556 NCalls =      1 
+  Pos |    Name    |  type   |      Value       |    Error +/-
+    0 | SigXsecOverSM |  fixed  |     0.6364972034 | 0.7522138604
+Info in <Minuit2>: MnFunctionCross Run Migrad again (3rd) with fixed parameters:
+  Pos 0: SigXsecOverSM = 0.578649
+Info in <Minuit2>: MnSeedGenerator Computing seed using NumericalGradient calculator
+Info in <Minuit2>: MnSeedGenerator Initial state: FCN =     -0.9711849868 Edm =                 0 NCalls =      1
+Info in <Minuit2>: MnSeedGenerator Initial state  
+  Minimum value : -0.9711849868
+  Edm           : 0
+  Internal parameters:	[]	
+  Internal gradient  :	[]	
+  Internal covariance matrix:]]
+Warning in <Minuit2>: VariableMetricBuilder No free parameters.
+Info in <Minuit2>: MnFunctionCross Result after Migrad (3rd): FCN =     -0.9711849868 Edm =     -0.9711849868 NCalls =      1 
+  Pos |    Name    |  type   |      Value       |    Error +/-
+    0 | SigXsecOverSM |  fixed  |     0.5786494797 | 0.7522138604
+Info in <Minuit2>: MnMinos end of Minos scan for up interval for parameter SigXsecOverSM
+Minos:  Parameter : SigXsecOverSM  is at Lower limit; error is -4.30882e-08
+Minos: Lower error for parameter SigXsecOverSM  :  -4.30882e-08
+Minos: Upper error for parameter SigXsecOverSM  :  0.575666
+Warning in <Minuit2>: RunMinosError Lower error for parameter SigXsecOverSM is at the Lower limit!
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF:          FIT FINALIZED SUCCESSFULLY : [0m
+[1;32m=== INFO::FittingTool::FitPDF:             - minuit status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - hess status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - Edm = 0.000000[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - minos status 160[0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+Real time 0:00:00, CP time 0.030
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF:   Final value of the NLL = 467.860548[0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit: -----------------------     ERROR DECOMPOSITION    -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit:   POI :  +/-tot.err  (+/-stat  +/-syst)[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit:   SigXsecOverSM :  +/-0.752214  (+/-0.752214  +/-0)[0m
+[1;32m=== INFO::TRExFit::PerformFit:   Full breakdown will be written to file in the Fits/ folder.[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+=== DEBUG::FitUtils::SaturatedModelGoF: Goodness-of-fit evaluation
+=== DEBUG::FitUtils::SaturatedModelGoF: 	Best fit NLL: 467.860548
+=== DEBUG::FitUtils::SaturatedModelGoF: 	Saturated model NLL: 465.923934
+=== DEBUG::FitUtils::SaturatedModelGoF: 	NDOF: 7
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- GOODNESS OF FIT EVALUATION -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit:   probability = 0.794258[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+=== DEBUG::TRExFit::ProduceSystSubCategoryMap: filling SubCategory map
+=== DEBUG::FittingTool::SetSubCategories: finding unique SubCategories
+[1;32m=== INFO::FittingTool::ExportErrorDecompositionGroupInTextFile: Producing group uncertainty breakdown for POI: SigXsecOverSM[0m
+[1;32m=== INFO::FittingTool::ExportErrorDecompositionGroupInTextFile: The txt file will be stored here: FitExampleStatOnly/Fits/FitExampleStatOnly_group_errDecomp_SigXsecOverSM.txt[0m
+[1;32m=== INFO::YamlConverter::Write: Writing impact yaml file to: FitExampleStatOnly/Fits/FitExampleStatOnly_group_errDecomp_SigXsecOverSM.yaml[0m
+=== DEBUG::RankingManager::PlotRanking: No ranking container set, will not produce ranking
+[1;32m=== INFO::TRExFit::ReadFitResults: ------------------------------------------------------[0m
+[1;32m=== INFO::TRExFit::ReadFitResults: Reading fit results from file [0m
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: Reading Nuisance Parameters...
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: Reading Correlation Matrix...
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: Reading Negative Log-Likelihood (NLL) value...
+=== DEBUG::FitResults::ReadFromTXT: --------------------
+=== DEBUG::FitResults::ReadFromTXT: Found 1 systematics.
+=== DEBUG::FitResults::ReadFromTXT: Negative Log-Likelihood value NLL = 467.860550
+[1;32m=== INFO::TRExFit::RunToys: [0m
+[1;32m=== INFO::TRExFit::RunToys: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::RunToys: Generating and fitting toys...[0m
+[1;32m=== INFO::TRExFit::RunToys: -------------------------------------------[0m
+[#2] INFO:HistFactory -- full list of observables:
+(obs_x_SR_1,obs_x_SR_2)
+[#2] PROGRESS:HistFactory -- 
+-----------------------------------------
+	Entering combination
+-----------------------------------------
+
+
+RooWorkspace(combined) combined contents
+
+variables
+---------
+(channelCat,nom_alpha_Dummy,nominalLumi,obs_x_SR_1,obs_x_SR_2)
+
+datasets
+--------
+RooDataSet::obsData(obs_x_SR_1,obs_x_SR_2,channelCat)
+
+named sets
+----------
+ModelConfig_GlobalObservables:(nominalLumi,nom_alpha_Dummy)
+ModelConfig_Observables:(obs_x_SR_1,obs_x_SR_2,channelCat)
+globalObservables:(nominalLumi,nom_alpha_Dummy)
+observables:(obs_x_SR_1,obs_x_SR_2,channelCat)
+
+[#2] PROGRESS:HistFactory -- 
+-----------------------------------------
+	Importing combined model
+-----------------------------------------
+
+[#2] INFO:HistFactory -- setting Lumi constant
+[#2] PROGRESS:HistFactory -- 
+-----------------------------------------
+	create toy data
+-----------------------------------------
+
+RooDataSet::AsimovData0[obs_x_SR_1,channelCat,weight:binWeightAsimov] = 4 entries (315.2 weighted)
+RooDataSet::AsimovData1[obs_x_SR_2,channelCat,weight:binWeightAsimov] = 4 entries (315.2 weighted)
+[#2] INFO:HistFactory -- Setting Parameter(s) of Interest as: SigXsecOverSM 
+
+=== Using the following for ModelConfig ===
+Observables:             RooArgSet:: = (obs_x_SR_1,obs_x_SR_2,channelCat)
+Parameters of Interest:  RooArgSet:: = (SigXsecOverSM)
+Nuisance Parameters:     RooArgSet:: = (alpha_Dummy)
+Global Observables:      RooArgSet:: = (nominalLumi,nom_alpha_Dummy)
+PDF:                     RooSimultaneous::simPdf[ indexCat=channelCat SR_1=model_SR_1 SR_2=model_SR_2 ] = 0.5505
+
+[#1] INFO:Minimization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:Minimization --  Including the following constraint terms in minimization: (lumiConstraint,alpha_DummyConstraint)
+[#1] INFO:Minimization -- The following global observables have been defined and their values are taken from the model: (nominalLumi,nom_alpha_Dummy)
+[#1] INFO:Fitting -- RooAbsPdf::fitTo(simPdf) fixing normalization set for coefficient determination to observables in data
+=== DEBUG::FitToys::RunToys: Setting NF: SigXsecOverSM to: 0.000000 for the toys generation
+[1;32m=== INFO::FitToys::RunToys: Generating toy n. 1 out of 10 toys[0m
+[1;32m=== INFO::FitToys::RunToys: Fitting toy n. 1[0m
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_hmaster) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::FitToys::RunToys: Toy n. 1, fitted value of NF: SigXsecOverSM: 0.508966 +/- 1.138608[0m
+=== DEBUG::FitToys::RunToys: Setting NF: SigXsecOverSM to: 0.000000 for the toys generation
+[1;32m=== INFO::FitToys::RunToys: Generating toy n. 2 out of 10 toys[0m
+[1;32m=== INFO::FitToys::RunToys: Fitting toy n. 2[0m
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_hmaster) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::FitToys::RunToys: Toy n. 2, fitted value of NF: SigXsecOverSM: 1.357955 +/- 1.145892[0m
+=== DEBUG::FitToys::RunToys: Setting NF: SigXsecOverSM to: 0.000000 for the toys generation
+[1;32m=== INFO::FitToys::RunToys: Generating toy n. 3 out of 10 toys[0m
+[1;32m=== INFO::FitToys::RunToys: Fitting toy n. 3[0m
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_hmaster) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::FitToys::RunToys: Toy n. 3, fitted value of NF: SigXsecOverSM: 0.000000 +/- 0.806622[0m
+=== DEBUG::FitToys::RunToys: Setting NF: SigXsecOverSM to: 0.000000 for the toys generation
+[1;32m=== INFO::FitToys::RunToys: Generating toy n. 4 out of 10 toys[0m
+[1;32m=== INFO::FitToys::RunToys: Fitting toy n. 4[0m
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_hmaster) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::FitToys::RunToys: Toy n. 4, fitted value of NF: SigXsecOverSM: 0.000000 +/- 0.578327[0m
+=== DEBUG::FitToys::RunToys: Setting NF: SigXsecOverSM to: 0.000000 for the toys generation
+[1;32m=== INFO::FitToys::RunToys: Generating toy n. 5 out of 10 toys[0m
+[1;32m=== INFO::FitToys::RunToys: Fitting toy n. 5[0m
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_hmaster) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::FitToys::RunToys: Toy n. 5, fitted value of NF: SigXsecOverSM: 0.000001 +/- 0.416132[0m
+=== DEBUG::FitToys::RunToys: Setting NF: SigXsecOverSM to: 0.000000 for the toys generation
+[1;32m=== INFO::FitToys::RunToys: Generating toy n. 6 out of 10 toys[0m
+[1;32m=== INFO::FitToys::RunToys: Fitting toy n. 6[0m
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_hmaster) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::FitToys::RunToys: Toy n. 6, fitted value of NF: SigXsecOverSM: 0.000000 +/- 0.325278[0m
+=== DEBUG::FitToys::RunToys: Setting NF: SigXsecOverSM to: 0.000000 for the toys generation
+[1;32m=== INFO::FitToys::RunToys: Generating toy n. 7 out of 10 toys[0m
+[1;32m=== INFO::FitToys::RunToys: Fitting toy n. 7[0m
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_hmaster) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::FitToys::RunToys: Toy n. 7, fitted value of NF: SigXsecOverSM: 0.000000 +/- 1.496992[0m
+=== DEBUG::FitToys::RunToys: Setting NF: SigXsecOverSM to: 0.000000 for the toys generation
+[1;32m=== INFO::FitToys::RunToys: Generating toy n. 8 out of 10 toys[0m
+[1;32m=== INFO::FitToys::RunToys: Fitting toy n. 8[0m
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_hmaster) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::FitToys::RunToys: Toy n. 8, fitted value of NF: SigXsecOverSM: 0.000002 +/- 1.840985[0m
+=== DEBUG::FitToys::RunToys: Setting NF: SigXsecOverSM to: 0.000000 for the toys generation
+[1;32m=== INFO::FitToys::RunToys: Generating toy n. 9 out of 10 toys[0m
+[1;32m=== INFO::FitToys::RunToys: Fitting toy n. 9[0m
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_hmaster) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::FitToys::RunToys: Toy n. 9, fitted value of NF: SigXsecOverSM: 0.343494 +/- 1.134137[0m
+=== DEBUG::FitToys::RunToys: Setting NF: SigXsecOverSM to: 0.000000 for the toys generation
+[1;32m=== INFO::FitToys::RunToys: Generating toy n. 10 out of 10 toys[0m
+[1;32m=== INFO::FitToys::RunToys: Fitting toy n. 10[0m
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_hmaster) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::FitToys::RunToys: Toy n. 10, fitted value of NF: SigXsecOverSM: 0.392604 +/- 1.105862[0m
+Info in <TCanvas::Print>: png file FitExampleStatOnly/Toys/ToysPlot_SigXsecOverSM_Seed1234.png has been created
+[1;32m=== INFO::TRExFit::GetLikelihoodScan: Running likelihood scan for the parameter = SigXsecOverSM[0m
+[1;32m=== INFO::LikelihoodScanManager::SetNLLOffset: Likelihood offset set to: initial[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: SigXsecOverSM[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 1.000000[0m
+=== DEBUG::FitUtils::SetStartingAndConstParams: setting to constant : alpha_Dummy at value 0.000000
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: GetLikelihoodScan for NP = SigXsecOverSM[0m
+[#1] INFO:Minimization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:Minimization --  Including the following constraint terms in minimization: (lumiConstraint,alpha_DummyConstraint)
+[#1] INFO:Minimization -- The following global observables have been defined and their values are taken from the model: (nominalLumi,nom_alpha_Dummy)
+[#1] INFO:Fitting -- RooAbsPdf::fitTo(simPdf) fixing normalization set for coefficient determination to observables in data
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 1 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 0.000000, nll: 467.860548
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 2 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 3.448276, nll: 473.689072
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 3 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 6.896552, nll: 484.371918
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 4 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 10.344828, nll: 498.091451
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 5 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 13.793103, nll: 513.948174
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 6 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 17.241379, nll: 531.421627
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 7 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 20.689655, nll: 550.178538
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 8 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 24.137931, nll: 569.989802
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 9 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 27.586207, nll: 590.689465
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 10 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 31.034483, nll: 612.152422
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 11 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 34.482759, nll: 634.281358
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 12 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 37.931034, nll: 656.998648
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 13 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 41.379310, nll: 680.241082
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 14 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 44.827586, nll: 703.956303
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 15 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 48.275862, nll: 728.100307
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 16 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 51.724138, nll: 752.635657
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 17 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 55.172414, nll: 777.530158
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 18 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 58.620690, nll: 802.755866
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 19 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 62.068966, nll: 828.288328
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 20 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 65.517241, nll: 854.105989
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 21 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 68.965517, nll: 880.189729
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 22 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 72.413793, nll: 906.522484
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 23 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 75.862069, nll: 933.088949
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 24 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 79.310345, nll: 959.875330
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 25 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 82.758621, nll: 986.869137
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 26 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 86.206897, nll: 1014.059024
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 27 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 89.655172, nll: 1041.434637
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 28 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 93.103448, nll: 1068.986501
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 29 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 96.551724, nll: 1096.705918
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::LikelihoodScanManager::Run1DScan: Running LHscan for point 30 out of 30 points[0m
+=== DEBUG::LikelihoodScanManager::Run1DScan: Point: 100.000000, nll: 1124.584877
+[1;32m=== INFO::YamlConverter::Write: Writing LikelihoodScan yaml file to: FitExampleStatOnly/LHoodPlots/NLLscan_SigXsecOverSM.yaml[0m
+Info in <TCanvas::Print>: png file FitExampleStatOnly/LHoodPlots/NLLscan_SigXsecOverSM.png has been created
+[1;32m=== INFO::TRExFit::PlotFittedNP: Stat only fit => No NP Pull plots generated.[0m
+[1;32m=== INFO::TRExFit::PlotCorrelationMatrix: Stat only fit => No Correlation Matrix generated.[0m

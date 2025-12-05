@@ -1,0 +1,5 @@
+ |       | Signal Region1 | 
+ | Background | 4388.2 pm 2259.17 | 
+ | SignalSample1 | 17240.7 pm 2713.1 | 
+ | Total | 21628.9 pm 473.363 | 
+ | Data 2015-2018 | 21628 | 

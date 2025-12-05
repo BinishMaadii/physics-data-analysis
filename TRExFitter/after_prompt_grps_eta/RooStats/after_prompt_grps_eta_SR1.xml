@@ -1,0 +1,209 @@
+<!--
+This xml file created automatically on: 
+2025-2-19
+-->
+<!DOCTYPE Channel  SYSTEM 'HistFactorySchema.dtd'>  
+
+  <Channel Name="SR1" InputFile="" >
+
+    <Data HistoName="SR1_Data_regBin" InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root" HistoPath="SR1/Data/nominal/"  /> 
+
+    <StatErrorConfig RelErrorThreshold="0" ConstraintType="Poisson" /> 
+
+    <Sample Name="Hfakes"  HistoPath="SR1/Hfakes/nominal/"  HistoName="SR1_Hfakes_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="Hfakes_sys"  High="1.34005"  Low="0.65995"   /> 
+      <HistoSys Name="Hfakes_sys"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Hfakes_Hfakes_sys_Shape_Down_regBin"  HistoPathLow="SR1/Hfakes/Hfakes_sys/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Hfakes_Hfakes_sys_Shape_Up_regBin"  HistoPathHigh="SR1/Hfakes/Hfakes_sys/"   /> 
+    </Sample>
+
+
+    <Sample Name="Efakes"  HistoPath="SR1/Efakes/nominal/"  HistoName="SR1_Efakes_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="Efakes_sys"  High="1.11877"  Low="0.881226"   /> 
+      <HistoSys Name="Efakes_sys"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Efakes_Efakes_sys_Shape_Down_regBin"  HistoPathLow="SR1/Efakes/Efakes_sys/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Efakes_Efakes_sys_Shape_Up_regBin"  HistoPathHigh="SR1/Efakes/Efakes_sys/"   /> 
+    </Sample>
+
+
+    <Sample Name="lep_fakes"  HistoPath="SR1/lep_fakes/nominal/"  HistoName="SR1_lep_fakes_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="lep_fakes_sys"  High="1.21764"  Low="0.782362"   /> 
+      <HistoSys Name="lep_fakes_sys"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_lep_fakes_lep_fakes_sys_Shape_Down_regBin"  HistoPathLow="SR1/lep_fakes/lep_fakes_sys/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_lep_fakes_lep_fakes_sys_Shape_Up_regBin"  HistoPathHigh="SR1/lep_fakes/lep_fakes_sys/"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_Wy"  HistoPath="SR1/Prompt_Wy/nominal/"  HistoName="SR1_Prompt_Wy_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="Prompt_Wy_norm"  High="1.5"  Low="0.5"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_Zy"  HistoPath="SR1/Prompt_Zy/nominal/"  HistoName="SR1_Prompt_Zy_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="Prompt_Zy_norm"  High="1.5"  Low="0.5"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_ty"  HistoPath="SR1/Prompt_ty/nominal/"  HistoName="SR1_Prompt_ty_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="Prompt_ty_norm"  High="1.5"  Low="0.5"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_others"  HistoPath="SR1/Prompt_others/nominal/"  HistoName="SR1_Prompt_others_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="Prompt_others_norm"  High="1.5"  Low="0.5"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_wt"  HistoPath="SR1/Prompt_wt/nominal/"  HistoName="SR1_Prompt_wt_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="Prompt_wt_norm"  High="1.5"  Low="0.5"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_y_ttbar"  HistoPath="SR1/Prompt_y_ttbar/nominal/"  HistoName="SR1_Prompt_y_ttbar_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="ttbar_aMC"  High="0.966341"  Low="1.03366"   /> 
+      <OverallSys Name="ttbar_hdamp_var"  High="1.02791"  Low="0.972087"   /> 
+      <OverallSys Name="ttbar_Herwig7"  High="0.933767"  Low="1.06623"   /> 
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="Prompt_y_ttbar_norm"  High="1.2"  Low="0.8"   /> 
+      <HistoSys Name="ttbar_hdamp_var"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Prompt_y_ttbar_ttbar_hdamp_var_Shape_Down_regBin"  HistoPathLow="SR1/Prompt_y_ttbar/ttbar_hdamp_var/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Prompt_y_ttbar_ttbar_hdamp_var_Shape_Up_regBin"  HistoPathHigh="SR1/Prompt_y_ttbar/ttbar_hdamp_var/"   /> 
+      <HistoSys Name="ttbar_Herwig7"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Prompt_y_ttbar_ttbar_Herwig7_Shape_Down_regBin"  HistoPathLow="SR1/Prompt_y_ttbar/ttbar_Herwig7/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Prompt_y_ttbar_ttbar_Herwig7_Shape_Up_regBin"  HistoPathHigh="SR1/Prompt_y_ttbar/ttbar_Herwig7/"   /> 
+    </Sample>
+
+
+    <Sample Name="tty_decay"  HistoPath="SR1/tty_decay/nominal/"  HistoName="SR1_tty_decay_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="tty_decay_norm"  High="1.2"  Low="0.8"   /> 
+    </Sample>
+
+
+    <Sample Name="Wty"  HistoPath="SR1/Wty/nominal/"  HistoName="SR1_Wty_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="Wty_norm"  High="1.5"  Low="0.5"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_1"  HistoPath="SR1/Unfolding_SR1_Truth_bin_1/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_1_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_var3c"  High="0.998633"  Low="1.00137"   /> 
+      <OverallSys Name="tty_mu_R"  High="1.01424"  Low="0.985764"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.996992"  Low="1.00301"   /> 
+      <OverallSys Name="tty_H7"  High="0.997264"  Low="1.00274"   /> 
+      <NormFactor Name="Unfolding_Bin_001_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_1_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_1/tty_var3c/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_1_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_1/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_1_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_1/tty_mu_R/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_1_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_1/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_1_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_1/tty_mu_F/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_1_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_1/tty_mu_F/"   /> 
+      <HistoSys Name="tty_H7"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_1_tty_H7_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_1/tty_H7/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_1_tty_H7_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_1/tty_H7/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_1_SR1"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_1_stat_Unfolding_SR1_Truth_bin_1_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_1/stat_Unfolding_SR1_Truth_bin_1/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_2"  HistoPath="SR1/Unfolding_SR1_Truth_bin_2/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_2_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_var3c"  High="0.998862"  Low="1.00114"   /> 
+      <OverallSys Name="tty_mu_R"  High="1.0133"  Low="0.986701"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.996059"  Low="1.00394"   /> 
+      <OverallSys Name="tty_H7"  High="0.987058"  Low="1.01294"   /> 
+      <NormFactor Name="Unfolding_Bin_002_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_2_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_2/tty_var3c/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_2_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_2/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_2_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_2/tty_mu_R/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_2_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_2/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_2_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_2/tty_mu_F/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_2_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_2/tty_mu_F/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_2_SR1"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_2_stat_Unfolding_SR1_Truth_bin_2_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_2/stat_Unfolding_SR1_Truth_bin_2/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_3"  HistoPath="SR1/Unfolding_SR1_Truth_bin_3/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_3_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_var3c"  High="0.992485"  Low="1.00754"   /> 
+      <OverallSys Name="tty_mu_R"  High="1.01326"  Low="0.986741"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.99655"  Low="1.00345"   /> 
+      <OverallSys Name="tty_H7"  High="0.983449"  Low="1.01655"   /> 
+      <NormFactor Name="Unfolding_Bin_003_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_3_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_3/tty_var3c/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_3_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_3/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_3_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_3/tty_mu_R/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_3_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_3/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_3_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_3/tty_mu_F/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_3_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_3/tty_mu_F/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_3_SR1"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_3_stat_Unfolding_SR1_Truth_bin_3_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_3/stat_Unfolding_SR1_Truth_bin_3/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_4"  HistoPath="SR1/Unfolding_SR1_Truth_bin_4/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_4_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_mu_R"  High="1.01297"  Low="0.987033"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.995029"  Low="1.00497"   /> 
+      <OverallSys Name="tty_H7"  High="0.988703"  Low="1.0113"   /> 
+      <OverallSys Name="JET_EtaIntercalibration_NonClosure_2018data"  High="1.00115"  Low="0.998849"   /> 
+      <NormFactor Name="Unfolding_Bin_004_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_4_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_4/tty_var3c/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_4_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_4/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_4_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_4/tty_mu_R/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_4_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_4/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_4_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_4/tty_mu_F/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_4_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_4/tty_mu_F/"   /> 
+      <HistoSys Name="tty_H7"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_4_tty_H7_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_4/tty_H7/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_4_tty_H7_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_4/tty_H7/"   /> 
+      <HistoSys Name="JET_EtaIntercalibration_NonClosure_2018data"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_4_JET_EtaIntercalibration_NonClosure_2018data_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_4/JET_EtaIntercalibration_NonClosure_2018data/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_4_JET_EtaIntercalibration_NonClosure_2018data_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_4/JET_EtaIntercalibration_NonClosure_2018data/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_4_SR1"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_4_stat_Unfolding_SR1_Truth_bin_4_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_4/stat_Unfolding_SR1_Truth_bin_4/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_5"  HistoPath="SR1/Unfolding_SR1_Truth_bin_5/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_5_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_mu_R"  High="1.01174"  Low="0.988256"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.994763"  Low="1.00524"   /> 
+      <OverallSys Name="tty_H7"  High="0.98281"  Low="1.01719"   /> 
+      <OverallSys Name="JET_EtaIntercalibration_NonClosure_2018data"  High="1.00119"  Low="0.998814"   /> 
+      <NormFactor Name="Unfolding_Bin_005_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_5_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_5/tty_var3c/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_5_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_5/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_5_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_5/tty_mu_R/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_5_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_5/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_5_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_5/tty_mu_F/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_5_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_5/tty_mu_F/"   /> 
+      <HistoSys Name="JET_EtaIntercalibration_NonClosure_2018data"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_5_JET_EtaIntercalibration_NonClosure_2018data_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_5/JET_EtaIntercalibration_NonClosure_2018data/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_5_JET_EtaIntercalibration_NonClosure_2018data_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_5/JET_EtaIntercalibration_NonClosure_2018data/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_5_SR1"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_5_stat_Unfolding_SR1_Truth_bin_5_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_5/stat_Unfolding_SR1_Truth_bin_5/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_6"  HistoPath="SR1/Unfolding_SR1_Truth_bin_6/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_6_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_var3c"  High="0.991686"  Low="1.00831"   /> 
+      <OverallSys Name="tty_mu_R"  High="1.00914"  Low="0.990858"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.994515"  Low="1.00548"   /> 
+      <OverallSys Name="tty_H7"  High="0.981777"  Low="1.01822"   /> 
+      <OverallSys Name="JET_EtaIntercalibration_NonClosure_2018data"  High="1.00116"  Low="0.998839"   /> 
+      <NormFactor Name="Unfolding_Bin_006_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_6_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_6/tty_var3c/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_6_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_6/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_6_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_6/tty_mu_R/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_6_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_6/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_6_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_6/tty_mu_F/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_6_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_6/tty_mu_F/"   /> 
+      <HistoSys Name="JET_EtaIntercalibration_NonClosure_2018data"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_6_JET_EtaIntercalibration_NonClosure_2018data_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_6/JET_EtaIntercalibration_NonClosure_2018data/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_6_JET_EtaIntercalibration_NonClosure_2018data_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_6/JET_EtaIntercalibration_NonClosure_2018data/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_6_SR1"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_6_stat_Unfolding_SR1_Truth_bin_6_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_6/stat_Unfolding_SR1_Truth_bin_6/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_7"  HistoPath="SR1/Unfolding_SR1_Truth_bin_7/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_7_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_var3c"  High="0.995844"  Low="1.00416"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.992351"  Low="1.00765"   /> 
+      <OverallSys Name="tty_H7"  High="0.983992"  Low="1.01601"   /> 
+      <NormFactor Name="Unfolding_Bin_007_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_7_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_7/tty_var3c/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_7_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_7/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_7_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_7/tty_mu_R/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_7_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_7/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_7_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_7/tty_mu_F/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_7_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_7/tty_mu_F/"   /> 
+      <HistoSys Name="tty_H7"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_7_tty_H7_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_7/tty_H7/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_7_tty_H7_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_7/tty_H7/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_7_SR1"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_7_stat_Unfolding_SR1_Truth_bin_7_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_7/stat_Unfolding_SR1_Truth_bin_7/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+    <Sample Name="Unfolding_SR1_Truth_bin_8"  HistoPath="SR1/Unfolding_SR1_Truth_bin_8/nominal/"  HistoName="SR1_Unfolding_SR1_Truth_bin_8_regBin"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="tty_var3c"  High="0.996914"  Low="1.00309"   /> 
+      <OverallSys Name="tty_mu_R"  High="0.985669"  Low="1.01433"   /> 
+      <OverallSys Name="tty_mu_F"  High="0.978248"  Low="1.02175"   /> 
+      <OverallSys Name="tty_H7"  High="0.982056"  Low="1.01794"   /> 
+      <NormFactor Name="Unfolding_Bin_008_mu"  Val="1"  High="700"  Low="-700"   /> 
+      <HistoSys Name="tty_var3c"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_8_tty_var3c_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_8/tty_var3c/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_8_tty_var3c_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_8/tty_var3c/"   /> 
+      <HistoSys Name="tty_mu_R"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_8_tty_mu_R_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_8/tty_mu_R/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_8_tty_mu_R_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_8/tty_mu_R/"   /> 
+      <HistoSys Name="tty_mu_F"  HistoFileLow="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameLow="SR1_Unfolding_SR1_Truth_bin_8_tty_mu_F_Shape_Down_regBin"  HistoPathLow="SR1/Unfolding_SR1_Truth_bin_8/tty_mu_F/"  HistoFileHigh="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoNameHigh="SR1_Unfolding_SR1_Truth_bin_8_tty_mu_F_Shape_Up_regBin"  HistoPathHigh="SR1/Unfolding_SR1_Truth_bin_8/tty_mu_F/"   /> 
+      <ShapeSys Name="shape_stat_Unfolding_SR1_Truth_bin_8_SR1"  InputFile="after_prompt_grps_eta/Histograms/after_prompt_grps_eta_histos.root"  HistoName="SR1_Unfolding_SR1_Truth_bin_8_stat_Unfolding_SR1_Truth_bin_8_Up_Var_regBin"  HistoPath="SR1/Unfolding_SR1_Truth_bin_8/stat_Unfolding_SR1_Truth_bin_8/"  ConstraintType="Poisson"   /> 
+    </Sample>
+
+
+
+  </Channel>  

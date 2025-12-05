@@ -1,0 +1,17 @@
+<!--
+This xml file created automatically on: 
+2025-2-16
+-->
+<!DOCTYPE Combination  SYSTEM 'HistFactorySchema.dtd'>
+
+<Combination OutputFilePrefix="short_test_blind/RooStats/short_test_blind" >
+
+
+  <Input>./short_test_blind/RooStats//short_test_blind_ph_pt.xml</Input>
+
+  <Measurement Name="short_test_blind" Lumi="1" LumiRelErr="0.1" ExportOnly="True"  >
+    <POI>SigXsecOverSM</POI>  
+    <ParamSetting Const="True">Lumi</ParamSetting>
+  </Measurement> 
+
+</Combination>

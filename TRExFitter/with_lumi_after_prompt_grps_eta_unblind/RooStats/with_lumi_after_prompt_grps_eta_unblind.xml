@@ -1,0 +1,17 @@
+<!--
+This xml file created automatically on: 
+2025-2-20
+-->
+<!DOCTYPE Combination  SYSTEM 'HistFactorySchema.dtd'>
+
+<Combination OutputFilePrefix="with_lumi_after_prompt_grps_eta_unblind/RooStats/with_lumi_after_prompt_grps_eta_unblind" >
+
+
+  <Input>./with_lumi_after_prompt_grps_eta_unblind/RooStats//with_lumi_after_prompt_grps_eta_unblind_SR1.xml</Input>
+
+  <Measurement Name="with_lumi_after_prompt_grps_eta_unblind" Lumi="1" LumiRelErr="0.1" ExportOnly="True"  >
+    <POI>Unfolding_Bin_001_mu Unfolding_Bin_002_mu Unfolding_Bin_003_mu Unfolding_Bin_004_mu Unfolding_Bin_005_mu Unfolding_Bin_006_mu Unfolding_Bin_007_mu Unfolding_Bin_008_mu</POI>  
+    <ParamSetting Const="True">Lumi</ParamSetting>
+  </Measurement> 
+
+</Combination>

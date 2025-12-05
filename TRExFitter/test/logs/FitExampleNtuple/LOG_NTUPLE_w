@@ -1,0 +1,43 @@
+[1mxRooFit -- Create/Explore/Modify Workspaces -- Development ongoing[0m 
+                xRooFit : http://gitlab.cern.ch/will/xroofit
+                Version: 976b336 [2024-12-10 12:03:20 +0000]
+                    No rights reserved, feel free to use and modify it ;)
+
+
+[1;32m=== INFO::ConfigReader::ConfigReader: Started reading the config[0m
+[1;32m=== INFO::ConfigParser::ReadFile: Reading config file: test/configs/FitExampleNtuple.config[0m
+[1;32m=== INFO::trex-fitter::FitExample: Successfully read config file.[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Job name: FitExampleNtuple[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following regions:[0m
+[1;32m=== INFO::Region::Print:     Region: ljets_5j3b_HT[0m
+[1;32m=== INFO::Region::Print:     Region: ljets_6j4b_BDT[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following samples:[0m
+[1;32m=== INFO::Sample::Print::      data[0m
+[1;32m=== INFO::Sample::Print::      ttlight[0m
+[1;32m=== INFO::Sample::Print::      ttc[0m
+[1;32m=== INFO::Sample::Print::      ttb[0m
+[1;32m=== INFO::Sample::Print::      ttH[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following systematics:[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  lumi[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  PRW_DATASF[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  JVT[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  ttlight_Gen[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  ttc_Gen[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  ttb_Gen[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::HistoReader::ReadTRExProducedHistograms: -----------------------------[0m
+[1;32m=== INFO::HistoReader::ReadTRExProducedHistograms: Reading histograms from file FitExampleNtuple/Histograms/FitExampleNtuple_ljets_5j3b_HT_histos.root ...[0m
+[1;32m=== INFO::HistoReader::ReadTRExProducedHistograms: -----------------------------[0m
+[1;32m=== INFO::HistoReader::ReadTRExProducedHistograms: Reading histograms from file FitExampleNtuple/Histograms/FitExampleNtuple_ljets_6j4b_BDT_histos.root ...[0m
+Applying systematics pruning...
+[1;32m=== INFO::TRExFit::SystPruning: ------------------------------------------------------[0m
+[1;32m=== INFO::TRExFit::SystPruning: Apply Systematics Pruning ...[0m
+Creating workspace...
+[1;32m=== INFO::TRExFit::ToRooStats: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::ToRooStats: Exporting to RooStats...[0m
+[1;32m=== INFO::TRExFit::ToRooStats: Creating workspace only with fit regions and dropped bins (no validation regions)[0m
+[1;32m=== INFO::TRExFit::ToRooStats: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::AddWSMetadata: Attaching metadata (titles, colours) to the WS[0m
+[1;33m=== WARNING::trex-fitter::FitExample: No VALIDATION regions found, will only produce workspace for fit regions[0m
+[1;33m=== WARNING::trex-fitter::FitExample: To add VALIDATION regions, rerun the "w" step with the option WorkspaceCreationType=FORPLOTS[0m

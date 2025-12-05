@@ -1,0 +1,190 @@
+[1mxRooFit -- Create/Explore/Modify Workspaces -- Development ongoing[0m 
+                xRooFit : http://gitlab.cern.ch/will/xroofit
+                Version: 976b336 [2024-12-10 12:03:20 +0000]
+                    No rights reserved, feel free to use and modify it ;)
+
+
+[1;32m=== INFO::ConfigReader::ConfigReader: Started reading the config[0m
+[1;32m=== INFO::ConfigParser::ReadFile: Reading config file: test/configs/FitExampleUnfoldingNormalized.config[0m
+=== DEBUG::ConfigReader::SetJobPlot: PlotOptionsSummary not specified setting Summary values to 'PlotOptions'
+=== DEBUG::ConfigReader::ReadGeneralOptions: You do not have 'Options' option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadLimitOptions: You do not have Limit option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadSignificanceOptions: You do not have Significance option in the config. It is ok, we just want to let you know.
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding overall norm-factor to all truth bins to get normalized cross-section[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_1[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_2[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_3[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_4[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_5[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_6[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_7[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_8[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_9[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_10[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_11[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Setting truth bin: 1 to use tau = 2.000000[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding expression to turn cross section into normalized cross-section for Unfolding: Unfolding[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Setting truth bin: 3 to use tau = 2.000000[0m
+[1;32m=== INFO::trex-fitter::FitExample: Successfully read config file.[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Job name: FitExampleUnfoldingNormalized[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following regions:[0m
+[1;32m=== INFO::Region::Print:     Region: SR1[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following samples:[0m
+[1;32m=== INFO::Sample::Print::      Data[0m
+[1;32m=== INFO::Sample::Print::      Bkg[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_1[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_2[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_3[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_4[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_5[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_6[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_7[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_8[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_9[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_10[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_11[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following systematics:[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  bTag_SF_B_eigen0[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  Bkg_norm[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  PS[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::ProcessReplacementUnfolding: NF: Unfolding_Bin_002_mu, original Expression: (1.-Unfolding_Bin_001_mu*(0.200984)-Unfolding_Bin_003_mu*(0.129185)-Unfolding_Bin_004_mu*(0.102695)-Unfolding_Bin_005_mu*(0.081496)-Unfolding_Bin_006_mu*(0.064406)-Unfolding_Bin_007_mu*(0.091836)-Unfolding_Bin_008_mu*(0.058054)-Unfolding_Bin_009_mu*(0.037079)-Unfolding_Bin_010_mu*(0.056655)-Unfolding_Bin_011_mu*(0.016240))/(0.161369), Unfolding_Bin_001_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_003_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_004_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_005_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_006_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_007_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_008_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_009_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_010_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_011_mu[1.000000,-100.000000,100.000000][0m
+[1;32m=== INFO::TRExFit::ProcessReplacementUnfolding: 	Replaced Expression: (1.-Unfolding_Bin_001_mu*(0.200984)-Unfolding_Bin_003_mu*(0.129185)-Unfolding_Bin_004_mu*(0.102695)-Unfolding_Bin_005_mu*(0.081496)-Unfolding_Bin_006_mu*(0.064406)-Unfolding_Bin_007_mu*(0.091836)-Unfolding_Bin_008_mu*(0.058054)-Unfolding_Bin_009_mu*(0.037079)-Unfolding_Bin_010_mu*(0.056655)-Unfolding_Bin_011_mu*(0.016240))/(0.161369), Unfolding_Bin_001_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_003_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_004_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_005_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_006_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_007_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_008_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_009_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_010_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_011_mu[1.000000,-100.000000,100.000000][0m
+Reading histograms...
+[1;32m=== INFO::TRExFit::CreateRootFiles: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::CreateRootFiles: Creating/updating file FitExampleUnfoldingNormalized/Histograms/FitExampleUnfoldingNormalized_histos.root ...[0m
+[1;32m=== INFO::HistoReader::ReadHistograms:   Region SR1 ...[0m
+=== DEBUG::HistoReader::ReadHistograms:   Reading Data
+=== DEBUG::HistoReader::ReadHistograms:   Reading Bkg
+=== DEBUG::HistoReader::ReadHistograms: Adding syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadHistograms: Adding syst Bkg_norm
+=== DEBUG::HistoReader::ReadHistograms:   Reading Unfolding_SR1_Truth_bin_1
+=== DEBUG::HistoReader::ReadNormShape: Adding norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadNormShape: Adding norm Unfolding_Bin_001_mu
+=== DEBUG::HistoReader::ReadHistograms: Adding syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadHistograms: Adding syst PS
+=== DEBUG::HistoReader::ReadHistograms:   Reading Unfolding_SR1_Truth_bin_2
+=== DEBUG::HistoReader::ReadNormShape: Adding norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadNormShape: Adding norm Unfolding_Bin_002_mu
+=== DEBUG::HistoReader::ReadHistograms: Adding syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadHistograms: Adding syst PS
+=== DEBUG::HistoReader::ReadHistograms:   Reading Unfolding_SR1_Truth_bin_3
+=== DEBUG::HistoReader::ReadNormShape: Adding norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadNormShape: Adding norm Unfolding_Bin_003_mu
+=== DEBUG::HistoReader::ReadHistograms: Adding syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadHistograms: Adding syst PS
+=== DEBUG::HistoReader::ReadHistograms:   Reading Unfolding_SR1_Truth_bin_4
+=== DEBUG::HistoReader::ReadNormShape: Adding norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadNormShape: Adding norm Unfolding_Bin_004_mu
+=== DEBUG::HistoReader::ReadHistograms: Adding syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadHistograms: Adding syst PS
+=== DEBUG::HistoReader::ReadHistograms:   Reading Unfolding_SR1_Truth_bin_5
+=== DEBUG::HistoReader::ReadNormShape: Adding norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadNormShape: Adding norm Unfolding_Bin_005_mu
+=== DEBUG::HistoReader::ReadHistograms: Adding syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadHistograms: Adding syst PS
+=== DEBUG::HistoReader::ReadHistograms:   Reading Unfolding_SR1_Truth_bin_6
+=== DEBUG::HistoReader::ReadNormShape: Adding norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadNormShape: Adding norm Unfolding_Bin_006_mu
+=== DEBUG::HistoReader::ReadHistograms: Adding syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadHistograms: Adding syst PS
+=== DEBUG::HistoReader::ReadHistograms:   Reading Unfolding_SR1_Truth_bin_7
+=== DEBUG::HistoReader::ReadNormShape: Adding norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadNormShape: Adding norm Unfolding_Bin_007_mu
+=== DEBUG::HistoReader::ReadHistograms: Adding syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadHistograms: Adding syst PS
+=== DEBUG::HistoReader::ReadHistograms:   Reading Unfolding_SR1_Truth_bin_8
+=== DEBUG::HistoReader::ReadNormShape: Adding norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadNormShape: Adding norm Unfolding_Bin_008_mu
+=== DEBUG::HistoReader::ReadHistograms: Adding syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadHistograms: Adding syst PS
+=== DEBUG::HistoReader::ReadHistograms:   Reading Unfolding_SR1_Truth_bin_9
+=== DEBUG::HistoReader::ReadNormShape: Adding norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadNormShape: Adding norm Unfolding_Bin_009_mu
+=== DEBUG::HistoReader::ReadHistograms: Adding syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadHistograms: Adding syst PS
+=== DEBUG::HistoReader::ReadHistograms:   Reading Unfolding_SR1_Truth_bin_10
+=== DEBUG::HistoReader::ReadNormShape: Adding norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadNormShape: Adding norm Unfolding_Bin_010_mu
+=== DEBUG::HistoReader::ReadHistograms: Adding syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadHistograms: Adding syst PS
+=== DEBUG::HistoReader::ReadHistograms:   Reading Unfolding_SR1_Truth_bin_11
+=== DEBUG::HistoReader::ReadNormShape: Adding norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadNormShape: Adding norm Unfolding_Bin_011_mu
+=== DEBUG::HistoReader::ReadHistograms: Adding syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadHistograms: Adding syst PS
+[1;33m=== WARNING::HistoTools::CheckHistograms: In histo SR1_Unfolding_SR1_Truth_bin_2_PS_Up, bin 9 has null nominal content but systematics are >0! Hope you know that[0m
+[1;33m=== WARNING::HistoTools::CheckHistograms: In histo SR1_Unfolding_SR1_Truth_bin_6_PS_Up, bin 10 has null nominal content but systematics are >0! Hope you know that[0m
+[1;33m=== WARNING::HistoTools::CheckHistograms: In histo SR1_Unfolding_SR1_Truth_bin_10_PS_Up, bin 4 has null nominal content but systematics are >0! Hope you know that[0m
+[1;32m=== INFO::TRExFit::SmoothSystematics: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::SmoothSystematics: Smoothing and/or Symmetrising Systematic Variations ...[0m
+[1;33m=== WARNING::HistoTools::CheckHistograms: In histo SR1_Unfolding_SR1_Truth_bin_2_PS_Up, bin 9 has null nominal content but systematics are >0! Hope you know that[0m
+[1;33m=== WARNING::HistoTools::CheckHistograms: In histo SR1_Unfolding_SR1_Truth_bin_6_PS_Up, bin 10 has null nominal content but systematics are >0! Hope you know that[0m
+[1;33m=== WARNING::HistoTools::CheckHistograms: In histo SR1_Unfolding_SR1_Truth_bin_10_PS_Up, bin 4 has null nominal content but systematics are >0! Hope you know that[0m
+=== DEBUG::TRExFit::CreateCustomAsimov: Running CreateCustomAsimov
+[1;32m=== INFO::TRExFit::WriteHistos: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::WriteHistos: Writing histograms to file FitExampleUnfoldingNormalized/Histograms/FitExampleUnfoldingNormalized_histos.root ...[0m
+=== DEBUG::SampleHist::WriteToFile: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_1
+=== DEBUG::SampleHist::WriteToFile: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_2
+=== DEBUG::SampleHist::WriteToFile: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_3
+=== DEBUG::SampleHist::WriteToFile: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_4
+=== DEBUG::SampleHist::WriteToFile: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_5
+=== DEBUG::SampleHist::WriteToFile: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_6
+=== DEBUG::SampleHist::WriteToFile: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_7
+=== DEBUG::SampleHist::WriteToFile: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_8
+=== DEBUG::SampleHist::WriteToFile: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_9
+=== DEBUG::SampleHist::WriteToFile: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_10
+=== DEBUG::SampleHist::WriteToFile: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_11
+[1;32m=== INFO::TRExFit::WriteHistos: -------------------------------------------[0m
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/bTag_SF_B_eigen0/SR1_Bkg_bTag_SF_B_eigen0.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/Bkg_norm/SR1_Bkg_Bkg_norm.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/bTag_SF_B_eigen0/SR1_Unfolding_SR1_Truth_bin_1_bTag_SF_B_eigen0.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/PS/SR1_Unfolding_SR1_Truth_bin_1_PS.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_1/SR1_Unfolding_SR1_Truth_bin_1_stat_Unfolding_SR1_Truth_bin_1.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/bTag_SF_B_eigen0/SR1_Unfolding_SR1_Truth_bin_2_bTag_SF_B_eigen0.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/PS/SR1_Unfolding_SR1_Truth_bin_2_PS.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_2/SR1_Unfolding_SR1_Truth_bin_2_stat_Unfolding_SR1_Truth_bin_2.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/bTag_SF_B_eigen0/SR1_Unfolding_SR1_Truth_bin_3_bTag_SF_B_eigen0.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/PS/SR1_Unfolding_SR1_Truth_bin_3_PS.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_3/SR1_Unfolding_SR1_Truth_bin_3_stat_Unfolding_SR1_Truth_bin_3.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/bTag_SF_B_eigen0/SR1_Unfolding_SR1_Truth_bin_4_bTag_SF_B_eigen0.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/PS/SR1_Unfolding_SR1_Truth_bin_4_PS.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_4/SR1_Unfolding_SR1_Truth_bin_4_stat_Unfolding_SR1_Truth_bin_4.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/bTag_SF_B_eigen0/SR1_Unfolding_SR1_Truth_bin_5_bTag_SF_B_eigen0.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/PS/SR1_Unfolding_SR1_Truth_bin_5_PS.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_5/SR1_Unfolding_SR1_Truth_bin_5_stat_Unfolding_SR1_Truth_bin_5.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/bTag_SF_B_eigen0/SR1_Unfolding_SR1_Truth_bin_6_bTag_SF_B_eigen0.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/PS/SR1_Unfolding_SR1_Truth_bin_6_PS.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_6/SR1_Unfolding_SR1_Truth_bin_6_stat_Unfolding_SR1_Truth_bin_6.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/bTag_SF_B_eigen0/SR1_Unfolding_SR1_Truth_bin_7_bTag_SF_B_eigen0.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/PS/SR1_Unfolding_SR1_Truth_bin_7_PS.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_7/SR1_Unfolding_SR1_Truth_bin_7_stat_Unfolding_SR1_Truth_bin_7.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/bTag_SF_B_eigen0/SR1_Unfolding_SR1_Truth_bin_8_bTag_SF_B_eigen0.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/PS/SR1_Unfolding_SR1_Truth_bin_8_PS.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_8/SR1_Unfolding_SR1_Truth_bin_8_stat_Unfolding_SR1_Truth_bin_8.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/bTag_SF_B_eigen0/SR1_Unfolding_SR1_Truth_bin_9_bTag_SF_B_eigen0.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/PS/SR1_Unfolding_SR1_Truth_bin_9_PS.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_9/SR1_Unfolding_SR1_Truth_bin_9_stat_Unfolding_SR1_Truth_bin_9.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/bTag_SF_B_eigen0/SR1_Unfolding_SR1_Truth_bin_10_bTag_SF_B_eigen0.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/PS/SR1_Unfolding_SR1_Truth_bin_10_PS.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_10/SR1_Unfolding_SR1_Truth_bin_10_stat_Unfolding_SR1_Truth_bin_10.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/bTag_SF_B_eigen0/SR1_Unfolding_SR1_Truth_bin_11_bTag_SF_B_eigen0.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/PS/SR1_Unfolding_SR1_Truth_bin_11_PS.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_11/SR1_Unfolding_SR1_Truth_bin_11_stat_Unfolding_SR1_Truth_bin_11.png has been created
+[1;32m=== INFO::TRExFit::DrawSystPlotsSumSamples: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::DrawSystPlotsSumSamples: Drawing combined plots of syst effects on data...[0m
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/Bkg_norm/SR1_Combined_Bkg_norm.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/PS/SR1_Combined_PS.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/bTag_SF_B_eigen0/SR1_Combined_bTag_SF_B_eigen0.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_1/SR1_Combined_stat_Unfolding_SR1_Truth_bin_1.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_10/SR1_Combined_stat_Unfolding_SR1_Truth_bin_10.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_11/SR1_Combined_stat_Unfolding_SR1_Truth_bin_11.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_2/SR1_Combined_stat_Unfolding_SR1_Truth_bin_2.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_3/SR1_Combined_stat_Unfolding_SR1_Truth_bin_3.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_4/SR1_Combined_stat_Unfolding_SR1_Truth_bin_4.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_5/SR1_Combined_stat_Unfolding_SR1_Truth_bin_5.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_6/SR1_Combined_stat_Unfolding_SR1_Truth_bin_6.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_7/SR1_Combined_stat_Unfolding_SR1_Truth_bin_7.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_8/SR1_Combined_stat_Unfolding_SR1_Truth_bin_8.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Systematics/stat_Unfolding_SR1_Truth_bin_9/SR1_Combined_stat_Unfolding_SR1_Truth_bin_9.png has been created

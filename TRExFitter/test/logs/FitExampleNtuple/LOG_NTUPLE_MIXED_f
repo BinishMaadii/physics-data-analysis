@@ -1,0 +1,167 @@
+[1mxRooFit -- Create/Explore/Modify Workspaces -- Development ongoing[0m 
+                xRooFit : http://gitlab.cern.ch/will/xroofit
+                Version: 976b336 [2024-12-10 12:03:20 +0000]
+                    No rights reserved, feel free to use and modify it ;)
+
+
+[1;32m=== INFO::ConfigReader::ConfigReader: Started reading the config[0m
+[1;32m=== INFO::ConfigParser::ReadFile: Reading config file: test/configs/FitExampleNtupleMixed.config[0m
+[1;32m=== INFO::trex-fitter::FitExample: Successfully read config file.[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Job name: FitExampleNtuple[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following regions:[0m
+[1;32m=== INFO::Region::Print:     Region: ljets_5j3b_HT[0m
+[1;32m=== INFO::Region::Print:     Region: ljets_6j4b_BDT[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following samples:[0m
+[1;32m=== INFO::Sample::Print::      data[0m
+[1;32m=== INFO::Sample::Print::      ttlight[0m
+[1;32m=== INFO::Sample::Print::      ttc[0m
+[1;32m=== INFO::Sample::Print::      ttb[0m
+[1;32m=== INFO::Sample::Print::      ttH[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following systematics:[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  lumi[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  PRW_DATASF[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  JVT[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  ttlight_Gen[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  ttc_Gen[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  ttb_Gen[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+Fitting...
+[1;32m=== INFO::TRExFit::PrepareMixedDataset: Creating ws for regions with real data only...[0m
+[1;32m=== INFO::TRExFit::PrepareMixedDataset: Performing a fit in regions with real data only...[0m
+[1;32m=== INFO::FittingTool::SetNLLOffset: Likelihood offset set to: initial[0m
+[1;33m=== WARNING::TRExFit::PerformFit: You didn't provide inputData => will use the observed data ![0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: mu_XS_ttH[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 1[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 0.000000[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:  ---> Setting tt_norm to 1.000000[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: Fit try no.1[0m
+[1;32m=== INFO::FittingTool::FitPDF: ======================[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+Minuit2Minimizer: Minimize with max-calls 6500 convergence for edm < 0.01 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = 19.3806847240955378
+Edm   = 7.84938260670697306e-06
+Nfcn  = 408
+alpha_JVT	  = 0.0568382	 +/-  0.991612	(limited)
+alpha_PRW_DATASF	  = -0.0227893	 +/-  0.992426	(limited)
+alpha_lumi	  = -0.000816033	 +/-  0.993338	(limited)
+alpha_ttb_Gen	  = -0.132388	 +/-  0.999104	(limited)
+alpha_ttc_Gen	  = -0.0132414	 +/-  0.99358	(limited)
+alpha_ttlight_Gen	  = 0.798255	 +/-  0.603307	(limited)
+gamma_stat_ljets_5j3b_HT_bin_0	  = 1.03293	 +/-  0.0467642	(limited)
+gamma_stat_ljets_5j3b_HT_bin_1	  = 1.00262	 +/-  0.0280083	(limited)
+gamma_stat_ljets_5j3b_HT_bin_2	  = 0.978157	 +/-  0.0317032	(limited)
+gamma_stat_ljets_5j3b_HT_bin_3	  = 1.01782	 +/-  0.0453064	(limited)
+gamma_stat_ljets_5j3b_HT_bin_4	  = 0.953651	 +/-  0.0653979	(limited)
+gamma_stat_ljets_5j3b_HT_bin_5	  = 1.01496	 +/-  0.0636637	(limited)
+tt_norm	  = 1.07642	 +/-  0.0790522	(limited)
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS LOWER error for parameter #12 : tt_norm using max-calls 6500, tolerance 0.01
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS UPPER error for parameter #12 : tt_norm using max-calls 6500, tolerance 0.01
+Minos: Lower error for parameter tt_norm  :  -0.0744051
+Minos: Upper error for parameter tt_norm  :  0.0827712
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF:          FIT FINALIZED SUCCESSFULLY : [0m
+[1;32m=== INFO::FittingTool::FitPDF:             - minuit status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - hess status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - Edm = 0.000008[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - minos status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF:   Final value of the NLL = 51.116208[0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::TRExFit::PrepareMixedDataset: Now will use the fit results to create the Asimov in the regions without real data![0m
+[1;32m=== INFO::TRExFit::Fit: [0m
+[1;32m=== INFO::TRExFit::Fit: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::Fit: Performing nominal fit...[0m
+[1;32m=== INFO::FittingTool::SetNLLOffset: Likelihood offset set to: initial[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: mu_XS_ttH[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 1.000000[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:  ---> Setting tt_norm to 1.000000[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: Fit try no.1[0m
+[1;32m=== INFO::FittingTool::FitPDF: ======================[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+Minuit2Minimizer: Minimize with max-calls 10000 convergence for edm < 0.01 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = 39.4733990899354694
+Edm   = 5.84355321732349995e-06
+Nfcn  = 772
+alpha_JVT	  = 0.0778784	 +/-  0.990321	(limited)
+alpha_PRW_DATASF	  = -0.00309516	 +/-  0.991489	(limited)
+alpha_lumi	  = -0.000521255	 +/-  0.993344	(limited)
+alpha_ttb_Gen	  = -0.277955	 +/-  0.874171	(limited)
+alpha_ttc_Gen	  = 0.0192237	 +/-  0.890424	(limited)
+alpha_ttlight_Gen	  = 0.945437	 +/-  0.601903	(limited)
+gamma_stat_ljets_5j3b_HT_bin_0	  = 1.034	 +/-  0.0468043	(limited)
+gamma_stat_ljets_5j3b_HT_bin_1	  = 1.00164	 +/-  0.0277905	(limited)
+gamma_stat_ljets_5j3b_HT_bin_2	  = 0.977158	 +/-  0.0316597	(limited)
+gamma_stat_ljets_5j3b_HT_bin_3	  = 1.01565	 +/-  0.0453815	(limited)
+gamma_stat_ljets_5j3b_HT_bin_4	  = 0.955205	 +/-  0.0658911	(limited)
+gamma_stat_ljets_5j3b_HT_bin_5	  = 1.01082	 +/-  0.0638688	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_0	  = 1.00152	 +/-  0.0337551	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_1	  = 1.00084	 +/-  0.0366614	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_2	  = 1.0007	 +/-  0.0401853	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_3	  = 1.00104	 +/-  0.0424751	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_4	  = 1.00018	 +/-  0.0467185	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_5	  = 1.00028	 +/-  0.0499764	(limited)
+mu_XS_ttH	  = 1.07702	 +/-  0.473913	(limited)
+tt_norm	  = 1.05005	 +/-  0.0842637	(limited)
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS LOWER error for parameter #18 : mu_XS_ttH using max-calls 10000, tolerance 0.01
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS UPPER error for parameter #18 : mu_XS_ttH using max-calls 10000, tolerance 0.01
+Minos: Lower error for parameter mu_XS_ttH  :  -0.483691
+Minos: Upper error for parameter mu_XS_ttH  :  0.46461
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS LOWER error for parameter #19 : tt_norm using max-calls 10000, tolerance 0.01
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS UPPER error for parameter #19 : tt_norm using max-calls 10000, tolerance 0.01
+Minos: Lower error for parameter tt_norm  :  -0.0792461
+Minos: Upper error for parameter tt_norm  :  0.0889091
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF:          FIT FINALIZED SUCCESSFULLY : [0m
+[1;32m=== INFO::FittingTool::FitPDF:             - minuit status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - hess status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - Edm = 0.000006[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - minos status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF:   Final value of the NLL = 1506.000728[0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit: -----------------------     ERROR DECOMPOSITION    -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit:   POI :  +/-tot.err  (+/-stat  +/-syst)[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit:   mu_XS_ttH :  +/-0.474097  (+/-0.35367  +/-0.315729)[0m
+[1;32m=== INFO::TRExFit::PerformFit:   Full breakdown will be written to file in the Fits/ folder.[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::FittingTool::ExportErrorDecompositionGroupInTextFile: Producing group uncertainty breakdown for POI: mu_XS_ttH[0m
+[1;32m=== INFO::FittingTool::ExportErrorDecompositionGroupInTextFile: The txt file will be stored here: FitExampleNtuple/Fits/FitExampleNtuple_group_errDecomp_mu_XS_ttH.txt[0m
+[1;32m=== INFO::YamlConverter::Write: Writing impact yaml file to: FitExampleNtuple/Fits/FitExampleNtuple_group_errDecomp_mu_XS_ttH.yaml[0m
+[1;32m=== INFO::YamlConverter::Write: Writing ranking yaml file to: FitExampleNtuple/Ranking_mu_XS_ttH_Breakdown.yaml[0m
+[1;32m=== INFO::TRExFit::ReadFitResults: ------------------------------------------------------[0m
+[1;32m=== INFO::TRExFit::ReadFitResults: Reading fit results from file [0m
+[1;32m=== INFO::TRExFit::ReadFitResults: ------------------------------------------------------[0m
+[1;32m=== INFO::TRExFit::ReadFitResults: Reading fit results from file [0m
+[1;32m=== INFO::YamlConverter::Write: Writing correlation yaml file to: FitExampleNtuple/CorrelationMatrix.yaml[0m

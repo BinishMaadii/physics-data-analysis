@@ -1,0 +1,430 @@
+- Region: SR t#bar{t}#gamma production
+  Samples:
+    - Sample: t#bar{t}#gamma ljets
+      Yield: 12715.6866844798
+      Error: 917.05928361805
+    - Sample: t#bar{t}#gamma decay
+      Yield: 11496.663613541416
+      Error: 741.2529392146116
+    - Sample: lepton_fake
+      Yield: 403.5410261861899
+      Error: 6.701767110429074
+    - Sample: h-fake
+      Yield: 3534.272344773195
+      Error: 58.695073418809216
+    - Sample: e-fake
+      Yield: 7062.783100374311
+      Error: 117.29446182342735
+    - Sample: "tt Prompt #gamma bkg. "
+      Yield: 720.3457189847694
+      Error: 136.71879698627467
+    - Sample: Wty
+      Yield: 949.0812495235854
+      Error: 445.18809156254764
+    - Sample: Prompty_ty_bkg.
+      Yield: 442.62943466505203
+      Error: 7.350923933016389
+    - Sample: Prompt_y_others_bkg.
+      Yield: 221.666117049926
+      Error: 111.50485486415951
+    - Sample: Prompt_W_jets_y_bkg.
+      Yield: 2664.716806458934
+      Error: 1100.6914771395384
+    - Sample: "Prompt #gamma bkg."
+      Yield: 1111.2891992655243
+      Error: 554.0345319574753
+    - Sample: tW
+      Yield: 35.55149760231423
+      Error: 18.163107020578945
+    - Sample: Total
+      Yield: 41358.22679290502
+      Error: 234.32652441627766
+    - Data: Data
+      Yield: 41380
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma ljets
+      Yield: 12715.686684479864
+      Error: 917.0592836180552
+    - Sample: t#bar{t}#gamma decay
+      Yield: 11496.663613541386
+      Error: 741.2529392146099
+    - Sample: lepton_fake
+      Yield: 403.54102618618595
+      Error: 6.701767110428989
+    - Sample: h-fake
+      Yield: 3534.2723447731937
+      Error: 58.695073418809216
+    - Sample: e-fake
+      Yield: 7062.783100374298
+      Error: 117.29446182342735
+    - Sample: "tt Prompt #gamma bkg. "
+      Yield: 720.3457189847712
+      Error: 136.718796986275
+    - Sample: Wty
+      Yield: 949.0812495235853
+      Error: 445.1880915625476
+    - Sample: Prompty_ty_bkg.
+      Yield: 442.6294346650517
+      Error: 7.350923933016389
+    - Sample: Prompt_y_others_bkg.
+      Yield: 221.6661170499259
+      Error: 111.50485486415946
+    - Sample: Prompt_W_jets_y_bkg.
+      Yield: 2664.7168064589373
+      Error: 1100.69147713954
+    - Sample: "Prompt #gamma bkg."
+      Yield: 1111.2891992655238
+      Error: 554.0345319574751
+    - Sample: tW
+      Yield: 35.55149760231424
+      Error: 18.163107020578952
+    - Sample: Total
+      Yield: 41358.22679290504
+      Error: 234.32652441627582
+    - Data: Data
+      Yield: 41380
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma ljets
+      Yield: 12715.686684479824
+      Error: 917.0592836180516
+    - Sample: t#bar{t}#gamma decay
+      Yield: 11496.663613541397
+      Error: 741.2529392146108
+    - Sample: lepton_fake
+      Yield: 403.5410261861906
+      Error: 6.701767110429074
+    - Sample: h-fake
+      Yield: 3534.2723447731983
+      Error: 58.695073418809216
+    - Sample: e-fake
+      Yield: 7062.783100374296
+      Error: 117.29446182342735
+    - Sample: "tt Prompt #gamma bkg. "
+      Yield: 720.3457189847709
+      Error: 136.71879698627495
+    - Sample: Wty
+      Yield: 949.0812495235832
+      Error: 445.1880915625467
+    - Sample: Prompty_ty_bkg.
+      Yield: 442.6294346650523
+      Error: 7.350923933016418
+    - Sample: Prompt_y_others_bkg.
+      Yield: 221.66611704992616
+      Error: 111.50485486415958
+    - Sample: Prompt_W_jets_y_bkg.
+      Yield: 2664.7168064589346
+      Error: 1100.6914771395384
+    - Sample: "Prompt #gamma bkg."
+      Yield: 1111.2891992655238
+      Error: 554.0345319574751
+    - Sample: tW
+      Yield: 35.55149760231424
+      Error: 18.163107020578952
+    - Sample: Total
+      Yield: 41358.226792905014
+      Error: 234.32652441627383
+    - Data: Data
+      Yield: 41380
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma ljets
+      Yield: 12715.686684479853
+      Error: 917.0592836180543
+    - Sample: t#bar{t}#gamma decay
+      Yield: 11496.663613541414
+      Error: 741.2529392146116
+    - Sample: lepton_fake
+      Yield: 403.5410261861932
+      Error: 6.701767110429131
+    - Sample: h-fake
+      Yield: 3534.272344773197
+      Error: 58.695073418809216
+    - Sample: e-fake
+      Yield: 7062.78310037429
+      Error: 117.29446182342735
+    - Sample: "tt Prompt #gamma bkg. "
+      Yield: 720.3457189847707
+      Error: 136.7187969862749
+    - Sample: Wty
+      Yield: 949.0812495235938
+      Error: 445.1880915625516
+    - Sample: Prompty_ty_bkg.
+      Yield: 442.6294346650521
+      Error: 7.350923933016389
+    - Sample: Prompt_y_others_bkg.
+      Yield: 221.666117049926
+      Error: 111.50485486415951
+    - Sample: Prompt_W_jets_y_bkg.
+      Yield: 2664.716806458937
+      Error: 1100.6914771395395
+    - Sample: "Prompt #gamma bkg."
+      Yield: 1111.2891992655243
+      Error: 554.0345319574753
+    - Sample: tW
+      Yield: 35.55149760231424
+      Error: 18.163107020578952
+    - Sample: Total
+      Yield: 41358.22679290507
+      Error: 234.32652441627644
+    - Data: Data
+      Yield: 41380
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma ljets
+      Yield: 12715.686684479808
+      Error: 917.0592836180508
+    - Sample: t#bar{t}#gamma decay
+      Yield: 11496.663613541437
+      Error: 741.2529392146133
+    - Sample: lepton_fake
+      Yield: 403.54102618620016
+      Error: 6.701767110429245
+    - Sample: h-fake
+      Yield: 3534.272344773197
+      Error: 58.695073418809216
+    - Sample: e-fake
+      Yield: 7062.783100374332
+      Error: 117.29446182342781
+    - Sample: "tt Prompt #gamma bkg. "
+      Yield: 720.3457189847701
+      Error: 136.71879698627478
+    - Sample: Wty
+      Yield: 949.08124952356
+      Error: 445.18809156253565
+    - Sample: Prompty_ty_bkg.
+      Yield: 442.6294346650524
+      Error: 7.350923933016418
+    - Sample: Prompt_y_others_bkg.
+      Yield: 221.66611704992596
+      Error: 111.50485486415948
+    - Sample: Prompt_W_jets_y_bkg.
+      Yield: 2664.7168064589355
+      Error: 1100.6914771395388
+    - Sample: "Prompt #gamma bkg."
+      Yield: 1111.2891992655236
+      Error: 554.034531957475
+    - Sample: tW
+      Yield: 35.55149760231424
+      Error: 18.163107020578952
+    - Sample: Total
+      Yield: 41358.22679290506
+      Error: 234.32652441627573
+    - Data: Data
+      Yield: 41380
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma ljets
+      Yield: 12715.686684479751
+      Error: 917.0592836180464
+    - Sample: t#bar{t}#gamma decay
+      Yield: 11496.663613541416
+      Error: 741.2529392146116
+    - Sample: lepton_fake
+      Yield: 403.54102618618083
+      Error: 6.701767110428904
+    - Sample: h-fake
+      Yield: 3534.2723447731973
+      Error: 58.695073418809216
+    - Sample: e-fake
+      Yield: 7062.783100374297
+      Error: 117.29446182342735
+    - Sample: "tt Prompt #gamma bkg. "
+      Yield: 720.3457189847704
+      Error: 136.71879698627484
+    - Sample: Wty
+      Yield: 949.0812495235541
+      Error: 445.18809156253303
+    - Sample: Prompty_ty_bkg.
+      Yield: 442.6294346650533
+      Error: 7.350923933016418
+    - Sample: Prompt_y_others_bkg.
+      Yield: 221.66611704992707
+      Error: 111.50485486416004
+    - Sample: Prompt_W_jets_y_bkg.
+      Yield: 2664.7168064589346
+      Error: 1100.6914771395384
+    - Sample: "Prompt #gamma bkg."
+      Yield: 1111.2891992655223
+      Error: 554.0345319574743
+    - Sample: tW
+      Yield: 35.55149760231425
+      Error: 18.163107020578956
+    - Sample: Total
+      Yield: 41358.22679290491
+      Error: 234.32652441627323
+    - Data: Data
+      Yield: 41380
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma ljets
+      Yield: 12715.686684479891
+      Error: 917.059283618057
+    - Sample: t#bar{t}#gamma decay
+      Yield: 11496.663613541408
+      Error: 741.2529392146116
+    - Sample: lepton_fake
+      Yield: 403.54102618618464
+      Error: 6.701767110428989
+    - Sample: h-fake
+      Yield: 3534.2723447731973
+      Error: 58.695073418809216
+    - Sample: e-fake
+      Yield: 7062.7831003742995
+      Error: 117.29446182342735
+    - Sample: "tt Prompt #gamma bkg. "
+      Yield: 720.3457189847709
+      Error: 136.71879698627495
+    - Sample: Wty
+      Yield: 949.081249523589
+      Error: 445.18809156254935
+    - Sample: Prompty_ty_bkg.
+      Yield: 442.6294346650521
+      Error: 7.350923933016389
+    - Sample: Prompt_y_others_bkg.
+      Yield: 221.66611704992596
+      Error: 111.50485486415948
+    - Sample: Prompt_W_jets_y_bkg.
+      Yield: 2664.716806458935
+      Error: 1100.6914771395388
+    - Sample: "Prompt #gamma bkg."
+      Yield: 1111.2891992655245
+      Error: 554.0345319574753
+    - Sample: tW
+      Yield: 35.55149760231424
+      Error: 18.163107020578952
+    - Sample: Total
+      Yield: 41358.226792905094
+      Error: 234.32652441627914
+    - Data: Data
+      Yield: 41380
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma ljets
+      Yield: 12715.686684479846
+      Error: 917.0592836180524
+    - Sample: t#bar{t}#gamma decay
+      Yield: 11496.663613541374
+      Error: 741.252939214609
+    - Sample: lepton_fake
+      Yield: 403.5410261861827
+      Error: 6.7017671104289605
+    - Sample: h-fake
+      Yield: 3534.2723447731933
+      Error: 58.695073418809216
+    - Sample: e-fake
+      Yield: 7062.783100374308
+      Error: 117.29446182342735
+    - Sample: "tt Prompt #gamma bkg. "
+      Yield: 720.3457189847708
+      Error: 136.71879698627495
+    - Sample: Wty
+      Yield: 949.0812495235866
+      Error: 445.18809156254827
+    - Sample: Prompty_ty_bkg.
+      Yield: 442.62943466505214
+      Error: 7.350923933016418
+    - Sample: Prompt_y_others_bkg.
+      Yield: 221.66611704992593
+      Error: 111.50485486415947
+    - Sample: Prompt_W_jets_y_bkg.
+      Yield: 2664.7168064589364
+      Error: 1100.6914771395393
+    - Sample: "Prompt #gamma bkg."
+      Yield: 1111.2891992655236
+      Error: 554.034531957475
+    - Sample: tW
+      Yield: 35.55149760231424
+      Error: 18.163107020578952
+    - Sample: Total
+      Yield: 41358.226792905014
+      Error: 234.32652441627334
+    - Data: Data
+      Yield: 41380
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma ljets
+      Yield: 12715.686684479932
+      Error: 917.0592836180595
+    - Sample: t#bar{t}#gamma decay
+      Yield: 11496.66361354136
+      Error: 741.2529392146081
+    - Sample: lepton_fake
+      Yield: 403.54102618618475
+      Error: 6.701767110428989
+    - Sample: h-fake
+      Yield: 3534.2723447731923
+      Error: 58.695073418809216
+    - Sample: e-fake
+      Yield: 7062.7831003743
+      Error: 117.29446182342735
+    - Sample: "tt Prompt #gamma bkg. "
+      Yield: 720.3457189847711
+      Error: 136.718796986275
+    - Sample: Wty
+      Yield: 949.0812495235862
+      Error: 445.188091562548
+    - Sample: Prompty_ty_bkg.
+      Yield: 442.62943466505203
+      Error: 7.350923933016389
+    - Sample: Prompt_y_others_bkg.
+      Yield: 221.66611704992602
+      Error: 111.50485486415951
+    - Sample: Prompt_W_jets_y_bkg.
+      Yield: 2664.716806458936
+      Error: 1100.691477139539
+    - Sample: "Prompt #gamma bkg."
+      Yield: 1111.2891992655236
+      Error: 554.034531957475
+    - Sample: tW
+      Yield: 35.55149760231424
+      Error: 18.163107020578952
+    - Sample: Total
+      Yield: 41358.22679290508
+      Error: 234.32652441627562
+    - Data: Data
+      Yield: 41380
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma ljets
+      Yield: 12715.686684479795
+      Error: 917.0592836180498
+    - Sample: t#bar{t}#gamma decay
+      Yield: 11496.663613541374
+      Error: 741.252939214609
+    - Sample: lepton_fake
+      Yield: 403.54102618618174
+      Error: 6.701767110428932
+    - Sample: h-fake
+      Yield: 3534.2723447731933
+      Error: 58.695073418809216
+    - Sample: e-fake
+      Yield: 7062.783100374302
+      Error: 117.29446182342735
+    - Sample: "tt Prompt #gamma bkg. "
+      Yield: 720.3457189847709
+      Error: 136.71879698627495
+    - Sample: Wty
+      Yield: 949.0812495235851
+      Error: 445.1880915625475
+    - Sample: Prompty_ty_bkg.
+      Yield: 442.62943466505214
+      Error: 7.350923933016418
+    - Sample: Prompt_y_others_bkg.
+      Yield: 221.66611704992596
+      Error: 111.50485486415948
+    - Sample: Prompt_W_jets_y_bkg.
+      Yield: 2664.7168064589364
+      Error: 1100.6914771395393
+    - Sample: "Prompt #gamma bkg."
+      Yield: 1111.289199265524
+      Error: 554.0345319574751
+    - Sample: tW
+      Yield: 35.55149760231424
+      Error: 18.163107020578952
+    - Sample: Total
+      Yield: 41358.226792904956
+      Error: 234.32652441627243
+    - Data: Data
+      Yield: 41380

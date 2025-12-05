@@ -1,0 +1,1192 @@
+
+Systematic: "EG_RESOLUTION_ALL " 
+  Title: "EG_RESOLUTION_ALL "
+  NuisanceParameter:  "EG_RESOLUTION_ALL"
+  Type: HISTO
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_EG_RESOLUTION_ALL__1up  
+  HistoNameDown: ph_pt_EG_RESOLUTION_ALL__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+Systematic: "EG_SCALE_AF2 " 
+  Title: "EG_SCALE_AF2 "
+  NuisanceParameter:  "EG_SCALE_AF2 "
+  Type: HISTO
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED # ABSMEAN # TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos"
+  HistoNameUp: ph_pt_EG_SCALE_AF2__1up 
+  HistoNameDown: ph_pt_EG_SCALE_AF2__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+Systematic: "EG_SCALE_ALL " 
+  Title: "EG_SCALE_ALL "
+  Type: HISTO
+  NuisanceParameter:  "EG_SCALE_ALL "
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_EG_SCALE_ALL__1up 
+  HistoNameDown: ph_pt_EG_SCALE_ALL__1down
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+
+
+Systematic: "MET_SoftTrk_Scale " 
+  Title: "MET_SoftTrk_Scale "
+  NuisanceParameter:  "MET_SoftTrk_Scale "
+  Type: HISTO
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED # ABSMEAN  # TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_MET_SoftTrk_Scale__1up 
+  HistoNameDown: ph_pt_MET_SoftTrk_Scale__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+Systematic: "MUON_ID "
+  Title: "MUON_ID "
+  NuisanceParameter:   "MUON_ID "
+  Type: HISTO
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_MUON_ID__1up 
+  HistoNameDown: ph_pt_MUON_ID__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+Systematic: "MUON_MS " 
+  Title: "MUON_MS "
+  Type: HISTO
+  NuisanceParameter:  "MUON_MS "
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_MUON_MS__1up 
+  HistoNameDown: ph_pt_MUON_MS__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+Systematic: "MUON_SAGITTA_RESBIAS " 
+  Title: "MUON_SAGITTA_RESBIAS "
+  Type: HISTO
+  NuisanceParameter:  "MUON_SAGITTA_RESBIAS "
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_MUON_SAGITTA_RESBIAS__1up 
+  HistoNameDown: ph_pt_MUON_SAGITTA_RESBIAS__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+Systematic: "MUON_SAGITTA_RHO " 
+  Title: "MUON_SAGITTA_RHO " 
+  Type: HISTO
+  NuisanceParameter:  "MUON_SAGITTA_RHO "
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED # ABSMEAN  # TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_MUON_SAGITTA_RHO__1up 
+  HistoNameDown: ph_pt_MUON_SAGITTA_RHO__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+Systematic: "MUON_SCALE " 
+  Title: "MUON_SCALE "
+  NuisanceParameter:   "MUON_SCALE "
+  Type: HISTO
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_MUON_SCALE__1up 
+  HistoNameDown: ph_pt_MUON_SCALE__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+Systematic: "CategoryReduction_JET_BJES_Response" 
+  Title: "CategoryReduction_JET_BJES_Response"
+  Type: HISTO
+  NuisanceParameter:   "CategoryReduction_JET_BJES_Response"
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_BJES_Response__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_BJES_Response__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+
+Systematic: "CategoryReduction_JET_EffectiveNP_Detector1 " 
+  Title: "CategoryReduction_JET_EffectiveNP_Detector1 " 
+  Type: HISTO
+  NuisanceParameter:    "CategoryReduction_JET_EffectiveNP_Detector1 "
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_EffectiveNP_Detector1__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_EffectiveNP_Detector1__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+Systematic: "CategoryReduction_JET_EffectiveNP_Detector2 " 
+  Title: "CategoryReduction_JET_EffectiveNP_Detector2 " 
+  Type: HISTO
+  NuisanceParameter:    "CategoryReduction_JET_EffectiveNP_Detector2 "
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_EffectiveNP_Detector2__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_EffectiveNP_Detector2__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+Systematic: "CategoryReduction_JET_EffectiveNP_Mixed1 " 
+  Title: "CategoryReduction_JET_EffectiveNP_Mixed1 "
+  NuisanceParameter:  "CategoryReduction_JET_EffectiveNP_Mixed1 " 
+  Type: HISTO
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos"
+  HistoNameUp: ph_pt_CategoryReduction_JET_EffectiveNP_Mixed1__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_EffectiveNP_Mixed1__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+Systematic: "CategoryReduction_JET_EffectiveNP_Mixed2 " 
+  Title: "CategoryReduction_JET_EffectiveNP_Mixed2 " 
+  Type: HISTO
+  NuisanceParameter:  "CategoryReduction_JET_EffectiveNP_Mixed2 "
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos"
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_EffectiveNP_Mixed2__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_EffectiveNP_Mixed2__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+
+Systematic: "CategoryReduction_JET_EffectiveNP_Mixed3 " 
+  Title: "CategoryReduction_JET_EffectiveNP_Mixed3 "
+  NuisanceParameter:  "CategoryReduction_JET_EffectiveNP_Mixed3 " 
+  Type: HISTO
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos"
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_EffectiveNP_Mixed3__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_EffectiveNP_Mixed3__1down
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+Systematic: "CategoryReduction_JET_EffectiveNP_Modelling1 " 
+  Title: "CategoryReduction_JET_EffectiveNP_Modelling1 " 
+  NuisanceParameter:   "CategoryReduction_JET_EffectiveNP_Modelling1 "
+  Type: HISTO
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos"
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_EffectiveNP_Modelling1__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_EffectiveNP_Modelling1__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+Systematic: "CategoryReduction_JET_EffectiveNP_Modelling2 " 
+  Title: "CategoryReduction_JET_EffectiveNP_Modelling2 " 
+  Type: HISTO
+  NuisanceParameter:   "CategoryReduction_JET_EffectiveNP_Modelling2 "
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_EffectiveNP_Modelling2__1up
+  HistoNameDown: ph_pt_CategoryReduction_JET_EffectiveNP_Modelling2__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+Systematic: "CategoryReduction_JET_EffectiveNP_Modelling3 " 
+  Title: "CategoryReduction_JET_EffectiveNP_Modelling3 "
+  Type: HISTO
+  NuisanceParameter:   "CategoryReduction_JET_EffectiveNP_Modelling3 "
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos"
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_EffectiveNP_Modelling3__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_EffectiveNP_Modelling3__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+
+Systematic: "CategoryReduction_JET_EffectiveNP_Modelling4 " 
+  Title:  "CategoryReduction_JET_EffectiveNP_Modelling4 "
+  Type: HISTO
+  NuisanceParameter:  "CategoryReduction_JET_EffectiveNP_Modelling4 "
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_EffectiveNP_Modelling4__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_EffectiveNP_Modelling4__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+Systematic: "CategoryReduction_JET_EffectiveNP_Statistical1 " 
+  Title: "CategoryReduction_JET_EffectiveNP_Statistical1 " 
+  NuisanceParameter:  "CategoryReduction_JET_EffectiveNP_Statistical1 "
+  Type: HISTO
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos"
+  HistoNameUp: ph_pt_CategoryReduction_JET_EffectiveNP_Statistical1__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_EffectiveNP_Statistical1__1down
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+Systematic: "CategoryReduction_JET_EffectiveNP_Statistical2 " 
+  Title: "CategoryReduction_JET_EffectiveNP_Statistical2 " 
+  Type: HISTO
+  NuisanceParameter:  "CategoryReduction_JET_EffectiveNP_Statistical2 "
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_EffectiveNP_Statistical2__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_EffectiveNP_Statistical2__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+Systematic: "CategoryReduction_JET_EffectiveNP_Statistical3 "
+  Title: "CategoryReduction_JET_EffectiveNP_Statistical3 " 
+  Type: HISTO
+  Samples: Prompt_y_ttbar 
+  NuisanceParameter:  "CategoryReduction_JET_EffectiveNP_Statistical3 "
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos"
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_EffectiveNP_Statistical3__1up
+  HistoNameDown: ph_pt_CategoryReduction_JET_EffectiveNP_Statistical3__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+
+Systematic: "CategoryReduction_JET_EffectiveNP_Statistical4 " 
+  Title:  "CategoryReduction_JET_EffectiveNP_Statistical4 "
+  Type: HISTO
+  NuisanceParameter:  "CategoryReduction_JET_EffectiveNP_Statistical4 "
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_EffectiveNP_Statistical4__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_EffectiveNP_Statistical4__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+
+Systematic: "CategoryReduction_JET_EffectiveNP_Statistical5 " 
+  Title: "CategoryReduction_JET_EffectiveNP_Statistical5 " 
+  Type: HISTO
+  NuisanceParameter:  "CategoryReduction_JET_EffectiveNP_Statistical5 "
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_EffectiveNP_Statistical5__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_EffectiveNP_Statistical5__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+Systematic: "CategoryReduction_JET_EffectiveNP_Statistical6 " 
+  Title: "CategoryReduction_JET_EffectiveNP_Statistical6 "
+  Type: HISTO
+  NuisanceParameter:  "CategoryReduction_JET_EffectiveNP_Statistical6 "
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos"
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos"
+  HistoNameUp: ph_pt_CategoryReduction_JET_EffectiveNP_Statistical6__1up
+  HistoNameDown: ph_pt_CategoryReduction_JET_EffectiveNP_Statistical6__1down
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+Systematic: "CategoryReduction_JET_JER_EffectiveNP_1 " 
+  Title: "CategoryReduction_JET_JER_EffectiveNP_1 "
+  NuisanceParameter:   "CategoryReduction_JET_JER_EffectiveNP_1 "
+  Type: HISTO
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: ABSMEAN # TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_JER_EffectiveNP_1__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_JER_EffectiveNP_1__1down
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+Systematic: "CategoryReduction_JET_JER_EffectiveNP_2 " 
+  Title: "CategoryReduction_JET_JER_EffectiveNP_2 " 
+  NuisanceParameter:   "CategoryReduction_JET_JER_EffectiveNP_2 "
+  Type: HISTO
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: ABSMEAN # TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos"
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_JER_EffectiveNP_2__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_JER_EffectiveNP_2__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+Systematic: "CategoryReduction_JET_JER_EffectiveNP_3 " 
+  Title:  "CategoryReduction_JET_JER_EffectiveNP_3 "
+  NuisanceParameter:    "CategoryReduction_JET_JER_EffectiveNP_3 " 
+  Type: HISTO
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: ABSMEAN # TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos"
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos"
+  HistoNameUp: ph_pt_CategoryReduction_JET_JER_EffectiveNP_3__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_JER_EffectiveNP_3__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+Systematic: "CategoryReduction_JET_JER_EffectiveNP_4 " 
+  Title:  "CategoryReduction_JET_JER_EffectiveNP_4 "
+  NuisanceParameter:    "CategoryReduction_JET_JER_EffectiveNP_4 "
+  Type: HISTO
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: ABSMEAN # TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_JER_EffectiveNP_4__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_JER_EffectiveNP_4__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+
+Systematic: "CategoryReduction_JET_JER_EffectiveNP_5 "
+  Title:  "CategoryReduction_JET_JER_EffectiveNP_5 "
+  Type: HISTO
+  NuisanceParameter:    "CategoryReduction_JET_JER_EffectiveNP_5 "
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: ABSMEAN # TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_JER_EffectiveNP_5__1up
+  HistoNameDown: ph_pt_CategoryReduction_JET_JER_EffectiveNP_5__1down
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+
+
+
+Systematic: "CategoryReduction_JET_JER_EffectiveNP_6 " 
+  Title:  "CategoryReduction_JET_JER_EffectiveNP_6 "
+  Type: HISTO
+  NuisanceParameter:    "CategoryReduction_JET_JER_EffectiveNP_6 "
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: ABSMEAN # TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_JER_EffectiveNP_6__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_JER_EffectiveNP_6__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+Systematic: "CategoryReduction_JET_JER_EffectiveNP_7restTerm " 
+  Title:  "CategoryReduction_JET_JER_EffectiveNP_7restTerm "
+  Type: HISTO
+  NuisanceParameter:  "CategoryReduction_JET_JER_EffectiveNP_7restTerm "
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: ABSMEAN # TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_JER_EffectiveNP_7restTerm__1up
+  HistoNameDown: ph_pt_CategoryReduction_JET_JER_EffectiveNP_7restTerm__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+Systematic: "CategoryReduction_JET_Pileup_OffsetMu " 
+  Title:  "CategoryReduction_JET_Pileup_OffsetMu "
+  Type: HISTO
+  NuisanceParameter:  "CategoryReduction_JET_Pileup_OffsetMu "
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_Pileup_OffsetMu__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_Pileup_OffsetMu__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+Systematic: "CategoryReduction_JET_Pileup_OffsetNPV "
+  Title: "CategoryReduction_JET_Pileup_OffsetNPV " 
+  Type: HISTO
+  NuisanceParameter:  "CategoryReduction_JET_Pileup_OffsetNPV "
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos"
+  HistoNameUp: ph_pt_CategoryReduction_JET_Pileup_OffsetNPV__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_Pileup_OffsetNPV__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+
+
+
+Systematic: "CategoryReduction_JET_Pileup_PtTerm " 
+  Title: "CategoryReduction_JET_Pileup_PtTerm "
+  NuisanceParameter:  "CategoryReduction_JET_Pileup_PtTerm "
+  Type: HISTO
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_Pileup_PtTerm__1up
+  HistoNameDown: ph_pt_CategoryReduction_JET_Pileup_PtTerm__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+Systematic: "CategoryReduction_JET_Pileup_RhoTopology " 
+  NuisanceParameter:  "CategoryReduction_JET_Pileup_RhoTopology "
+  Title: "CategoryReduction_JET_Pileup_RhoTopology "
+  Type: HISTO
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_Pileup_RhoTopology__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_Pileup_RhoTopology__1down
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+
+Systematic: "CategoryReduction_JET_PunchThrough_AFII " 
+  NuisanceParameter:  "CategoryReduction_JET_PunchThrough_AFII "
+  Title: "CategoryReduction_JET_PunchThrough_AFII "
+  Type: HISTO
+  Samples: Prompt_y_ttbar 
+  Symmetrisation:  ABSMEAN # TWOSIDED # Because up and down are similar
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos"
+  HistoNameUp: ph_pt_CategoryReduction_JET_PunchThrough_AFII__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_PunchThrough_AFII__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+Systematic: "CategoryReduction_JET_SingleParticle_HighPt " 
+  Title:   "CategoryReduction_JET_SingleParticle_HighPt "
+  NuisanceParameter:  "CategoryReduction_JET_SingleParticle_HighPt "
+  Type: HISTO
+  Samples: Prompt_y_ttbar 
+  Symmetrisation: TWOSIDED #ABSMEAN # TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_ttbar_14_09_ph_pt_histos" 
+  HistoNameUp: ph_pt_CategoryReduction_JET_SingleParticle_HighPt__1up 
+  HistoNameDown: ph_pt_CategoryReduction_JET_SingleParticle_HighPt__1down 
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+
+
+
+Systematic: "bTagSF_DL1r_77_extrapolation"
+  Title: "bTagSF_DL1r_77_extrapolation"
+  Type: HISTO
+  NuisanceParameter:  "bTagSF_DL1r_77_extrapolation"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # TWOSIDED
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_bTagSF_DL1r_77_extrapolation_UP
+  HistoNameDown: ph_pt_bTagSF_DL1r_77_extrapolation_DOWN
+  Regions: SR1
+  Category: experimental
+  Smoothing: 40
+
+
+
+Systematic: "photonSF_effIso"
+  Title: "photonSF_effIso"
+  Type: HISTO
+  NuisanceParameter:  "photonSF_effIso"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # TWOSIDED
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_photonSF_effIso_UP
+  HistoNameDown: ph_pt_photonSF_effIso_DOWN
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+
+Systematic: "leptonSF_EL_SF_Trigger"
+  Title: "leptonSF_EL_SF_Trigger"
+  Type: HISTO
+  NuisanceParameter:  "leptonSF_EL_SF_Trigger"
+  Samples: Prompt_y_ttbar
+  Symmetrisation:  TWOSIDED  # same  # TWOSIDED
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_leptonSF_EL_SF_Trigger_UP
+  HistoNameDown: ph_pt_leptonSF_EL_SF_Trigger_DOWN
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+
+Systematic: "leptonSF_EL_SF_ID"
+  Title: "leptonSF_EL_SF_ID"
+  Type: HISTO
+  NuisanceParameter:  "leptonSF_EL_SF_ID"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # same # TWOSIDED # TWOSIDED
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_leptonSF_EL_SF_ID_UP
+  HistoNameDown: ph_pt_leptonSF_EL_SF_ID_DOWN
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+
+Systematic: "leptonSF_EL_SF_Isol"
+  Title: "leptonSF_EL_SF_Isol"
+  Type: HISTO
+  NuisanceParameter:  "leptonSF_EL_SF_Isol"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # same # TWOSIDED # TWOSIDED
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_leptonSF_EL_SF_Isol_UP
+  HistoNameDown: ph_pt_leptonSF_EL_SF_Isol_DOWN
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+
+
+Systematic: "leptonSF_EL_SF_Reco"
+  Title: "leptonSF_EL_SF_Reco"
+  Type: HISTO
+  NuisanceParameter:  "leptonSF_EL_SF_Reco"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # same # TWOSIDED # TWOSIDED
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_leptonSF_EL_SF_Reco_UP
+  HistoNameDown: ph_pt_leptonSF_EL_SF_Reco_DOWN
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+
+Systematic: "photonSF_ID"
+  Title: "photonSF_ID"
+  Type: HISTO
+  NuisanceParameter:  "photonSF_ID"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_photonSF_ID_UP
+  HistoNameDown: ph_pt_photonSF_ID_DOWN
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+
+Systematic: "leptonSF_MU_SF_ID_STAT"
+  Title: "leptonSF_MU_SF_ID_STAT"
+  Type: HISTO
+  NuisanceParameter:  "leptonSF_MU_SF_ID_STAT"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_leptonSF_MU_SF_ID_STAT_UP
+  HistoNameDown: ph_pt_leptonSF_MU_SF_ID_STAT_DOWN
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+
+
+Systematic: "leptonSF_MU_SF_ID_SYST"
+  Title: "leptonSF_MU_SF_ID_SYST"
+  Type: HISTO
+  NuisanceParameter:  "leptonSF_MU_SF_ID_SYST"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_leptonSF_MU_SF_ID_SYST_UP
+  HistoNameDown: ph_pt_leptonSF_MU_SF_ID_SYST_DOWN
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+
+Systematic: "leptonSF_MU_SF_Trigger_STAT"
+  Title: "leptonSF_MU_SF_Trigger_STAT"
+  Type: HISTO
+  NuisanceParameter:  "leptonSF_MU_SF_Trigger_STAT"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_leptonSF_MU_SF_Trigger_STAT_UP
+  HistoNameDown: ph_pt_leptonSF_MU_SF_Trigger_STAT_DOWN
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+
+
+Systematic: "leptonSF_MU_SF_Trigger_SYST"
+  Title: "leptonSF_MU_SF_Trigger_SYST"
+  Type: HISTO
+  NuisanceParameter:  "leptonSF_MU_SF_Trigger_SYST"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_leptonSF_MU_SF_Trigger_SYST_UP
+  HistoNameDown: ph_pt_leptonSF_MU_SF_Trigger_SYST_DOWN
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+Systematic: "leptonSF_MU_SF_Isol_STAT"
+  Title: "leptonSF_MU_SF_Isol_STAT"
+  Type: HISTO
+  NuisanceParameter:  "leptonSF_MU_SF_Isol_STAT"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_leptonSF_MU_SF_Isol_STAT_UP
+  HistoNameDown: ph_pt_leptonSF_MU_SF_Isol_STAT_DOWN
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+Systematic: "leptonSF_MU_SF_Isol_SYST"
+  Title: "leptonSF_MU_SF_Isol_SYST"
+  Type: HISTO
+  NuisanceParameter:  "leptonSF_MU_SF_Isol_SYST"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_leptonSF_MU_SF_Isol_SYST_UP
+  HistoNameDown: ph_pt_leptonSF_MU_SF_Isol_SYST_DOWN
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+
+Systematic: "leptonSF_MU_SF_TTVA_SYST"
+  Title: "leptonSF_MU_SF_TTVA_SYST"
+  Type: HISTO
+  NuisanceParameter:  "leptonSF_MU_SF_TTVA_SYST"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_leptonSF_MU_SF_TTVA_SYST_UP
+  HistoNameDown: ph_pt_leptonSF_MU_SF_TTVA_SYST_DOWN
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+
+Systematic: "weight_bTagSF_DL1r_77_eigenvars_Light_0"
+  Title: "weight_bTagSF_DL1r_77_eigenvars_Light_0"
+  Type: HISTO
+  NuisanceParameter:  "weight_bTagSF_DL1r_77_eigenvars_Light_0"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # TWOSIDED # same
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_weight_bTagSF_DL1r_77_eigenvars_Light_up_0
+  HistoNameDown: ph_pt_weight_bTagSF_DL1r_77_eigenvars_Light_down_0
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+Systematic: "weight_bTagSF_DL1r_77_eigenvars_Light_1"
+  Title: "weight_bTagSF_DL1r_77_eigenvars_Light_1"
+  Type: HISTO
+  NuisanceParameter:  "weight_bTagSF_DL1r_77_eigenvars_Light_1"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # TWOSIDED # same
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_weight_bTagSF_DL1r_77_eigenvars_Light_up_1
+  HistoNameDown: ph_pt_weight_bTagSF_DL1r_77_eigenvars_Light_down_1
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+Systematic: "weight_bTagSF_DL1r_77_eigenvars_Light_2"
+  Title: "weight_bTagSF_DL1r_77_eigenvars_Light_2"
+  Type: HISTO
+  NuisanceParameter:  "weight_bTagSF_DL1r_77_eigenvars_Light_2"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # TWOSIDED # same
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_weight_bTagSF_DL1r_77_eigenvars_Light_up_2
+  HistoNameDown: ph_pt_weight_bTagSF_DL1r_77_eigenvars_Light_down_2
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+Systematic: "weight_bTagSF_DL1r_77_eigenvars_C_0"
+  Title: "weight_bTagSF_DL1r_77_eigenvars_C_0"
+  Type: HISTO
+  NuisanceParameter:  "weight_bTagSF_DL1r_77_eigenvars_C_0"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # TWOSIDED # same
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_weight_bTagSF_DL1r_77_eigenvars_C_up_0
+  HistoNameDown: ph_pt_weight_bTagSF_DL1r_77_eigenvars_C_down_0
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+Systematic: "weight_bTagSF_DL1r_77_eigenvars_C_1"
+  Title: "weight_bTagSF_DL1r_77_eigenvars_C_1"
+  Type: HISTO
+  NuisanceParameter:  "weight_bTagSF_DL1r_77_eigenvars_C_1"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # TWOSIDED # same
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_weight_bTagSF_DL1r_77_eigenvars_C_up_1
+  HistoNameDown: ph_pt_weight_bTagSF_DL1r_77_eigenvars_C_down_1
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+
+Systematic: "weight_bTagSF_DL1r_77_eigenvars_C_2"
+  Title: "weight_bTagSF_DL1r_77_eigenvars_C_2"
+  Type: HISTO
+  NuisanceParameter:  "weight_bTagSF_DL1r_77_eigenvars_C_2"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # TWOSIDED # same
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_weight_bTagSF_DL1r_77_eigenvars_C_up_2
+  HistoNameDown: ph_pt_weight_bTagSF_DL1r_77_eigenvars_C_down_2
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+Systematic: "weight_bTagSF_DL1r_77_eigenvars_C_3"
+  Title: "weight_bTagSF_DL1r_77_eigenvars_C_3"
+  Type: HISTO
+  NuisanceParameter:  "weight_bTagSF_DL1r_77_eigenvars_C_3"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # TWOSIDED # same
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_weight_bTagSF_DL1r_77_eigenvars_C_up_3
+  HistoNameDown: ph_pt_weight_bTagSF_DL1r_77_eigenvars_C_down_3
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+
+
+Systematic: "weight_bTagSF_DL1r_77_eigenvars_B_0"
+  Title: "weight_bTagSF_DL1r_77_eigenvars_B_0"
+  Type: HISTO
+  NuisanceParameter:  "weight_bTagSF_DL1r_77_eigenvars_B_0"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # TWOSIDED # same
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_up_0
+  HistoNameDown: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_down_0
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+
+Systematic: "weight_bTagSF_DL1r_77_eigenvars_B_1"
+  Title: "weight_bTagSF_DL1r_77_eigenvars_B_1"
+  Type: HISTO
+  NuisanceParameter:  "weight_bTagSF_DL1r_77_eigenvars_B_1"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # TWOSIDED # same
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_up_1
+  HistoNameDown: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_down_1
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+Systematic: "weight_bTagSF_DL1r_77_eigenvars_B_2"
+  Title: "weight_bTagSF_DL1r_77_eigenvars_B_2"
+  Type: HISTO
+  NuisanceParameter:  "weight_bTagSF_DL1r_77_eigenvars_B_2"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # TWOSIDED # same
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_up_2
+  HistoNameDown: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_down_2
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+Systematic: "weight_bTagSF_DL1r_77_eigenvars_B_3"
+  Title: "weight_bTagSF_DL1r_77_eigenvars_B_3"
+  Type: HISTO
+  NuisanceParameter:  "weight_bTagSF_DL1r_77_eigenvars_B_3"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # TWOSIDED # same
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_up_3
+  HistoNameDown: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_down_3
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+
+Systematic: "weight_bTagSF_DL1r_77_eigenvars_B_4"
+  Title: "weight_bTagSF_DL1r_77_eigenvars_B_4"
+  Type: HISTO
+  NuisanceParameter:  "weight_bTagSF_DL1r_77_eigenvars_B_4"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # TWOSIDED # same
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_up_4
+  HistoNameDown: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_down_4
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+
+Systematic: "weight_bTagSF_DL1r_77_eigenvars_B_5"
+  Title: "weight_bTagSF_DL1r_77_eigenvars_B_5"
+  Type: HISTO
+  NuisanceParameter:  "weight_bTagSF_DL1r_77_eigenvars_B_5"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # TWOSIDED # same
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_up_5
+  HistoNameDown: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_down_5
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+Systematic: "weight_bTagSF_DL1r_77_eigenvars_B_6"
+  Title: "weight_bTagSF_DL1r_77_eigenvars_B_6"
+  Type: HISTO
+  NuisanceParameter:  "weight_bTagSF_DL1r_77_eigenvars_B_6"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # TWOSIDED # same
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_up_6
+  HistoNameDown: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_down_6
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+Systematic: "weight_bTagSF_DL1r_77_eigenvars_B_8"
+  Title: "weight_bTagSF_DL1r_77_eigenvars_B_8"
+  Type: HISTO
+  NuisanceParameter:  "weight_bTagSF_DL1r_77_eigenvars_B_8"
+  Samples: Prompt_y_ttbar
+  Symmetrisation: TWOSIDED  # TWOSIDED # same 
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileUp: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_ttbar_FS_01_09/Histograms"
+  HistoFileDown: "weight_sys_v11_ttbar_FS_01_09_ph_pt_histos"
+  HistoNameUp: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_up_8
+  HistoNameDown: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_down_8
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+Systematic: "weight_bTagSF_DL1r_77_eigenvars_B_7"
+  Title: "weight_bTagSF_DL1r_77_eigenvars_B_7"
+  Type: HISTO
+  NuisanceParameter:  "weight_bTagSF_DL1r_77_eigenvars_B_7"
+  Samples: Prompt_y
+  Symmetrisation: TWOSIDED  # TWOSIDED # same
+  HistoPathUp:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_Prompt_y_ntt_02_09/Histograms"
+  HistoFileUp: "weight_sys_v11_Prompt_y_all_ph_pt"
+  HistoPathDown:  "/afs/cern.ch/work/b/bbatool/private/nwork/October_TrexFitter/TRExFitter/weight_sys_v11_Prompt_y_ntt_02_09/Histograms"
+  HistoFileDown: "weight_sys_v11_Prompt_y_all_ph_pt"
+  HistoNameUp: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_up_7
+  HistoNameDown: ph_pt_weight_bTagSF_DL1r_77_eigenvars_B_down_7
+  Regions: SR1
+  Category: experimental # experimental
+  Smoothing: 40
+
+
+
+
+
+
+#######
+
+
+

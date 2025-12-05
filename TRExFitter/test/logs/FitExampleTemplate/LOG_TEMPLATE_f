@@ -1,0 +1,425 @@
+[1mxRooFit -- Create/Explore/Modify Workspaces -- Development ongoing[0m 
+                xRooFit : http://gitlab.cern.ch/will/xroofit
+                Version: 976b336 [2024-12-10 12:03:20 +0000]
+                    No rights reserved, feel free to use and modify it ;)
+
+
+[1;32m=== INFO::ConfigReader::ConfigReader: Started reading the config[0m
+[1;32m=== INFO::ConfigParser::ReadFile: Reading config file: test/configs/FitExampleTemplate.config[0m
+=== DEBUG::ConfigReader::SetJobPlot: PlotOptionsSummary not specified setting Summary values to 'PlotOptions'
+=== DEBUG::ConfigReader::ReadGeneralOptions: You do not have 'Options' option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadLimitOptions: You do not have Limit option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadSignificanceOptions: You do not have Significance option in the config. It is ok, we just want to let you know.
+[1;32m=== INFO::ConfigReader::PostConfig: StatOnly option is setting to OFF the MC-stat (gammas) as well.[0m
+[1;32m=== INFO::ConfigReader::PostConfig: To keep them on use the command line option 'Systematics=NONE'[0m
+[1;32m=== INFO::ConfigReader::PostConfig: or comment out all Systematics in config file.[0m
+[1;32m=== INFO::trex-fitter::FitExample: Successfully read config file.[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Job name: FitExampleTemplate[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following regions:[0m
+[1;32m=== INFO::Region::Print:     Region: SR_emu[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following samples:[0m
+[1;32m=== INFO::Sample::Print::      Signal_0p7_170[0m
+[1;32m=== INFO::Sample::Print::      Signal_0p7_172p5[0m
+[1;32m=== INFO::Sample::Print::      Signal_0p7_175[0m
+[1;32m=== INFO::Sample::Print::      Signal_1p0_170[0m
+[1;32m=== INFO::Sample::Print::      Signal_1p0_172p5[0m
+[1;32m=== INFO::Sample::Print::      Signal_1p0_175[0m
+[1;32m=== INFO::Sample::Print::      Signal_2p0_170[0m
+[1;32m=== INFO::Sample::Print::      Signal_2p0_172p5[0m
+[1;32m=== INFO::Sample::Print::      Signal_2p0_175[0m
+[1;32m=== INFO::Sample::Print::      PseudoData[0m
+[1;32m=== INFO::Sample::Print::      Bkg_SR[0m
+[1;32m=== INFO::Sample::Print::      Signal_1p5_172p5[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following systematics:[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  Dummy[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  bTagSF_B_0[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  CategoryReduction_JET_JER_EffectiveNP_2[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::TemplateMorpher::ReadParametrizationFile: Reading file: FitExampleTemplate/Templates/Parametrization.txt for region: SR_emu[0m
+[1;32m=== INFO::TRExFit::ProcessShapeFactorReparametrization: Adding NormFactor: topWidth used in the ShapeFactor reparametrization[0m
+[1;32m=== INFO::TRExFit::ProcessShapeFactorReparametrization: Adding NormFactor: topMass used in the ShapeFactor reparametrization[0m
+Fitting...
+[#2] INFO:HistFactory -- full list of observables:
+(obs_x_SR_emu)
+[#2] PROGRESS:HistFactory -- 
+-----------------------------------------
+	Entering combination
+-----------------------------------------
+
+
+RooWorkspace(combined) combined contents
+
+variables
+---------
+(channelCat,nom_alpha_Dummy,nominalLumi,obs_x_SR_emu)
+
+datasets
+--------
+RooDataSet::obsData(obs_x_SR_emu,channelCat)
+
+named sets
+----------
+ModelConfig_GlobalObservables:(nominalLumi,nom_alpha_Dummy)
+ModelConfig_Observables:(obs_x_SR_emu,channelCat)
+globalObservables:(nominalLumi,nom_alpha_Dummy)
+observables:(obs_x_SR_emu,channelCat)
+
+[#2] PROGRESS:HistFactory -- 
+-----------------------------------------
+	Importing combined model
+-----------------------------------------
+
+[#2] INFO:HistFactory -- setting Lumi constant
+[#2] PROGRESS:HistFactory -- 
+-----------------------------------------
+	create toy data
+-----------------------------------------
+
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(SR_emu_model_Int[obs_x_SR_emu]) using numeric integrator RooBinIntegrator to calculate Int(obs_x_SR_emu)
+RooDataSet::AsimovData0[obs_x_SR_emu,channelCat,weight:binWeightAsimov] = 20 entries (326414 weighted)
+[#2] INFO:HistFactory -- Setting Parameter(s) of Interest as: topWidth 
+WARNING: Can't find parameter of interest: topWidth in Workspace. Not setting in ModelConfig.
+
+=== Using the following for ModelConfig ===
+Observables:             RooArgSet:: = (obs_x_SR_emu,channelCat)
+Parameters of Interest:  RooArgSet:: = ()
+Nuisance Parameters:     RooArgSet:: = (alpha_Dummy,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_0,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_1,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_10,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_11,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_12,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_13,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_14,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_15,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_16,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_17,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_18,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_19,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_2,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_3,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_4,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_5,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_6,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_7,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_8,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_9,ttbarXsec)
+Global Observables:      RooArgSet:: = (nominalLumi,nom_alpha_Dummy)
+PDF:                     RooSimultaneous::simPdf[ indexCat=channelCat SR_emu=model_SR_emu ] = 301.944
+
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactors: Reparametrizing the shape factors in the WS[0m
+Warning in <xRooNode::xRooNode>: Inferring initial errors of 20 parameters (gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_0,...) (give all nuisance parameters an error to avoid this msg)
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 0 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: 1.673519e-03*topWidth*topWidth+-1.771384e-04*topMass*topMass+-1.435001e-03*topWidth*topMass+2.661317e-01*topWidth+1.851560e-03*topMass+5.920305e+00[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 1 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: -6.217335e-04*topWidth*topWidth+-1.620496e-04*topMass*topMass+-1.409974e-03*topWidth*topMass+2.699080e-01*topWidth+1.841436e-03*topMass+5.466164e+00[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 2 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: 6.076789e-04*topWidth*topWidth+-1.487323e-04*topMass*topMass+-1.029385e-03*topWidth*topMass+1.959430e-01*topWidth+1.858396e-03*topMass+5.076559e+00[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 3 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: 2.907284e-04*topWidth*topWidth+-1.344443e-04*topMass*topMass+-8.493185e-04*topWidth*topMass+1.641308e-01*topWidth+1.863669e-03*topMass+4.652270e+00[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 4 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: 6.388954e-04*topWidth*topWidth+-1.208383e-04*topMass*topMass+-5.296250e-04*topWidth*topMass+1.025118e-01*topWidth+1.882419e-03*topMass+4.253100e+00[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 5 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: 3.064426e-04*topWidth*topWidth+-1.065299e-04*topMass*topMass+-3.581552e-04*topWidth*topMass+7.093240e-02*topWidth+1.891316e-03*topMass+3.829532e+00[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 6 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: 8.715213e-04*topWidth*topWidth+-9.197494e-05*topMass*topMass+-2.482744e-04*topWidth*topMass+4.851800e-02*topWidth+1.900692e-03*topMass+3.398645e+00[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 7 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: -5.659829e-04*topWidth*topWidth+-7.714460e-05*topMass*topMass+-1.855196e-04*topWidth*topMass+4.088755e-02*topWidth+1.899326e-03*topMass+2.956065e+00[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 8 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: -1.846788e-04*topWidth*topWidth+-6.257538e-05*topMass*topMass+-8.065883e-05*topWidth*topMass+1.839646e-02*topWidth+1.912188e-03*topMass+2.526007e+00[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 9 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: 2.500196e-04*topWidth*topWidth+-4.785382e-05*topMass*topMass+-1.047276e-05*topWidth*topMass+1.725359e-03*topWidth+1.925298e-03*topMass+2.091500e+00[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 10 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: 6.235976e-05*topWidth*topWidth+-3.282720e-05*topMass*topMass+-1.440395e-06*topWidth*topMass+1.271078e-04*topWidth+1.928046e-03*topMass+1.644323e+00[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 11 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: -1.480097e-04*topWidth*topWidth+-1.782053e-05*topMass*topMass+8.832874e-06*topWidth*topMass+-3.164970e-03*topWidth+1.935078e-03*topMass+1.199328e+00[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 12 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: -4.238932e-04*topWidth*topWidth+-2.708322e-06*topMass*topMass+-3.351044e-06*topWidth*topMass+-1.483532e-03*topWidth+1.939283e-03*topMass+7.501449e-01[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 13 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: -6.320032e-04*topWidth*topWidth+1.246892e-05*topMass*topMass+-3.241879e-05*topWidth*topMass+2.075669e-03*topWidth+1.946176e-03*topMass+2.999889e-01[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 14 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: 3.540866e-04*topWidth*topWidth+2.778427e-05*topMass*topMass+-9.672384e-05*topWidth*topMass+7.151407e-03*topWidth+1.961255e-03*topMass+-1.516381e-01[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 15 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: 8.295306e-04*topWidth*topWidth+4.310422e-05*topMass*topMass+-1.563966e-04*topWidth*topMass+1.518331e-02*topWidth+1.967696e-03*topMass+-6.063929e-01[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 16 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: 5.897813e-04*topWidth*topWidth+-9.192691e-07*topMass*topMass+-2.490241e-04*topWidth*topMass+2.989615e-02*topWidth+2.249400e-02*topMass+-2.834613e+00[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 17 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: 9.419612e-04*topWidth*topWidth+-2.704705e-06*topMass*topMass+-2.842571e-04*topWidth*topMass+3.589180e-02*topWidth+2.836576e-02*topMass+-3.795063e+00[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 18 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: -1.632374e-04*topWidth*topWidth+8.864187e-05*topMass*topMass+-2.277489e-04*topWidth*topMass+3.261166e-02*topWidth+1.962513e-03*topMass+-1.966018e+00[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Adding the extra dependencies for scale factor templateSF_SR_emu_Signal_1p5_172p5 in bin 19 : topWidth,topMass[0m
+[1;32m=== INFO::FitUtils::ReparametrizeShapeFactor: Using the following formula: 9.618680e-05*topWidth*topWidth+1.025154e-04*topMass*topMass+6.492752e-05*topWidth*topMass+-9.781590e-03*topWidth+1.939622e-03*topMass+-2.387690e+00[0m
+=== DEBUG::TRExFit::DumpData: Dumping data with the following parameters
+=== DEBUG::TRExFit::DumpData:     * Regions data type 
+=== DEBUG::TRExFit::DumpData:        - Region: SR_emu       DataType: 0
+=== DEBUG::TRExFit::DumpData:     * No NP values injected 
+=== DEBUG::TRExFit::DumpData:     * No POI values injected 
+[#1] INFO:ObjectHandling -- RooWorkspace::import(combined) importing RooRealVar::weightVar
+[1;32m=== INFO::TRExFit::Fit: [0m
+[1;32m=== INFO::TRExFit::Fit: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::Fit: Performing nominal fit...[0m
+[1;32m=== INFO::FittingTool::SetNLLOffset: Likelihood offset set to: initial[0m
+=== DEBUG::TRExFit::PerformFit: Setting the variables to use MINOS with
+[#1] INFO:ObjectHandling -- RooWorkspace::import(combined) importing dataset newasimovData
+=== DEBUG::FittingTool::FitPDF: -> Entering in FitPDF function
+
+=== Using the following for ModelConfig ===
+Observables:             RooArgSet:: = (obs_x_SR_emu,channelCat)
+Parameters of Interest:  RooArgSet:: = (topWidth,topMass)
+Nuisance Parameters:     RooArgSet:: = (alpha_Dummy,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_0,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_1,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_10,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_11,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_12,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_13,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_14,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_15,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_16,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_17,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_18,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_19,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_2,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_3,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_4,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_5,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_6,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_7,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_8,gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_9,ttbarXsec)
+Global Observables:      RooArgSet:: = (nominalLumi,nom_alpha_Dummy)
+PDF:                     RooSimultaneous::simPdf[ indexCat=channelCat SR_emu=model_SR_emu ] = 302.059
+
+[#1] INFO:Minimization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:Minimization --  Including the following constraint terms in minimization: (lumiConstraint,alpha_DummyConstraint)
+[#1] INFO:Minimization -- The following global observables have been defined and their values are taken from the model: (nominalLumi,nom_alpha_Dummy)
+[#1] INFO:Fitting -- RooAbsPdf::fitTo(simPdf) fixing normalization set for coefficient determination to observables in data
+[#1] INFO:Fitting -- using CPU computation library compiled with -mavx512
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: topWidth[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 1.500000[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: topMass[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 172.500000[0m
+=== DEBUG::FitUtils::SetStartingAndConstParams: setting to constant : alpha_Dummy at value 0.000000
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:  ---> Setting ttbarXsec to 1.000000[0m
+=== DEBUG::FittingTool::FitPDF:    -> Initial value of the NLL = 113.605375
+[#1] INFO:Fitting -- RooAddition::defaultErrorLevel(nll_simPdf_newasimovData) Summation contains a RooNLLVar, using its error level
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: Fit try no.1[0m
+[1;32m=== INFO::FittingTool::FitPDF: ======================[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+Minuit2Minimizer: Minimize with max-calls 1500 convergence for edm < 0.01 strategy 1
+Info in <Minuit2>: MnSeedGenerator Computing seed using NumericalGradient calculator
+Info in <Minuit2>: MnSeedGenerator Initial state: FCN =     -0.4647080266 Edm =       0.843147069 NCalls =     15
+Info in <Minuit2>: MnSeedGenerator Initial state  
+  Minimum value : -0.4647080266
+  Edm           : 0.843147069
+  Internal parameters:	[                0     0.1156421925     0.1001674212]	
+  Internal gradient  :	[     -59.08911674      6.001595134      211.6256736]	
+  Internal covariance matrix:
+[[  0.00043608848              0              0]
+ [              0    0.051283359              0]
+ [              0              0  6.2348022e-08]]]
+Info in <Minuit2>: VariableMetricBuilder Start iterating until Edm is < 1e-05 with call limit = 1500
+Info in <Minuit2>: VariableMetricBuilder    0 - FCN =     -0.4647080266 Edm =       0.843147069 NCalls =     15
+Info in <Minuit2>: VariableMetricBuilder    1 - FCN =     -0.9043094108 Edm =    0.005949700298 NCalls =     27
+Info in <Minuit2>: VariableMetricBuilder    2 - FCN =       -0.91090359 Edm =   0.0006757826963 NCalls =     35
+Info in <Minuit2>: VariableMetricBuilder    3 - FCN =     -0.9188817321 Edm =   5.348985521e-06 NCalls =     44
+Info in <Minuit2>: VariableMetricBuilder    4 - FCN =     -0.9188870609 Edm =   1.368053828e-10 NCalls =     51
+Info in <Minuit2>: VariableMetricBuilder After Hessian
+Info in <Minuit2>: VariableMetricBuilder    5 - FCN =     -0.9188870609 Edm =    1.39890341e-10 NCalls =     69
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -0.918887060942066958
+Edm   = 1.39890340973349873e-10
+Nfcn  = 69
+topMass	  = 172.507	 +/-  0.194775	(limited)
+topWidth	  = 1.32182	 +/-  0.509331	(limited)
+ttbarXsec	  = 0.999973	 +/-  0.00209667	(limited)
+Info in <Minuit2>: Minuit2Minimizer::Hesse Using max-calls 1500
+Info in <Minuit2>: Minuit2Minimizer::Hesse Hesse is valid - matrix is accurate
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS LOWER error for parameter #1 : topWidth using max-calls 1500, tolerance 0.01
+Info in <Minuit2>: MnMinos Determination of lower Minos error for parameter 1
+Info in <Minuit2>: MnFunctionCross Run Migrad with fixed parameters:
+  Pos 1: topWidth = 0.81975
+Info in <Minuit2>: MnSeedGenerator Computing seed using NumericalGradient calculator
+Info in <Minuit2>: MnSeedGenerator Initial state: FCN =     -0.4464699222 Edm =    0.001214982043 NCalls =      9
+Info in <Minuit2>: MnSeedGenerator Initial state  
+  Minimum value : -0.4464699222
+  Edm           : 0.001214982043
+  Internal parameters:	[   -0.03391017623      0.100061681]	
+  Internal gradient  :	[     -3.320438889      92.97303151]	
+  Internal covariance matrix:
+[[  0.00046424173  1.3449918e-06]
+ [  1.3449918e-06  6.6166858e-08]]]
+Info in <Minuit2>: VariableMetricBuilder Start iterating until Edm is < 5e-06 with call limit = 1500
+Info in <Minuit2>: VariableMetricBuilder    0 - FCN =     -0.4464699222 Edm =    0.001214982043 NCalls =      9
+Info in <Minuit2>: VariableMetricBuilder    1 - FCN =      -0.447694779 Edm =   7.949918376e-08 NCalls =     14
+Info in <Minuit2>: MnFunctionCross Result after Migrad FCN =      -0.447694779 Edm =   7.949918376e-08 NCalls =     14 
+  Pos |    Name    |  type   |      Value       |    Error +/-
+    0 |    topMass | limited |      172.3340207 |   0.07640278
+    1 |   topWidth |  fixed  |     0.8197498684 |  0.502073811
+    2 |  ttbarXsec | limited |     0.9989395065 | 0.001809889957
+Info in <Minuit2>: MnFunctionCross Run Migrad again (2nd) with fixed parameters:
+  Pos 1: topWidth = 0.80463
+Info in <Minuit2>: MnSeedGenerator Computing seed using NumericalGradient calculator
+Info in <Minuit2>: MnSeedGenerator Initial state: FCN =     -0.4161215909 Edm =    0.002307990758 NCalls =      9
+Info in <Minuit2>: MnSeedGenerator Initial state  
+  Minimum value : -0.4161215909
+  Edm           : 0.002307990758
+  Internal parameters:	[   -0.03320195706     0.1000608381]	
+  Internal gradient  :	[      4.421544066      7.414169156]	
+  Internal covariance matrix:
+[[  0.00046754239  1.3398698e-06]
+ [  1.3398698e-06  6.6174375e-08]]]
+Info in <Minuit2>: VariableMetricBuilder Start iterating until Edm is < 5e-06 with call limit = 1500
+Info in <Minuit2>: VariableMetricBuilder    0 - FCN =     -0.4161215909 Edm =    0.002307990758 NCalls =      9
+Info in <Minuit2>: VariableMetricBuilder    1 - FCN =     -0.4184287023 Edm =   1.859007559e-09 NCalls =     14
+Info in <Minuit2>: MnFunctionCross Result after 2nd Migrad FCN =     -0.4184287023 Edm =   1.859007559e-09 NCalls =     14 
+  Pos |    Name    |  type   |      Value       |    Error +/-
+    0 |    topMass | limited |      172.3288307 | 0.0763893808
+    1 |   topWidth |  fixed  |     0.8046296692 |  0.502073811
+    2 |  ttbarXsec | limited |     0.9989075923 | 0.001809489529
+Info in <Minuit2>: MnMinos end of Minos scan for low interval for parameter topWidth
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS UPPER error for parameter #1 : topWidth using max-calls 1500, tolerance 0.01
+Info in <Minuit2>: MnMinos Determination of upper Minos error for parameter 1
+Info in <Minuit2>: MnFunctionCross Run Migrad with fixed parameters:
+  Pos 1: topWidth = 1.8239
+Info in <Minuit2>: MnSeedGenerator Computing seed using NumericalGradient calculator
+Info in <Minuit2>: MnSeedGenerator Initial state: FCN =     -0.4649442073 Edm =    0.001919373682 NCalls =      9
+Info in <Minuit2>: MnSeedGenerator Initial state  
+  Minimum value : -0.4649442073
+  Edm           : 0.001919373682
+  Internal parameters:	[    0.03658786111     0.1002676351]	
+  Internal gradient  :	[      4.036604472      9.823967302]	
+  Internal covariance matrix:
+[[  0.00046424173  1.3449918e-06]
+ [  1.3449918e-06  6.6166858e-08]]]
+Info in <Minuit2>: VariableMetricBuilder Start iterating until Edm is < 5e-06 with call limit = 1500
+Info in <Minuit2>: VariableMetricBuilder    0 - FCN =     -0.4649442073 Edm =    0.001919373682 NCalls =      9
+Info in <Minuit2>: VariableMetricBuilder    1 - FCN =     -0.4668488699 Edm =   1.996776282e-07 NCalls =     14
+Info in <Minuit2>: MnFunctionCross Result after Migrad FCN =     -0.4668488699 Edm =   1.996776282e-07 NCalls =     14 
+  Pos |    Name    |  type   |      Value       |    Error +/-
+    0 |    topMass | limited |      172.6781836 | 0.07582489224
+    1 |   topWidth |  fixed  |       1.82389749 |  0.502073811
+    2 |  ttbarXsec | limited |      1.000966868 | 0.001812369148
+Info in <Minuit2>: MnFunctionCross Run Migrad again (2nd) with fixed parameters:
+  Pos 1: topWidth = 1.84986
+Info in <Minuit2>: MnSeedGenerator Computing seed using NumericalGradient calculator
+Info in <Minuit2>: MnSeedGenerator Initial state: FCN =     -0.4123021127 Edm =    0.006853991812 NCalls =      9
+Info in <Minuit2>: MnSeedGenerator Initial state  
+  Minimum value : -0.4123021127
+  Edm           : 0.006853991812
+  Internal parameters:	[     0.0356442744     0.1002645955]	
+  Internal gradient  :	[     -7.740977421      8.871675621]	
+  Internal covariance matrix:
+[[  0.00046057337  1.3692659e-06]
+ [  1.3692659e-06  6.6358508e-08]]]
+Info in <Minuit2>: VariableMetricBuilder Start iterating until Edm is < 5e-06 with call limit = 1500
+Info in <Minuit2>: VariableMetricBuilder    0 - FCN =     -0.4123021127 Edm =    0.006853991812 NCalls =      9
+Info in <Minuit2>: VariableMetricBuilder    1 - FCN =     -0.4191565976 Edm =   8.313190152e-11 NCalls =     14
+Info in <Minuit2>: MnFunctionCross Result after 2nd Migrad FCN =     -0.4191565976 Edm =   8.313190152e-11 NCalls =     14 
+  Pos |    Name    |  type   |      Value       |    Error +/-
+    0 |    topMass | limited |      172.6870606 | 0.07582067312
+    1 |   topWidth |  fixed  |      1.849861472 |  0.502073811
+    2 |  ttbarXsec | limited |       1.00101667 | 0.001812414093
+Info in <Minuit2>: MnMinos end of Minos scan for up interval for parameter topWidth
+Minos: Lower error for parameter topWidth  :  -0.516957
+Minos: Upper error for parameter topWidth  :  0.528185
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS LOWER error for parameter #0 : topMass using max-calls 1500, tolerance 0.01
+Info in <Minuit2>: MnMinos Determination of lower Minos error for parameter 0
+Info in <Minuit2>: MnFunctionCross Run Migrad with fixed parameters:
+  Pos 0: topMass = 172.315
+Info in <Minuit2>: MnSeedGenerator Computing seed using NumericalGradient calculator
+Info in <Minuit2>: MnSeedGenerator Initial state: FCN =     -0.4264807046 Edm =     0.00109536463 NCalls =      9
+Info in <Minuit2>: MnSeedGenerator Initial state  
+  Minimum value : -0.4264807046
+  Edm           : 0.00109536463
+  Internal parameters:	[     -0.385742171     0.1000526201]	
+  Internal gradient  :	[     0.2852716814      74.61655949]	
+  Internal covariance matrix:
+[[    0.049523493  1.0667459e-07]
+ [  1.0667459e-07  6.2270405e-08]]]
+Info in <Minuit2>: VariableMetricBuilder Start iterating until Edm is < 5e-06 with call limit = 1500
+Info in <Minuit2>: VariableMetricBuilder    0 - FCN =     -0.4264807046 Edm =     0.00109536463 NCalls =      9
+Info in <Minuit2>: VariableMetricBuilder    1 - FCN =     -0.4277276938 Edm =   9.147351755e-07 NCalls =     15
+Info in <Minuit2>: MnFunctionCross Result after Migrad FCN =     -0.4277276938 Edm =   9.147351755e-07 NCalls =     15 
+  Pos |    Name    |  type   |      Value       |    Error +/-
+    0 |    topMass |  fixed  |       172.314738 | 0.1919561705
+    1 |   topWidth | limited |     0.8512070472 | 0.2012214226
+    2 |  ttbarXsec | limited |      0.998831259 | 0.001751832065
+Info in <Minuit2>: MnFunctionCross Run Migrad again (2nd) with fixed parameters:
+  Pos 0: topMass = 172.313
+Info in <Minuit2>: MnSeedGenerator Computing seed using NumericalGradient calculator
+Info in <Minuit2>: MnSeedGenerator Initial state: FCN =     -0.4185803334 Edm =   0.0002304485794 NCalls =      9
+Info in <Minuit2>: MnSeedGenerator Initial state  
+  Minimum value : -0.4185803334
+  Edm           : 0.0002304485794
+  Internal parameters:	[    -0.3937854576      0.100049959]	
+  Internal gradient  :	[     0.1245105515      24.44157936]	
+  Internal covariance matrix:
+[[    0.056723387  8.8430082e-07]
+ [  8.8430082e-07  6.1996832e-08]]]
+Info in <Minuit2>: VariableMetricBuilder Start iterating until Edm is < 5e-06 with call limit = 1500
+Info in <Minuit2>: VariableMetricBuilder    0 - FCN =     -0.4185803334 Edm =   0.0002304485794 NCalls =      9
+Info in <Minuit2>: VariableMetricBuilder    1 - FCN =     -0.4188118421 Edm =   6.810304076e-09 NCalls =     14
+Info in <Minuit2>: MnFunctionCross Result after 2nd Migrad FCN =     -0.4188118421 Edm =   6.810304076e-09 NCalls =     14 
+  Pos |    Name    |  type   |      Value       |    Error +/-
+    0 |    topMass |  fixed  |      172.3130182 | 0.1919561705
+    1 |   topWidth | limited |     0.8469578419 | 0.2014810518
+    2 |  ttbarXsec | limited |     0.9988231726 | 0.001751572184
+Info in <Minuit2>: MnMinos end of Minos scan for low interval for parameter topMass
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS UPPER error for parameter #0 : topMass using max-calls 1500, tolerance 0.01
+Info in <Minuit2>: MnMinos Determination of upper Minos error for parameter 0
+Info in <Minuit2>: MnFunctionCross Run Migrad with fixed parameters:
+  Pos 0: topMass = 172.699
+Info in <Minuit2>: MnSeedGenerator Computing seed using NumericalGradient calculator
+Info in <Minuit2>: MnSeedGenerator Initial state: FCN =     -0.4356749962 Edm =    0.001747402976 NCalls =      9
+Info in <Minuit2>: MnSeedGenerator Initial state  
+  Minimum value : -0.4356749962
+  Edm           : 0.001747402976
+  Internal parameters:	[     0.3423905908      0.100276696]	
+  Internal gradient  :	[     -0.375554942     -8.108101752]	
+  Internal covariance matrix:
+[[    0.049523493  1.0667459e-07]
+ [  1.0667459e-07  6.2270405e-08]]]
+Info in <Minuit2>: VariableMetricBuilder Start iterating until Edm is < 5e-06 with call limit = 1500
+Info in <Minuit2>: VariableMetricBuilder    0 - FCN =     -0.4356749962 Edm =    0.001747402976 NCalls =      9
+Info in <Minuit2>: VariableMetricBuilder    1 - FCN =     -0.4376583197 Edm =   3.137458765e-07 NCalls =     15
+Info in <Minuit2>: MnFunctionCross Result after Migrad FCN =     -0.4376583197 Edm =   3.137458765e-07 NCalls =     15 
+  Pos |    Name    |  type   |      Value       |    Error +/-
+    0 |    topMass |  fixed  |      172.6986504 | 0.1919561705
+    1 |   topWidth | limited |       1.79935698 | 0.2038073215
+    2 |  ttbarXsec | limited |      1.001090341 | 0.001755129079
+Info in <Minuit2>: MnFunctionCross Run Migrad again (2nd) with fixed parameters:
+  Pos 0: topMass = 172.702
+Info in <Minuit2>: MnSeedGenerator Computing seed using NumericalGradient calculator
+Info in <Minuit2>: MnSeedGenerator Initial state: FCN =     -0.4178195822 Edm =    0.001088259268 NCalls =      9
+Info in <Minuit2>: MnSeedGenerator Initial state  
+  Minimum value : -0.4178195822
+  Edm           : 0.001088259268
+  Internal parameters:	[     0.3529412127     0.1002770052]	
+  Internal gradient  :	[    -0.2695906836     -66.17208544]	
+  Internal covariance matrix:
+[[    0.056354249  -4.272751e-07]
+ [  -4.272751e-07  6.2233253e-08]]]
+Info in <Minuit2>: VariableMetricBuilder Start iterating until Edm is < 5e-06 with call limit = 1500
+Info in <Minuit2>: VariableMetricBuilder    0 - FCN =     -0.4178195822 Edm =    0.001088259268 NCalls =      9
+Info in <Minuit2>: VariableMetricBuilder    1 - FCN =     -0.4189139262 Edm =   5.299142559e-08 NCalls =     14
+Info in <Minuit2>: MnFunctionCross Result after 2nd Migrad FCN =     -0.4189139262 Edm =   5.299142559e-08 NCalls =     14 
+  Pos |    Name    |  type   |      Value       |    Error +/-
+    0 |    topMass |  fixed  |      172.7023584 | 0.1919561705
+    1 |   topWidth | limited |      1.808593202 | 0.2039401999
+    2 |  ttbarXsec | limited |      1.001110255 | 0.001755025458
+Info in <Minuit2>: MnMinos end of Minos scan for up interval for parameter topMass
+Minos: Lower error for parameter topMass  :  -0.193662
+Minos: Upper error for parameter topMass  :  0.195669
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF:          FIT FINALIZED SUCCESSFULLY : [0m
+[1;32m=== INFO::FittingTool::FitPDF:             - minuit status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - hess status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - Edm = 0.000000[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - minos status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+Real time 0:00:00, CP time 0.040
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF:   Final value of the NLL = 113.151196[0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit: -----------------------     ERROR DECOMPOSITION    -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit:   POI :  +/-tot.err  (+/-stat  +/-syst)[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit:   topWidth :  +/-0.502074  (+/-0.502074  +/-0)[0m
+[1;32m=== INFO::TRExFit::PerformFit:   Full breakdown will be written to file in the Fits/ folder.[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+Warning in <xRooNode::xRooNode>: Inferring initial errors of 20 parameters (gamma_templateSF_SR_emu_Signal_1p5_172p5_bin_0,...) (give all nuisance parameters an error to avoid this msg)
+=== DEBUG::FitUtils::SaturatedModelGoF: Goodness-of-fit evaluation
+=== DEBUG::FitUtils::SaturatedModelGoF: 	Best fit NLL: 113.151196
+=== DEBUG::FitUtils::SaturatedModelGoF: 	Saturated model NLL: 113.150918
+=== DEBUG::FitUtils::SaturatedModelGoF: 	NDOF: 17
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- GOODNESS OF FIT EVALUATION -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit:   probability = 1.000000[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+=== DEBUG::TRExFit::ProduceSystSubCategoryMap: filling SubCategory map
+=== DEBUG::FittingTool::SetSubCategories: finding unique SubCategories
+[1;32m=== INFO::FittingTool::ExportErrorDecompositionGroupInTextFile: Producing group uncertainty breakdown for POI: topWidth[0m
+[1;32m=== INFO::FittingTool::ExportErrorDecompositionGroupInTextFile: The txt file will be stored here: FitExampleTemplate/Fits/FitExampleTemplate_group_errDecomp_topWidth.txt[0m
+[1;32m=== INFO::YamlConverter::Write: Writing impact yaml file to: FitExampleTemplate/Fits/FitExampleTemplate_group_errDecomp_topWidth.yaml[0m
+=== DEBUG::RankingManager::PlotRanking: No ranking container set, will not produce ranking
+[1;32m=== INFO::TRExFit::PlotFittedNP: Stat only fit => No NP Pull plots generated.[0m
+[1;32m=== INFO::TRExFit::PlotCorrelationMatrix: Stat only fit => No Correlation Matrix generated.[0m

@@ -1,0 +1,170 @@
+[1mxRooFit -- Create/Explore/Modify Workspaces -- Development ongoing[0m 
+                xRooFit : http://gitlab.cern.ch/will/xroofit
+                Version: 976b336 [2024-12-10 12:03:20 +0000]
+                    No rights reserved, feel free to use and modify it ;)
+
+
+[1;32m=== INFO::ConfigReader::ConfigReader: Started reading the config[0m
+[1;32m=== INFO::ConfigParser::ReadFile: Reading config file: test/configs/FitExampleUnfoldingNormalized.config[0m
+=== DEBUG::ConfigReader::SetJobPlot: PlotOptionsSummary not specified setting Summary values to 'PlotOptions'
+=== DEBUG::ConfigReader::ReadGeneralOptions: You do not have 'Options' option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadLimitOptions: You do not have Limit option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadSignificanceOptions: You do not have Significance option in the config. It is ok, we just want to let you know.
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding overall norm-factor to all truth bins to get normalized cross-section[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_1[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_2[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_3[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_4[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_5[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_6[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_7[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_8[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_9[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_10[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding to sample Unfolding_SR1_Truth_bin_11[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Setting truth bin: 1 to use tau = 2.000000[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Adding expression to turn cross section into normalized cross-section for Unfolding: Unfolding[0m
+[1;32m=== INFO::ConfigReader::AddUnfoldingNormFactors: Setting truth bin: 3 to use tau = 2.000000[0m
+[1;32m=== INFO::trex-fitter::FitExample: Successfully read config file.[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Job name: FitExampleUnfoldingNormalized[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following regions:[0m
+[1;32m=== INFO::Region::Print:     Region: SR1[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following samples:[0m
+[1;32m=== INFO::Sample::Print::      Data[0m
+[1;32m=== INFO::Sample::Print::      Bkg[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_1[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_2[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_3[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_4[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_5[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_6[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_7[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_8[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_9[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_10[0m
+[1;32m=== INFO::Sample::Print::      Unfolding_SR1_Truth_bin_11[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following systematics:[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  bTag_SF_B_eigen0[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  Bkg_norm[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  PS[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::ProcessReplacementUnfolding: NF: Unfolding_Bin_002_mu, original Expression: (1.-Unfolding_Bin_001_mu*(0.200984)-Unfolding_Bin_003_mu*(0.129185)-Unfolding_Bin_004_mu*(0.102695)-Unfolding_Bin_005_mu*(0.081496)-Unfolding_Bin_006_mu*(0.064406)-Unfolding_Bin_007_mu*(0.091836)-Unfolding_Bin_008_mu*(0.058054)-Unfolding_Bin_009_mu*(0.037079)-Unfolding_Bin_010_mu*(0.056655)-Unfolding_Bin_011_mu*(0.016240))/(0.161369), Unfolding_Bin_001_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_003_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_004_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_005_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_006_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_007_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_008_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_009_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_010_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_011_mu[1.000000,-100.000000,100.000000][0m
+[1;32m=== INFO::TRExFit::ProcessReplacementUnfolding: 	Replaced Expression: (1.-Unfolding_Bin_001_mu*(0.200984)-Unfolding_Bin_003_mu*(0.129185)-Unfolding_Bin_004_mu*(0.102695)-Unfolding_Bin_005_mu*(0.081496)-Unfolding_Bin_006_mu*(0.064406)-Unfolding_Bin_007_mu*(0.091836)-Unfolding_Bin_008_mu*(0.058054)-Unfolding_Bin_009_mu*(0.037079)-Unfolding_Bin_010_mu*(0.056655)-Unfolding_Bin_011_mu*(0.016240))/(0.161369), Unfolding_Bin_001_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_003_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_004_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_005_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_006_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_007_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_008_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_009_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_010_mu[1.000000,-100.000000,100.000000],Unfolding_Bin_011_mu[1.000000,-100.000000,100.000000][0m
+[1;32m=== INFO::HistoReader::ReadTRExProducedHistograms: -----------------------------[0m
+[1;32m=== INFO::HistoReader::ReadTRExProducedHistograms: Reading histograms from file FitExampleUnfoldingNormalized/Histograms/FitExampleUnfoldingNormalized_histos.root ...[0m
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:   Reading region SR1
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Data
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Bkg
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst Bkg_norm
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Unfolding_SR1_Truth_bin_1
+=== DEBUG::HistoReader::ReadTRExProducedHistograms: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_1
+=== DEBUG::TRExFit::ReadHistos: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_1
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm Unfolding_Bin_001_mu
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst PS
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Unfolding_SR1_Truth_bin_2
+=== DEBUG::HistoReader::ReadTRExProducedHistograms: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_2
+=== DEBUG::TRExFit::ReadHistos: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_2
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm Unfolding_Bin_002_mu
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst PS
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Unfolding_SR1_Truth_bin_3
+=== DEBUG::HistoReader::ReadTRExProducedHistograms: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_3
+=== DEBUG::TRExFit::ReadHistos: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_3
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm Unfolding_Bin_003_mu
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst PS
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Unfolding_SR1_Truth_bin_4
+=== DEBUG::HistoReader::ReadTRExProducedHistograms: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_4
+=== DEBUG::TRExFit::ReadHistos: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_4
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm Unfolding_Bin_004_mu
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst PS
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Unfolding_SR1_Truth_bin_5
+=== DEBUG::HistoReader::ReadTRExProducedHistograms: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_5
+=== DEBUG::TRExFit::ReadHistos: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_5
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm Unfolding_Bin_005_mu
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst PS
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Unfolding_SR1_Truth_bin_6
+=== DEBUG::HistoReader::ReadTRExProducedHistograms: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_6
+=== DEBUG::TRExFit::ReadHistos: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_6
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm Unfolding_Bin_006_mu
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst PS
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Unfolding_SR1_Truth_bin_7
+=== DEBUG::HistoReader::ReadTRExProducedHistograms: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_7
+=== DEBUG::TRExFit::ReadHistos: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_7
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm Unfolding_Bin_007_mu
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst PS
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Unfolding_SR1_Truth_bin_8
+=== DEBUG::HistoReader::ReadTRExProducedHistograms: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_8
+=== DEBUG::TRExFit::ReadHistos: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_8
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm Unfolding_Bin_008_mu
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst PS
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Unfolding_SR1_Truth_bin_9
+=== DEBUG::HistoReader::ReadTRExProducedHistograms: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_9
+=== DEBUG::TRExFit::ReadHistos: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_9
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm Unfolding_Bin_009_mu
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst PS
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Unfolding_SR1_Truth_bin_10
+=== DEBUG::HistoReader::ReadTRExProducedHistograms: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_10
+=== DEBUG::TRExFit::ReadHistos: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_10
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm Unfolding_Bin_010_mu
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst PS
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:     Reading sample Unfolding_SR1_Truth_bin_11
+=== DEBUG::HistoReader::ReadTRExProducedHistograms: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_11
+=== DEBUG::TRExFit::ReadHistos: adding separate gammas as SHAPE systematic stat_Unfolding_SR1_Truth_bin_11
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm TotalXsecOverTheory_Unfolding
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading norm Unfolding_Bin_011_mu
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst bTag_SF_B_eigen0
+=== DEBUG::HistoReader::ReadTRExProducedHistograms:       Reading syst PS
+[1;32m=== INFO::trex-fitter::FitExample: Drawing plots from the workspace: FitExampleUnfoldingNormalized/RooStats/FitExampleUnfoldingNormalized_combined_FitExampleUnfoldingNormalized_model.root[0m
+Drawing pre-fit plots...
+[1;32m=== INFO::YamlConverter::Write: Writing prefit plot SR1 yaml file to: FitExampleUnfoldingNormalized/Plots/SR1_prefit.yaml[0m
+=== DEBUG::Region::DrawPrePostFit: --------------------
+=== DEBUG::Region::DrawPrePostFit: Final bin contents
+=== DEBUG::Region::DrawPrePostFit: --------------------
+=== DEBUG::Region::DrawPrePostFit: 1:	5828.125848 +674.004904 -674.004904
+=== DEBUG::Region::DrawPrePostFit: 2:	4553.127367 +509.269132 -509.269132
+=== DEBUG::Region::DrawPrePostFit: 3:	3571.600720 +399.552319 -399.552319
+=== DEBUG::Region::DrawPrePostFit: 4:	2882.685840 +362.219114 -362.219114
+=== DEBUG::Region::DrawPrePostFit: 5:	2129.293682 +228.761610 -228.761610
+=== DEBUG::Region::DrawPrePostFit: 6:	1598.308115 +155.991764 -155.991764
+=== DEBUG::Region::DrawPrePostFit: 7:	2175.291897 +218.252254 -218.252254
+=== DEBUG::Region::DrawPrePostFit: 8:	1257.552077 +129.222737 -129.222737
+=== DEBUG::Region::DrawPrePostFit: 9:	740.050992 +87.777822 -87.777822
+=== DEBUG::Region::DrawPrePostFit: 10:	863.072483 +92.504747 -92.504747
+=== DEBUG::Region::DrawPrePostFit: 11:	144.823460 +16.940264 -16.940264
+[1;32m=== INFO::Region::DrawPrePostFit: Writing file FitExampleUnfoldingNormalized/Histograms/SR1.root[0m
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Plots/SR1.png has been created
+[1;32m=== INFO::TRExFit::DrawSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::DrawSummary: Building Summary Plot...[0m
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Plots/Summary.png has been created
+=== DEBUG::TRExFit::DrawSummary: 1:	25743.932482	+2870.364830	-2870.364830
+[1;32m=== INFO::TRExFit::DrawSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::DrawSummary: Building Summary Plot...[0m
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/Plots/Summary_VR.png has been created
+=== DEBUG::TRExFit::DrawSummary: 1:	25743.932482	+2870.364830	-2870.364830
+[1;32m=== INFO::TRExFit::BuildYieldTable: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::BuildYieldTable: Building Yields Table...[0m
+[1;32m=== INFO::YamlConverter::Write: Writing prefit yield tables yaml file to: FitExampleUnfoldingNormalized/Tables/Table_prefit.yaml[0m
+[1;32m=== INFO::TRExFit::PrintSystTables: Printing syst tables[0m
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/SignalRegions.png has been created
+Info in <TCanvas::Print>: png file FitExampleUnfoldingNormalized/PieChart.png has been created

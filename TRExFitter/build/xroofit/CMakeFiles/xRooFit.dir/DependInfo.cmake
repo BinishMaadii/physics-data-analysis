@@ -1,0 +1,65 @@
+
+# Consider dependencies only in project.
+set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)
+
+# The set of languages for which implicit dependencies are needed:
+set(CMAKE_DEPENDS_LANGUAGES
+  "CXX"
+  )
+# The set of files for implicit dependencies of each language:
+set(CMAKE_DEPENDS_CHECK_CXX
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/xroofit/src/LinkDef.h" "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/build/xroofit/G__xRooFit.cxx"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/xroofit/xRooFit/Config.h" "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/build/xroofit/G__xRooFit.cxx"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/xroofit/xRooFit/xRooBrowser.h" "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/build/xroofit/G__xRooFit.cxx"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/xroofit/xRooFit/xRooFit.h" "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/build/xroofit/G__xRooFit.cxx"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/xroofit/xRooFit/xRooHypoSpace.h" "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/build/xroofit/G__xRooFit.cxx"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/xroofit/xRooFit/xRooNLLVar.h" "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/build/xroofit/G__xRooFit.cxx"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/xroofit/xRooFit/xRooNode.h" "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/build/xroofit/G__xRooFit.cxx"
+  )
+set(CMAKE_CXX_COMPILER_ID "GNU")
+
+# Preprocessor definitions for this target.
+set(CMAKE_TARGET_DEFINITIONS_CXX
+  "ROOFIT_BUILDS_ITSELF"
+  "ROOFIT_LEGACY_EVAL_BACKEND"
+  "ROOFIT_MATH_FFTW3"
+  "ROOFIT_MULTIPROCESS"
+  "xRooFit_EXPORTS"
+  )
+
+# The include file search paths:
+set(CMAKE_CXX_TARGET_INCLUDE_PATH
+  "versioning"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/xroofit"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/yaml-cpp"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/CommonSystSmoothingTool"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/UnfoldingCode"
+  "/cvmfs/atlas.cern.ch/repo/sw/software/0.4/StatAnalysis/0.4.2/InstallArea/x86_64-el9-gcc13-opt/include"
+  )
+
+# The set of dependency files which are needed:
+set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/build/xroofit/G__xRooFit.cxx" "xroofit/CMakeFiles/xRooFit.dir/G__xRooFit.cxx.o" "gcc" "xroofit/CMakeFiles/xRooFit.dir/G__xRooFit.cxx.o.d"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/xroofit/src/Asymptotics.cxx" "xroofit/CMakeFiles/xRooFit.dir/src/Asymptotics.cxx.o" "gcc" "xroofit/CMakeFiles/xRooFit.dir/src/Asymptotics.cxx.o.d"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/xroofit/src/Banner.cxx" "xroofit/CMakeFiles/xRooFit.dir/src/Banner.cxx.o" "gcc" "xroofit/CMakeFiles/xRooFit.dir/src/Banner.cxx.o.d"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/xroofit/src/xRooBrowser.cxx" "xroofit/CMakeFiles/xRooFit.dir/src/xRooBrowser.cxx.o" "gcc" "xroofit/CMakeFiles/xRooFit.dir/src/xRooBrowser.cxx.o.d"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/xroofit/src/xRooFit.cxx" "xroofit/CMakeFiles/xRooFit.dir/src/xRooFit.cxx.o" "gcc" "xroofit/CMakeFiles/xRooFit.dir/src/xRooFit.cxx.o.d"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/xroofit/src/xRooHypoSpace.cxx" "xroofit/CMakeFiles/xRooFit.dir/src/xRooHypoSpace.cxx.o" "gcc" "xroofit/CMakeFiles/xRooFit.dir/src/xRooHypoSpace.cxx.o.d"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/xroofit/src/xRooNLLVar.cxx" "xroofit/CMakeFiles/xRooFit.dir/src/xRooNLLVar.cxx.o" "gcc" "xroofit/CMakeFiles/xRooFit.dir/src/xRooNLLVar.cxx.o.d"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/xroofit/src/xRooNode.cxx" "xroofit/CMakeFiles/xRooFit.dir/src/xRooNode.cxx.o" "gcc" "xroofit/CMakeFiles/xRooFit.dir/src/xRooNode.cxx.o.d"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/xroofit/src/xRooNode_interactive.cxx" "xroofit/CMakeFiles/xRooFit.dir/src/xRooNode_interactive.cxx.o" "gcc" "xroofit/CMakeFiles/xRooFit.dir/src/xRooNode_interactive.cxx.o.d"
+  )
+
+# Pairs of files generated by the same build rule.
+set(CMAKE_MULTIPLE_OUTPUT_PAIRS
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/build/lib/libxRooFit.rootmap" "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/build/xroofit/G__xRooFit.cxx"
+  "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/build/lib/libxRooFit_rdict.pcm" "/data/atlastop4/batool/CERN_lxplus_data/Trex-fitter/new_verion_Trex-fitter/TRExFitter/build/xroofit/G__xRooFit.cxx"
+  )
+
+
+# Targets to which this target links which contain Fortran sources.
+set(CMAKE_Fortran_TARGET_LINKED_INFO_FILES
+  )
+
+# Fortran module output directory.
+set(CMAKE_Fortran_TARGET_MODULE_DIR "")

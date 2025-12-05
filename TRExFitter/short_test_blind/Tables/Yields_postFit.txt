@@ -1,0 +1,5 @@
+ |       | SR t#bar{t}#gamma production | 
+ | t#bar{t}#gamma ljets | 30394.2 pm 200.52 | 
+ | t#bar{t}#gamma decay | 9682.47 pm 0 | 
+ | Total | 40076.7 pm 200.52 | 
+ | Data | 41380 | 

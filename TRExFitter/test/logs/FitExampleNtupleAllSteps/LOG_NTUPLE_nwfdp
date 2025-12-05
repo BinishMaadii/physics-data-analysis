@@ -1,0 +1,217 @@
+[1mxRooFit -- Create/Explore/Modify Workspaces -- Development ongoing[0m 
+                xRooFit : http://gitlab.cern.ch/will/xroofit
+                Version: 976b336 [2024-12-10 12:03:20 +0000]
+                    No rights reserved, feel free to use and modify it ;)
+
+
+[1;32m=== INFO::ConfigReader::ConfigReader: Started reading the config[0m
+[1;32m=== INFO::ConfigParser::ReadFile: Reading config file: test/configs/FitExampleNtupleAllSteps.config[0m
+[1;32m=== INFO::trex-fitter::FitExample: Successfully read config file.[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Job name: FitExampleNtupleAllSteps[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following regions:[0m
+[1;32m=== INFO::Region::Print:     Region: ljets_5j3b_HT[0m
+[1;32m=== INFO::Region::Print:     Region: ljets_6j4b_BDT[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following samples:[0m
+[1;32m=== INFO::Sample::Print::      data[0m
+[1;32m=== INFO::Sample::Print::      ttlight[0m
+[1;32m=== INFO::Sample::Print::      ttc[0m
+[1;32m=== INFO::Sample::Print::      ttb[0m
+[1;32m=== INFO::Sample::Print::      ttH[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following systematics:[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  lumi[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  PRW_DATASF[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  JVT[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  ttlight_Gen[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  ttc_Gen[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  ttb_Gen[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+Reading ntuples...
+[1;32m=== INFO::TRExFit::CreateRootFiles: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::CreateRootFiles: Creating/updating file FitExampleNtupleAllSteps/Histograms/FitExampleNtupleAllSteps_ljets_5j3b_HT_histos.root ...[0m
+[1;32m=== INFO::TRExFit::CreateRootFiles: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::CreateRootFiles: Creating/updating file FitExampleNtupleAllSteps/Histograms/FitExampleNtupleAllSteps_ljets_6j4b_BDT_histos.root ...[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples: -------------------------------------------[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples: Reading ntuples...[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples: -------------------------------------------[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples:   Reading region ljets_5j3b_HT ...[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample data[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample ttlight[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample ttc[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample ttb[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample ttH[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples:   Reading region ljets_6j4b_BDT ...[0m
+[1;32m=== INFO::TRExFit::ComputeBinning: Your final binning from automatic binning function is:[0m
+[1;32m=== INFO::TRExFit::ComputeBinning:   -1.000000 - -0.279000 - -0.100600 - 0.055200 - 0.210000 - 0.390800 - 1.000000 - [0m
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample data[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample ttlight[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample ttc[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample ttb[0m
+[1;32m=== INFO::NtupleReader::ReadNtuples:     Reading sample ttH[0m
+[1;32m=== INFO::TRExFit::SmoothSystematics: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::SmoothSystematics: Smoothing and/or Symmetrising Systematic Variations ...[0m
+[1;32m=== INFO::TRExFit::WriteHistos: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::WriteHistos: Writing histograms to file FitExampleNtupleAllSteps/Histograms/FitExampleNtupleAllSteps_ljets_5j3b_HT_histos.root ...[0m
+[1;32m=== INFO::TRExFit::WriteHistos: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::WriteHistos: Writing histograms to file FitExampleNtupleAllSteps/Histograms/FitExampleNtupleAllSteps_ljets_6j4b_BDT_histos.root ...[0m
+[1;32m=== INFO::TRExFit::WriteHistos: -------------------------------------------[0m
+Applying systematics pruning...
+[1;32m=== INFO::TRExFit::SystPruning: ------------------------------------------------------[0m
+[1;32m=== INFO::TRExFit::SystPruning: Apply Systematics Pruning ...[0m
+Creating workspace...
+[1;32m=== INFO::TRExFit::ToRooStats: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::ToRooStats: Exporting to RooStats...[0m
+[1;32m=== INFO::TRExFit::ToRooStats: Creating workspace only with fit regions and dropped bins (no validation regions)[0m
+[1;32m=== INFO::TRExFit::ToRooStats: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::AddWSMetadata: Attaching metadata (titles, colours) to the WS[0m
+[1;33m=== WARNING::trex-fitter::FitExample: No VALIDATION regions found, will only produce workspace for fit regions[0m
+[1;33m=== WARNING::trex-fitter::FitExample: To add VALIDATION regions, rerun the "w" step with the option WorkspaceCreationType=FORPLOTS[0m
+Fitting...
+[1;32m=== INFO::TRExFit::Fit: [0m
+[1;32m=== INFO::TRExFit::Fit: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::Fit: Performing nominal fit...[0m
+[1;32m=== INFO::FittingTool::SetNLLOffset: Likelihood offset set to: initial[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: mu_XS_ttH[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 1.000000[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:  ---> Setting tt_norm to 1.000000[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: Fit try no.1[0m
+[1;32m=== INFO::FittingTool::FitPDF: ======================[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+Minuit2Minimizer: Minimize with max-calls 10000 convergence for edm < 0.01 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = 40.6929987301784593
+Edm   = 3.54101000595086589e-06
+Nfcn  = 774
+alpha_JVT	  = 0.0866666	 +/-  0.990127	(limited)
+alpha_PRW_DATASF	  = 0.0119853	 +/-  0.991723	(limited)
+alpha_lumi	  = 0.00134658	 +/-  0.993336	(limited)
+alpha_ttb_Gen	  = -0.447183	 +/-  0.857825	(limited)
+alpha_ttc_Gen	  = 0.263332	 +/-  0.882388	(limited)
+alpha_ttlight_Gen	  = 0.887314	 +/-  0.607527	(limited)
+gamma_stat_ljets_5j3b_HT_bin_0	  = 1.03192	 +/-  0.0466892	(limited)
+gamma_stat_ljets_5j3b_HT_bin_1	  = 1.00032	 +/-  0.0277393	(limited)
+gamma_stat_ljets_5j3b_HT_bin_2	  = 0.976011	 +/-  0.0315615	(limited)
+gamma_stat_ljets_5j3b_HT_bin_3	  = 1.01495	 +/-  0.0452463	(limited)
+gamma_stat_ljets_5j3b_HT_bin_4	  = 0.954111	 +/-  0.0656929	(limited)
+gamma_stat_ljets_5j3b_HT_bin_5	  = 1.01162	 +/-  0.0637125	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_0	  = 1.00438	 +/-  0.0336689	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_1	  = 0.998607	 +/-  0.0363859	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_2	  = 1.01746	 +/-  0.0403059	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_3	  = 0.997064	 +/-  0.0420499	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_4	  = 0.985891	 +/-  0.0459087	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_5	  = 1.00513	 +/-  0.0499259	(limited)
+mu_XS_ttH	  = 0.61291	 +/-  0.467624	(limited)
+tt_norm	  = 1.07324	 +/-  0.084903	(limited)
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS LOWER error for parameter #18 : mu_XS_ttH using max-calls 10000, tolerance 0.01
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS UPPER error for parameter #18 : mu_XS_ttH using max-calls 10000, tolerance 0.01
+Minos: Lower error for parameter mu_XS_ttH  :  -0.474421
+Minos: Upper error for parameter mu_XS_ttH  :  0.461264
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS LOWER error for parameter #19 : tt_norm using max-calls 10000, tolerance 0.01
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS UPPER error for parameter #19 : tt_norm using max-calls 10000, tolerance 0.01
+Minos: Lower error for parameter tt_norm  :  -0.0806877
+Minos: Upper error for parameter tt_norm  :  0.0884498
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF:          FIT FINALIZED SUCCESSFULLY : [0m
+[1;32m=== INFO::FittingTool::FitPDF:             - minuit status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - hess status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - Edm = 0.000004[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - minos status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF:   Final value of the NLL = 1486.725749[0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit: -----------------------     ERROR DECOMPOSITION    -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit:   POI :  +/-tot.err  (+/-stat  +/-syst)[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit:   mu_XS_ttH :  +/-0.467796  (+/-0.349702  +/-0.310712)[0m
+[1;32m=== INFO::TRExFit::PerformFit:   Full breakdown will be written to file in the Fits/ folder.[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- GOODNESS OF FIT EVALUATION -----------------------[0m
+[1;32m=== INFO::TRExFit::PerformFit:   probability = 0.600341[0m
+[1;32m=== INFO::TRExFit::PerformFit: ----------------------- -------------------------- -----------------------[0m
+[1;32m=== INFO::FittingTool::ExportErrorDecompositionGroupInTextFile: Producing group uncertainty breakdown for POI: mu_XS_ttH[0m
+[1;32m=== INFO::FittingTool::ExportErrorDecompositionGroupInTextFile: The txt file will be stored here: FitExampleNtupleAllSteps/Fits/FitExampleNtupleAllSteps_group_errDecomp_mu_XS_ttH.txt[0m
+[1;32m=== INFO::YamlConverter::Write: Writing impact yaml file to: FitExampleNtupleAllSteps/Fits/FitExampleNtupleAllSteps_group_errDecomp_mu_XS_ttH.yaml[0m
+[1;32m=== INFO::YamlConverter::Write: Writing ranking yaml file to: FitExampleNtupleAllSteps/Ranking_mu_XS_ttH_Breakdown.yaml[0m
+[1;32m=== INFO::TRExFit::ReadFitResults: ------------------------------------------------------[0m
+[1;32m=== INFO::TRExFit::ReadFitResults: Reading fit results from file [0m
+[1;32m=== INFO::TRExFit::ReadFitResults: ------------------------------------------------------[0m
+[1;32m=== INFO::TRExFit::ReadFitResults: Reading fit results from file [0m
+[1;32m=== INFO::YamlConverter::Write: Writing correlation yaml file to: FitExampleNtupleAllSteps/CorrelationMatrix.yaml[0m
+[1;32m=== INFO::trex-fitter::FitExample: Drawing plots from the workspace: FitExampleNtupleAllSteps/RooStats/FitExampleNtupleAllSteps_combined_FitExampleNtupleAllSteps_model.root[0m
+Drawing pre-fit plots...
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- ---------------------------- -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- PRE-FIT AGREEMENT EVALUATION -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- -------- STAT-ONLY --------- -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: --- REGION ljets_5j3b_HT:[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit:   chi2        = 21.071753[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit:   ndof        = 6[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- ---------------------------- -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- ---------------------------- -----------------------[0m
+[1;32m=== INFO::YamlConverter::Write: Writing prefit plot ljets_5j3b_HT yaml file to: FitExampleNtupleAllSteps/Plots/ljets_5j3b_HT_prefit.yaml[0m
+[1;32m=== INFO::Region::DrawPrePostFit: Writing file FitExampleNtupleAllSteps/Histograms/ljets_5j3b_HT.root[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- ---------------------------- -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- PRE-FIT AGREEMENT EVALUATION -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- -------- STAT-ONLY --------- -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: --- REGION ljets_6j4b_BDT:[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit:   chi2        = 11.290407[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit:   ndof        = 6[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- ---------------------------- -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- ---------------------------- -----------------------[0m
+[1;32m=== INFO::YamlConverter::Write: Writing prefit plot ljets_6j4b_BDT yaml file to: FitExampleNtupleAllSteps/Plots/ljets_6j4b_BDT_prefit.yaml[0m
+[1;32m=== INFO::Region::DrawPrePostFit: Writing file FitExampleNtupleAllSteps/Histograms/ljets_6j4b_BDT.root[0m
+[1;32m=== INFO::TRExFit::DrawSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::DrawSummary: Building Summary Plot...[0m
+[1;32m=== INFO::TRExFit::DrawSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::DrawSummary: Building Summary Plot...[0m
+[1;32m=== INFO::TRExFit::BuildYieldTable: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::BuildYieldTable: Building Yields Table...[0m
+[1;32m=== INFO::YamlConverter::Write: Writing prefit yield tables yaml file to: FitExampleNtupleAllSteps/Tables/Table_prefit.yaml[0m
+[1;32m=== INFO::TRExFit::PrintSystTables: Printing syst tables[0m
+Drawing post-fit plots...
+[1;32m=== INFO::TRExFit::ReadFitResults: ------------------------------------------------------[0m
+[1;32m=== INFO::TRExFit::ReadFitResults: Reading fit results from file [0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- ---------------------------- -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- POST-FIT AGREEMENT EVALUATION -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- -------- STAT-ONLY --------- -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: --- REGION ljets_5j3b_HT:[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit:   chi2        = 4.611287[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit:   ndof        = 6[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- ---------------------------- -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- ---------------------------- -----------------------[0m
+[1;32m=== INFO::YamlConverter::Write: Writing postfit plot ljets_5j3b_HT yaml file to: FitExampleNtupleAllSteps/Plots/ljets_5j3b_HT_postfit.yaml[0m
+[1;32m=== INFO::Region::DrawPrePostFit: Writing file FitExampleNtupleAllSteps/Histograms/ljets_5j3b_HT_postFit.root[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- ---------------------------- -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- POST-FIT AGREEMENT EVALUATION -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- -------- STAT-ONLY --------- -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: --- REGION ljets_6j4b_BDT:[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit:   chi2        = 0.913909[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit:   ndof        = 6[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- ---------------------------- -----------------------[0m
+[1;32m=== INFO::Region::BuildPrePostFitErrorHistxRooFit: ----------------------- ---------------------------- -----------------------[0m
+[1;32m=== INFO::YamlConverter::Write: Writing postfit plot ljets_6j4b_BDT yaml file to: FitExampleNtupleAllSteps/Plots/ljets_6j4b_BDT_postfit.yaml[0m
+[1;32m=== INFO::Region::DrawPrePostFit: Writing file FitExampleNtupleAllSteps/Histograms/ljets_6j4b_BDT_postFit.root[0m
+[1;32m=== INFO::TRExFit::DrawSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::DrawSummary: Building Summary Plot...[0m
+[1;32m=== INFO::TRExFit::DrawSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::DrawSummary: Building Summary Plot...[0m
+[1;32m=== INFO::TRExFit::BuildYieldTable: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::BuildYieldTable: Building Yields Table...[0m
+[1;32m=== INFO::YamlConverter::Write: Writing postfit yield tables yaml file to: FitExampleNtupleAllSteps/Tables/Table_postfit.yaml[0m
+[1;32m=== INFO::TRExFit::PrintSystTables: Printing syst tables[0m

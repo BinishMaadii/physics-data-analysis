@@ -1,0 +1,13 @@
+- Region: SR t#bar{t}#gamma production
+  Samples:
+    - Sample: t#bar{t}#gamma ljets
+      Yield: 12013.893099643426
+      Error: 0
+    - Sample: t#bar{t}#gamma decay
+      Yield: 9682.469206037389
+      Error: 0
+    - Sample: Total
+      Yield: 21696.362305680817
+      Error: 0
+    - Data: Data
+      Yield: 41380

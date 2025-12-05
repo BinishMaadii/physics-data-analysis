@@ -1,0 +1,114 @@
+Systematic: "CategoryReduction_JET_Flavor_Response"
+  Title: "CategoryReduction_JET_Flavor_Response"
+  Type: HISTO
+  NuisanceParameter:   "CategoryReduction_JET_Flavor_Response"
+  Samples: Prompt_y
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_all_ph_pt"
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_all_ph_pt"
+  HistoNameUp: ph_pt_CategoryReduction_JET_Flavor_Response__1up
+  HistoNameDown: ph_pt_CategoryReduction_JET_Flavor_Response__1down
+  Regions: SR1
+  Category: experimental
+
+
+Systematic: "CategoryReduction_JET_Flavor_Composition"
+  Title: "CategoryReduction_JET_Flavor_Composition"
+  Type: HISTO
+  NuisanceParameter:   "CategoryReduction_JET_Flavor_Composition"
+  Samples: Prompt_y
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_all_ph_pt"
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_all_ph_pt"
+  HistoNameUp: ph_pt_CategoryReduction_JET_Flavor_Composition__1up
+  HistoNameDown: ph_pt_CategoryReduction_JET_Flavor_Composition__1down
+  Regions: SR1
+  Category: experimental
+
+
+
+Systematic: "CategoryReduction_JET_EtaIntercalibration_TotalStat"
+  Title: "CategoryReduction_JET_EtaIntercalibration_TotalStat"
+  Type: HISTO
+  NuisanceParameter:   "CategoryReduction_JET_EtaIntercalibration_TotalStat"
+  Samples: Prompt_y
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_all_ph_pt"
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_all_ph_pt"
+  HistoNameUp: ph_pt_CategoryReduction_JET_EtaIntercalibration_TotalStat__1up
+  HistoNameDown: ph_pt_CategoryReduction_JET_EtaIntercalibration_TotalStat__1down
+  Regions: SR1
+  Category: experimental
+
+
+
+Systematic: "CategoryReduction_JET_EtaIntercalibration_NonClosure_posEta"
+  Title: "CategoryReduction_JET_EtaIntercalibration_NonClosure_posEta"
+  Type: HISTO
+  NuisanceParameter:   "CategoryReduction_JET_EtaIntercalibration_NonClosure_posEta"
+  Samples: Prompt_y
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_all_ph_pt"
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_all_ph_pt"
+  HistoNameUp: ph_pt_CategoryReduction_JET_EtaIntercalibration_NonClosure_posEta__1up
+  HistoNameDown: ph_pt_CategoryReduction_JET_EtaIntercalibration_NonClosure_posEta__1down
+  Regions: SR1
+  Category: experimental
+
+
+Systematic: "CategoryReduction_JET_EtaIntercalibration_NonClosure_negEta"
+  Title: "CategoryReduction_JET_EtaIntercalibration_NonClosure_negEta"
+  Type: HISTO
+  NuisanceParameter:   "CategoryReduction_JET_EtaIntercalibration_NonClosure_negEta"
+  Samples: Prompt_y
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_all_ph_pt"
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_all_ph_pt"
+  HistoNameUp: ph_pt_CategoryReduction_JET_EtaIntercalibration_NonClosure_negEta__1up
+  HistoNameDown: ph_pt_CategoryReduction_JET_EtaIntercalibration_NonClosure_negEta__1down
+  Regions: SR1
+  Category: experimental
+
+
+
+Systematic: "CategoryReduction_JET_EtaIntercalibration_NonClosure_highE"
+  Title: "CategoryReduction_JET_EtaIntercalibration_NonClosure_highE"
+  Type: HISTO
+  NuisanceParameter:   "CategoryReduction_JET_EtaIntercalibration_NonClosure_highE"
+  Samples: Prompt_y
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_all_ph_pt"
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_all_ph_pt"
+  HistoNameUp: ph_pt_CategoryReduction_JET_EtaIntercalibration_NonClosure_highE__1up
+  HistoNameDown: ph_pt_CategoryReduction_JET_EtaIntercalibration_NonClosure_highE__1down
+  Regions: SR1
+  Category: experimental
+
+
+
+Systematic: "CategoryReduction_JET_EtaIntercalibration_NonClosure_2018data"
+  Title: "CategoryReduction_JET_EtaIntercalibration_NonClosure_2018data"
+  Type: HISTO
+  NuisanceParameter:   "CategoryReduction_JET_EtaIntercalibration_NonClosure_2018data"
+  Samples: Prompt_y
+  Symmetrisation: TWOSIDED
+  HistoPathUp:  "test/inputs/Unfolding"
+  HistoFileUp: "sys_v11_Prompt_y_all_ph_pt"
+  HistoPathDown:  "test/inputs/Unfolding"
+  HistoFileDown: "sys_v11_Prompt_y_all_ph_pt"
+  HistoNameUp: ph_pt_CategoryReduction_JET_EtaIntercalibration_NonClosure_2018data__1up
+  HistoNameDown: ph_pt_CategoryReduction_JET_EtaIntercalibration_NonClosure_2018data__1down
+  Regions: SR1
+  Category: experimental

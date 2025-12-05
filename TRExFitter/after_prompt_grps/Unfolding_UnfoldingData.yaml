@@ -1,0 +1,40 @@
+- range: [20, 35]
+  mean: 9506.480075045636
+  uncertaintyUp: 3767.7888064635117
+  uncertaintyDown: -3767.7888064635126
+- range: [35, 50]
+  mean: 5530.008688664232
+  uncertaintyUp: 1570.3565673199819
+  uncertaintyDown: -1570.3565673199823
+- range: [50, 65]
+  mean: 3655.2046904814324
+  uncertaintyUp: 914.1886243175486
+  uncertaintyDown: -914.188624317549
+- range: [65, 80]
+  mean: 2550.829083555483
+  uncertaintyUp: 504.1560633902395
+  uncertaintyDown: -504.15606339023975
+- range: [80, 95]
+  mean: 1896.6218127022626
+  uncertaintyUp: 362.27752568788446
+  uncertaintyDown: -362.27752568788446
+- range: [95, 110]
+  mean: 1439.1065925748085
+  uncertaintyUp: 231.09893216862565
+  uncertaintyDown: -231.09893216862565
+- range: [110, 140]
+  mean: 2003.1397145382075
+  uncertaintyUp: 256.98279397810666
+  uncertaintyDown: -256.98279397810666
+- range: [140, 180]
+  mean: 1585.475777797319
+  uncertaintyUp: 206.8998325752168
+  uncertaintyDown: -206.8998325752168
+- range: [180, 300]
+  mean: 1831.6424245573353
+  uncertaintyUp: 183.35473326788747
+  uncertaintyDown: -183.35473326788747
+- range: [300, 500]
+  mean: 629.949591359925
+  uncertaintyUp: 73.98631960604041
+  uncertaintyDown: -73.98631960604041

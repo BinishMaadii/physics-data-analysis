@@ -1,0 +1,18 @@
+<!--
+This xml file created automatically on: 
+2025-9-16
+-->
+<!DOCTYPE Combination  SYSTEM 'HistFactorySchema.dtd'>
+
+<Combination OutputFilePrefix="without_lumi_divion_bin_width_normalized_category_changed_absolute_xsec_unblind_after_prompt_grps_6percent_ttbar_with_lumi/RooStats/without_lumi_divion_bin_width_normalized_category_changed_absolute_xsec_unblind_after_prompt_grps_6percent_ttbar_with_lumi" >
+
+<Function Name="Unfolding_Bin_001_mu" Expression="(1.-Unfolding_Bin_002_mu*(0.180551)-Unfolding_Bin_003_mu*(0.119340)-Unfolding_Bin_004_mu*(0.083283)-Unfolding_Bin_005_mu*(0.061924)-Unfolding_Bin_006_mu*(0.046986)-Unfolding_Bin_007_mu*(0.065401)-Unfolding_Bin_008_mu*(0.051765)-Unfolding_Bin_009_mu*(0.059802)-Unfolding_Bin_010_mu*(0.020567))/(0.310381)" Dependents="Unfolding_Bin_002_mu[1.000000,-700.000000,700.000000],Unfolding_Bin_003_mu[1.000000,-700.000000,700.000000],Unfolding_Bin_004_mu[1.000000,-700.000000,700.000000],Unfolding_Bin_005_mu[1.000000,-700.000000,700.000000],Unfolding_Bin_006_mu[1.000000,-700.000000,700.000000],Unfolding_Bin_007_mu[1.000000,-700.000000,700.000000],Unfolding_Bin_008_mu[1.000000,-700.000000,700.000000],Unfolding_Bin_009_mu[1.000000,-700.000000,700.000000],Unfolding_Bin_010_mu[1.000000,-700.000000,700.000000]" />
+
+  <Input>./without_lumi_divion_bin_width_normalized_category_changed_absolute_xsec_unblind_after_prompt_grps_6percent_ttbar_with_lumi/RooStats//without_lumi_divion_bin_width_normalized_category_changed_absolute_xsec_unblind_after_prompt_grps_6percent_ttbar_with_lumi_SR1.xml</Input>
+
+  <Measurement Name="without_lumi_divion_bin_width_normalized_category_changed_absolute_xsec_unblind_after_prompt_grps_6percent_ttbar_with_lumi" Lumi="1" LumiRelErr="0.1" ExportOnly="True"  >
+    <POI>Unfolding_Bin_002_mu Unfolding_Bin_003_mu Unfolding_Bin_004_mu Unfolding_Bin_005_mu Unfolding_Bin_006_mu Unfolding_Bin_007_mu Unfolding_Bin_008_mu Unfolding_Bin_009_mu Unfolding_Bin_010_mu</POI>  
+    <ParamSetting Const="True">Lumi</ParamSetting>
+  </Measurement> 
+
+</Combination>

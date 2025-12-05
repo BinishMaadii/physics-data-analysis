@@ -1,0 +1,1220 @@
+-------///////                 ///////-------
+-------/////// IN PRUNING PLOT ///////-------
+-------///////                 ///////-------
+In Region : SR1
+ -> In Sample : Hfakes
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is norm only
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is kept
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ -> In Sample : Efakes
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is norm only
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is kept
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ -> In Sample : lep_fakes
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is norm only
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is kept
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ -> In Sample : Prompt_Wy
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is norm only
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is norm only
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ -> In Sample : Prompt_Zy
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is norm only
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is norm only
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ -> In Sample : Prompt_ty
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is norm only
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is norm only
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ -> In Sample : Prompt_others
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is norm only
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is norm only
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ -> In Sample : Prompt_wt
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is norm only
+ --->>  Prompt_wt_norm      is norm only
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ -> In Sample : Prompt_y_ttbar
+ --->>  ttbar_aMC      is norm only
+ --->>  ttbar_hdamp_var      is kept
+ --->>  ttbar_Herwig7      is kept
+ --->>  lumi      is norm only
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is norm only
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ -> In Sample : tty_decay
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is norm only
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is norm only
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ -> In Sample : Wty
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is norm only
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is norm only
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ -> In Sample : Unfolding_SR1_Truth_bin_1
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is not present
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_H7      is kept
+ --->>  tty_H7      is kept
+ --->>  tty_H7      is kept
+ --->>  tty_H7      is kept
+ --->>  tty_H7      is kept
+ --->>  tty_H7      is kept
+ --->>  tty_H7      is kept
+ --->>  tty_H7      is kept
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ -> In Sample : Unfolding_SR1_Truth_bin_2
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is not present
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is norm only
+ --->>  tty_H7      is norm only
+ --->>  tty_H7      is norm only
+ --->>  tty_H7      is norm only
+ --->>  tty_H7      is norm only
+ --->>  tty_H7      is norm only
+ --->>  tty_H7      is norm only
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ -> In Sample : Unfolding_SR1_Truth_bin_3
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is not present
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is norm only
+ --->>  tty_H7      is norm only
+ --->>  tty_H7      is norm only
+ --->>  tty_H7      is norm only
+ --->>  tty_H7      is norm only
+ --->>  tty_H7      is norm only
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ -> In Sample : Unfolding_SR1_Truth_bin_4
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is not present
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is shape only
+ --->>  tty_var3c      is shape only
+ --->>  tty_var3c      is shape only
+ --->>  tty_var3c      is shape only
+ --->>  tty_var3c      is shape only
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is kept
+ --->>  tty_H7      is kept
+ --->>  tty_H7      is kept
+ --->>  tty_H7      is kept
+ --->>  tty_H7      is kept
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is kept
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is kept
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is kept
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is kept
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is kept
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ -> In Sample : Unfolding_SR1_Truth_bin_5
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is not present
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is shape only
+ --->>  tty_var3c      is shape only
+ --->>  tty_var3c      is shape only
+ --->>  tty_var3c      is shape only
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is norm only
+ --->>  tty_H7      is norm only
+ --->>  tty_H7      is norm only
+ --->>  tty_H7      is norm only
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is kept
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is kept
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is kept
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is kept
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ -> In Sample : Unfolding_SR1_Truth_bin_6
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is not present
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is norm only
+ --->>  tty_H7      is norm only
+ --->>  tty_H7      is norm only
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is kept
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is kept
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is kept
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ -> In Sample : Unfolding_SR1_Truth_bin_7
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is not present
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is kept
+ --->>  tty_var3c      is kept
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is shape only
+ --->>  tty_mu_R      is shape only
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is kept
+ --->>  tty_mu_F      is kept
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is kept
+ --->>  tty_H7      is kept
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped
+ -> In Sample : Unfolding_SR1_Truth_bin_8
+ --->>  ttbar_aMC      is not present
+ --->>  ttbar_hdamp_var      is not present
+ --->>  ttbar_Herwig7      is not present
+ --->>  lumi      is not present
+ --->>  Prompt_wt_norm      is not present
+ --->>  Prompt_Wy_norm      is not present
+ --->>  Prompt_Zy_norm      is not present
+ --->>  Prompt_ty_norm      is not present
+ --->>  Prompt_others_norm      is not present
+ --->>  Prompt_y_ttbar_norm      is not present
+ --->>  tty_decay_norm      is not present
+ --->>  Wty_norm      is not present
+ --->>  Hfakes_sys      is not present
+ --->>  Efakes_sys      is not present
+ --->>  lep_fakes_sys      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is not present
+ --->>  tty_var3c      is kept
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is not present
+ --->>  tty_mu_R      is kept
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is not present
+ --->>  tty_mu_F      is kept
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is not present
+ --->>  tty_H7      is norm only
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_2018data      is dropped
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is not present
+ --->>  JET_EtaIntercalibration_NonClosure_highE      is dropped

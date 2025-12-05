@@ -1,0 +1,33 @@
+default:
+  image: gitlab-registry.cern.ch/ci-tools/ci-worker:cc7
+  tags:
+    - k8s-cvmfs
+  before_script:
+    - set +e
+    - export ATLAS_LOCAL_ROOT_BASE=/cvmfs/atlas.cern.ch/repo/ATLASLocalRootBase
+    - source ${ATLAS_LOCAL_ROOT_BASE}/user/atlasLocalSetup.sh --quiet
+    - lsetup "views LCG_99 x86_64-centos7-gcc8-opt" --quiet
+
+stages:
+  - build
+  - test
+
+build:
+  stage: build
+  script:
+    - mkdir build
+    - cd build
+    - cmake ../
+    - make
+  artifacts:
+    paths:
+      - build
+    when: always
+
+run_test:
+  stage: test
+  needs:
+    - build
+  script:
+    - ./build/bin/example
+    - ls

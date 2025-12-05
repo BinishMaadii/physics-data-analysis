@@ -1,0 +1,88 @@
+[1mxRooFit -- Create/Explore/Modify Workspaces -- Development ongoing[0m 
+                xRooFit : http://gitlab.cern.ch/will/xroofit
+                Version: 976b336 [2024-12-10 12:03:20 +0000]
+                    No rights reserved, feel free to use and modify it ;)
+
+
+[1;32m=== INFO::ConfigReader::ConfigReader: Started reading the config[0m
+[1;32m=== INFO::ConfigParser::ReadFile: Reading config file: test/configs/FitExampleTemplate.config[0m
+=== DEBUG::ConfigReader::SetJobPlot: PlotOptionsSummary not specified setting Summary values to 'PlotOptions'
+=== DEBUG::ConfigReader::ReadGeneralOptions: You do not have 'Options' option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadLimitOptions: You do not have Limit option in the config. It is ok, we just want to let you know.
+=== DEBUG::ConfigReader::ReadSignificanceOptions: You do not have Significance option in the config. It is ok, we just want to let you know.
+[1;32m=== INFO::ConfigReader::PostConfig: StatOnly option is setting to OFF the MC-stat (gammas) as well.[0m
+[1;32m=== INFO::ConfigReader::PostConfig: To keep them on use the command line option 'Systematics=NONE'[0m
+[1;32m=== INFO::ConfigReader::PostConfig: or comment out all Systematics in config file.[0m
+[1;32m=== INFO::trex-fitter::FitExample: Successfully read config file.[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Job name: FitExampleTemplate[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following regions:[0m
+[1;32m=== INFO::Region::Print:     Region: SR_emu[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following samples:[0m
+[1;32m=== INFO::Sample::Print::      Signal_0p7_170[0m
+[1;32m=== INFO::Sample::Print::      Signal_0p7_172p5[0m
+[1;32m=== INFO::Sample::Print::      Signal_0p7_175[0m
+[1;32m=== INFO::Sample::Print::      Signal_1p0_170[0m
+[1;32m=== INFO::Sample::Print::      Signal_1p0_172p5[0m
+[1;32m=== INFO::Sample::Print::      Signal_1p0_175[0m
+[1;32m=== INFO::Sample::Print::      Signal_2p0_170[0m
+[1;32m=== INFO::Sample::Print::      Signal_2p0_172p5[0m
+[1;32m=== INFO::Sample::Print::      Signal_2p0_175[0m
+[1;32m=== INFO::Sample::Print::      PseudoData[0m
+[1;32m=== INFO::Sample::Print::      Bkg_SR[0m
+[1;32m=== INFO::Sample::Print::      Signal_1p5_172p5[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following systematics:[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  Dummy[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  bTagSF_B_0[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  CategoryReduction_JET_JER_EffectiveNP_2[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+Reading histograms...
+[1;32m=== INFO::TRExFit::CreateRootFiles: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::CreateRootFiles: Creating/updating file FitExampleTemplate/Histograms/FitExampleTemplate_histos.root ...[0m
+[1;32m=== INFO::HistoReader::ReadHistograms:   Region SR_emu ...[0m
+=== DEBUG::HistoReader::ReadHistograms:   Reading PseudoData
+=== DEBUG::HistoReader::ReadHistograms:   Reading Signal_0p7_170
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadHistograms:   Reading Signal_0p7_172p5
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadHistograms:   Reading Signal_0p7_175
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadHistograms:   Reading Signal_1p0_170
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadHistograms:   Reading Signal_1p0_172p5
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadHistograms:   Reading Signal_1p0_175
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadHistograms:   Reading Signal_2p0_170
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadHistograms:   Reading Signal_2p0_172p5
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadHistograms:   Reading Signal_2p0_175
+=== DEBUG::Region::SetSampleHist: Adding GHOST sample.
+=== DEBUG::HistoReader::ReadHistograms:   Reading Bkg_SR
+=== DEBUG::HistoReader::ReadHistograms:   Reading Signal_1p5_172p5
+=== DEBUG::HistoReader::ReadNormShape: Adding norm ttbarXsec
+=== DEBUG::HistoReader::ReadNormShape: Adding shape templateSF_SR_emu_Signal_1p5_172p5
+=== DEBUG::HistoReader::ReadHistograms: Adding syst Dummy
+=== DEBUG::HistoReader::ReadHistograms: Adding syst bTagSF_B_0
+=== DEBUG::HistoReader::ReadHistograms: Adding syst CategoryReduction_JET_JER_EffectiveNP_2
+[1;32m=== INFO::TRExFit::SmoothSystematics: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::SmoothSystematics: Smoothing and/or Symmetrising Systematic Variations ...[0m
+[1;33m=== WARNING::HistoTools::CheckSameShift: Histograms SR_emu_Signal_1p5_172p5_CategoryReduction_JET_JER_EffectiveNP_2_Up and SR_emu_Signal_1p5_172p5_CategoryReduction_JET_JER_EffectiveNP_2_Down in bins 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 20  have the same shift for up and down variation[0m
+[1;33m=== WARNING::HistoTools::CheckSameShift: You should check this[0m
+[1;33m=== WARNING::SmoothSyst: Systematic: CategoryReduction_JET_JER_EffectiveNP_2, histogram: SR_emu_Signal_1p5_172p5, chi^2 between original and smoothed variation gives probability 0.000004 (up) and 0.000004 (down), please check smoothing![0m
+=== DEBUG::TRExFit::CreateCustomAsimov: Running CreateCustomAsimov
+[1;32m=== INFO::TRExFit::WriteHistos: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::WriteHistos: Writing histograms to file FitExampleTemplate/Histograms/FitExampleTemplate_histos.root ...[0m
+=== DEBUG::SampleHist::WriteToFile: adding separate gammas as SHAPE systematic stat_Bkg_SR
+[1;32m=== INFO::TRExFit::WriteHistos: -------------------------------------------[0m
+Info in <TCanvas::Print>: png file FitExampleTemplate/Systematics/stat_Bkg_SR/SR_emu_Bkg_SR_stat_Bkg_SR.png has been created
+Info in <TCanvas::Print>: png file FitExampleTemplate/Systematics/Dummy/SR_emu_Signal_1p5_172p5_Dummy.png has been created
+Info in <TCanvas::Print>: png file FitExampleTemplate/Systematics/bTagSF_B_0/SR_emu_Signal_1p5_172p5_bTagSF_B_0.png has been created
+Info in <TCanvas::Print>: png file FitExampleTemplate/Systematics/CategoryReduction_JET_JER_EffectiveNP_2/SR_emu_Signal_1p5_172p5_CategoryReduction_JET_JER_EffectiveNP_2.png has been created
+[1;32m=== INFO::TRExFit::DrawSystPlotsSumSamples: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::DrawSystPlotsSumSamples: Drawing combined plots of syst effects on data...[0m
+Info in <TCanvas::Print>: png file FitExampleTemplate/Systematics/CategoryReduction_JET_JER_EffectiveNP_2/SR_emu_Combined_CategoryReduction_JET_JER_EffectiveNP_2.png has been created
+Info in <TCanvas::Print>: png file FitExampleTemplate/Systematics/Dummy/SR_emu_Combined_Dummy.png has been created
+Info in <TCanvas::Print>: png file FitExampleTemplate/Systematics/bTagSF_B_0/SR_emu_Combined_bTagSF_B_0.png has been created
+Info in <TCanvas::Print>: png file FitExampleTemplate/Systematics/stat_Bkg_SR/SR_emu_Combined_stat_Bkg_SR.png has been created

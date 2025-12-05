@@ -1,0 +1,293 @@
+[1mxRooFit -- Create/Explore/Modify Workspaces -- Development ongoing[0m 
+                xRooFit : http://gitlab.cern.ch/will/xroofit
+                Version: 976b336 [2024-12-10 12:03:20 +0000]
+                    No rights reserved, feel free to use and modify it ;)
+
+
+[1;32m=== INFO::ConfigReader::ConfigReader: Started reading the config[0m
+[1;32m=== INFO::ConfigParser::ReadFile: Reading config file: test/configs/FitExampleNtuple.config[0m
+[1;32m=== INFO::trex-fitter::FitExample: Successfully read config file.[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Job name: FitExampleNtuple[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following regions:[0m
+[1;32m=== INFO::Region::Print:     Region: ljets_5j3b_HT[0m
+[1;32m=== INFO::Region::Print:     Region: ljets_6j4b_BDT[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following samples:[0m
+[1;32m=== INFO::Sample::Print::      data[0m
+[1;32m=== INFO::Sample::Print::      ttlight[0m
+[1;32m=== INFO::Sample::Print::      ttc[0m
+[1;32m=== INFO::Sample::Print::      ttb[0m
+[1;32m=== INFO::Sample::Print::      ttH[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: Reading the following systematics:[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  lumi[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  PRW_DATASF[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  JVT[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  ttlight_Gen[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  ttc_Gen[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary:  ttb_Gen[0m
+[1;32m=== INFO::TRExFit::PrintConfigSummary: -------------------------------------------[0m
+Doing grouped systematics impact table...
+[1;32m=== INFO::TRExFit::Fit: [0m
+[1;32m=== INFO::TRExFit::Fit: -------------------------------------------[0m
+[1;32m=== INFO::TRExFit::Fit: Performing nominal fit...[0m
+[1;32m=== INFO::FittingTool::SetNLLOffset: Likelihood offset set to: initial[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams: POI: mu_XS_ttH[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Constant POI : 0[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:    -> Initial value of POI : 1.000000[0m
+[1;32m=== INFO::FitUtils::SetStartingAndConstParams:  ---> Setting tt_norm to 1.000000[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: Fit try no.1[0m
+[1;32m=== INFO::FittingTool::FitPDF: ======================[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+Minuit2Minimizer: Minimize with max-calls 10000 convergence for edm < 0.01 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = 40.6929987301784593
+Edm   = 3.54101000595086589e-06
+Nfcn  = 774
+alpha_JVT	  = 0.0866666	 +/-  0.990127	(limited)
+alpha_PRW_DATASF	  = 0.0119853	 +/-  0.991723	(limited)
+alpha_lumi	  = 0.00134658	 +/-  0.993336	(limited)
+alpha_ttb_Gen	  = -0.447183	 +/-  0.857825	(limited)
+alpha_ttc_Gen	  = 0.263332	 +/-  0.882388	(limited)
+alpha_ttlight_Gen	  = 0.887314	 +/-  0.607527	(limited)
+gamma_stat_ljets_5j3b_HT_bin_0	  = 1.03192	 +/-  0.0466892	(limited)
+gamma_stat_ljets_5j3b_HT_bin_1	  = 1.00032	 +/-  0.0277393	(limited)
+gamma_stat_ljets_5j3b_HT_bin_2	  = 0.976011	 +/-  0.0315615	(limited)
+gamma_stat_ljets_5j3b_HT_bin_3	  = 1.01495	 +/-  0.0452463	(limited)
+gamma_stat_ljets_5j3b_HT_bin_4	  = 0.954111	 +/-  0.0656929	(limited)
+gamma_stat_ljets_5j3b_HT_bin_5	  = 1.01162	 +/-  0.0637125	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_0	  = 1.00438	 +/-  0.0336689	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_1	  = 0.998607	 +/-  0.0363859	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_2	  = 1.01746	 +/-  0.0403059	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_3	  = 0.997064	 +/-  0.0420499	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_4	  = 0.985891	 +/-  0.0459087	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_5	  = 1.00513	 +/-  0.0499259	(limited)
+mu_XS_ttH	  = 0.61291	 +/-  0.467624	(limited)
+tt_norm	  = 1.07324	 +/-  0.084903	(limited)
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS LOWER error for parameter #18 : mu_XS_ttH using max-calls 10000, tolerance 0.01
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS UPPER error for parameter #18 : mu_XS_ttH using max-calls 10000, tolerance 0.01
+Minos: Lower error for parameter mu_XS_ttH  :  -0.474421
+Minos: Upper error for parameter mu_XS_ttH  :  0.461264
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS LOWER error for parameter #19 : tt_norm using max-calls 10000, tolerance 0.01
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS UPPER error for parameter #19 : tt_norm using max-calls 10000, tolerance 0.01
+Minos: Lower error for parameter tt_norm  :  -0.0806877
+Minos: Upper error for parameter tt_norm  :  0.0884498
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF:          FIT FINALIZED SUCCESSFULLY : [0m
+[1;32m=== INFO::FittingTool::FitPDF:             - minuit status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - hess status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - Edm = 0.000004[0m
+[1;32m=== INFO::FittingTool::FitPDF:             - minos status 0[0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: [0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitPDF:   Final value of the NLL = 1486.725749[0m
+[1;32m=== INFO::FittingTool::FitPDF: ***********************************************************[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup: -----------------------------------------------------[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup:            breakdown for Nominal[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup: -----------------------------------------------------[0m
+Minuit2Minimizer: Minimize with max-calls 10000 convergence for edm < 0.01 strategy -1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = 51.9246804205877197
+Edm   = 1.28554158459419815e-06
+Nfcn  = 1580
+alpha_JVT	  = 0.0849103	 +/-  0.990269	(limited)
+alpha_PRW_DATASF	  = 0.0125168	 +/-  0.991873	(limited)
+alpha_lumi	  = -0.000122449	 +/-  0.993437	(limited)
+alpha_ttb_Gen	  = -0.446784	 +/-  0.858075	(limited)
+alpha_ttc_Gen	  = 0.262906	 +/-  0.882432	(limited)
+alpha_ttlight_Gen	  = 0.887431	 +/-  0.607138	(limited)
+gamma_stat_ljets_5j3b_HT_bin_0	  = 1.03191	 +/-  0.0466866	(limited)
+gamma_stat_ljets_5j3b_HT_bin_1	  = 1.00031	 +/-  0.0277383	(limited)
+gamma_stat_ljets_5j3b_HT_bin_2	  = 0.975996	 +/-  0.0315603	(limited)
+gamma_stat_ljets_5j3b_HT_bin_3	  = 1.01496	 +/-  0.0452448	(limited)
+gamma_stat_ljets_5j3b_HT_bin_4	  = 0.954096	 +/-  0.0656876	(limited)
+gamma_stat_ljets_5j3b_HT_bin_5	  = 1.01164	 +/-  0.0637088	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_0	  = 1.0044	 +/-  0.0336703	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_1	  = 0.998602	 +/-  0.0363853	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_2	  = 1.01743	 +/-  0.040305	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_3	  = 0.997046	 +/-  0.0420497	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_4	  = 0.985889	 +/-  0.0459116	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_5	  = 1.00511	 +/-  0.04993	(limited)
+mu_XS_ttH	  = 0.613501	 +/-  0.467877	(limited)
+tt_norm	  = 1.07326	 +/-  0.0848866	(limited)
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS LOWER error for parameter #18 : mu_XS_ttH using max-calls 10000, tolerance 0.01
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS UPPER error for parameter #18 : mu_XS_ttH using max-calls 10000, tolerance 0.01
+Minos: Lower error for parameter mu_XS_ttH  :  -0.47501
+Minos: Upper error for parameter mu_XS_ttH  :  0.460673
+[1;32m=== INFO::FittingTool::GetGroupedImpact: performing grouped systematics impact evaluation for: FullSyst[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup: -----------------------------------------------------[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup:            breakdown for FullSyst[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup: -----------------------------------------------------[0m
+Minuit2Minimizer: Minimize with max-calls 500 convergence for edm < 0.01 strategy -1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = 51.9246819175658345
+Edm   = 4.486942236429973e-11
+Nfcn  = 33
+mu_XS_ttH	  = 0.613201	 +/-  0.234479	(limited)
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS LOWER error for parameter #0 : mu_XS_ttH using max-calls 500, tolerance 0.01
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS UPPER error for parameter #0 : mu_XS_ttH using max-calls 500, tolerance 0.01
+Minos: Lower error for parameter mu_XS_ttH  :  -0.231576
+Minos: Upper error for parameter mu_XS_ttH  :  0.237407
+[1;32m=== INFO::FittingTool::GetGroupedImpact: performing grouped systematics impact evaluation for: Gammas[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup: -----------------------------------------------------[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup:            breakdown for Gammas[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup: -----------------------------------------------------[0m
+Minuit2Minimizer: Minimize with max-calls 4000 convergence for edm < 0.01 strategy -1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = 51.924679785481338
+Edm   = 7.59885677718358874e-08
+Nfcn  = 436
+alpha_JVT	  = 0.0857238	 +/-  0.990095	(limited)
+alpha_PRW_DATASF	  = 0.0118643	 +/-  0.991478	(limited)
+alpha_lumi	  = 4.72545e-05	 +/-  0.993441	(limited)
+alpha_ttb_Gen	  = -0.447318	 +/-  0.835727	(limited)
+alpha_ttc_Gen	  = 0.262498	 +/-  0.865721	(limited)
+alpha_ttlight_Gen	  = 0.88749	 +/-  0.55699	(limited)
+mu_XS_ttH	  = 0.613415	 +/-  0.429387	(limited)
+tt_norm	  = 1.07326	 +/-  0.0806768	(limited)
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS LOWER error for parameter #6 : mu_XS_ttH using max-calls 4000, tolerance 0.01
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS UPPER error for parameter #6 : mu_XS_ttH using max-calls 4000, tolerance 0.01
+Minos: Lower error for parameter mu_XS_ttH  :  -0.432475
+Minos: Upper error for parameter mu_XS_ttH  :  0.425663
+[1;32m=== INFO::FittingTool::GetGroupedImpact: performing grouped systematics impact evaluation for: Instrumental[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup: -----------------------------------------------------[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup:            breakdown for Instrumental[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup: -----------------------------------------------------[0m
+Minuit2Minimizer: Minimize with max-calls 8500 convergence for edm < 0.01 strategy -1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = 51.9246820393085713
+Edm   = 1.42191333366584548e-06
+Nfcn  = 1208
+alpha_ttb_Gen	  = -0.44659	 +/-  0.857362	(limited)
+alpha_ttc_Gen	  = 0.261965	 +/-  0.882048	(limited)
+alpha_ttlight_Gen	  = 0.887627	 +/-  0.606207	(limited)
+gamma_stat_ljets_5j3b_HT_bin_0	  = 1.03189	 +/-  0.0466813	(limited)
+gamma_stat_ljets_5j3b_HT_bin_1	  = 1.00031	 +/-  0.0277379	(limited)
+gamma_stat_ljets_5j3b_HT_bin_2	  = 0.975989	 +/-  0.0315582	(limited)
+gamma_stat_ljets_5j3b_HT_bin_3	  = 1.01493	 +/-  0.045241	(limited)
+gamma_stat_ljets_5j3b_HT_bin_4	  = 0.954053	 +/-  0.0656819	(limited)
+gamma_stat_ljets_5j3b_HT_bin_5	  = 1.0116	 +/-  0.0636947	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_0	  = 1.0044	 +/-  0.0336654	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_1	  = 0.998643	 +/-  0.0363867	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_2	  = 1.01747	 +/-  0.0403073	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_3	  = 0.997073	 +/-  0.0420509	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_4	  = 0.985929	 +/-  0.0459141	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_5	  = 1.00512	 +/-  0.0499298	(limited)
+mu_XS_ttH	  = 0.613184	 +/-  0.4661	(limited)
+tt_norm	  = 1.07322	 +/-  0.081333	(limited)
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS LOWER error for parameter #15 : mu_XS_ttH using max-calls 8500, tolerance 0.01
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS UPPER error for parameter #15 : mu_XS_ttH using max-calls 8500, tolerance 0.01
+Minos: Lower error for parameter mu_XS_ttH  :  -0.473348
+Minos: Upper error for parameter mu_XS_ttH  :  0.458377
+[1;32m=== INFO::FittingTool::GetGroupedImpact: performing grouped systematics impact evaluation for: NormFactors[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup: -----------------------------------------------------[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup:            breakdown for NormFactors[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup: -----------------------------------------------------[0m
+Minuit2Minimizer: Minimize with max-calls 9500 convergence for edm < 0.01 strategy -1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = 51.9246801209859754
+Edm   = 9.54343805729686584e-07
+Nfcn  = 1383
+alpha_JVT	  = 0.0855159	 +/-  0.983643	(limited)
+alpha_PRW_DATASF	  = 0.0118733	 +/-  0.989647	(limited)
+alpha_lumi	  = 0.000173534	 +/-  0.961563	(limited)
+alpha_ttb_Gen	  = -0.447345	 +/-  0.717026	(limited)
+alpha_ttc_Gen	  = 0.26245	 +/-  0.797727	(limited)
+alpha_ttlight_Gen	  = 0.887348	 +/-  0.472217	(limited)
+gamma_stat_ljets_5j3b_HT_bin_0	  = 1.03192	 +/-  0.0466729	(limited)
+gamma_stat_ljets_5j3b_HT_bin_1	  = 1.00034	 +/-  0.0277057	(limited)
+gamma_stat_ljets_5j3b_HT_bin_2	  = 0.97602	 +/-  0.0313136	(limited)
+gamma_stat_ljets_5j3b_HT_bin_3	  = 1.01498	 +/-  0.0446424	(limited)
+gamma_stat_ljets_5j3b_HT_bin_4	  = 0.954107	 +/-  0.0650324	(limited)
+gamma_stat_ljets_5j3b_HT_bin_5	  = 1.01166	 +/-  0.0630417	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_0	  = 1.00442	 +/-  0.0333786	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_1	  = 0.99864	 +/-  0.0363852	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_2	  = 1.01747	 +/-  0.0402713	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_3	  = 0.997067	 +/-  0.0420506	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_4	  = 0.98591	 +/-  0.0458677	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_5	  = 1.00511	 +/-  0.0498168	(limited)
+mu_XS_ttH	  = 0.613447	 +/-  0.329751	(limited)
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS LOWER error for parameter #18 : mu_XS_ttH using max-calls 9500, tolerance 0.01
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS UPPER error for parameter #18 : mu_XS_ttH using max-calls 9500, tolerance 0.01
+Minos: Lower error for parameter mu_XS_ttH  :  -0.325911
+Minos: Upper error for parameter mu_XS_ttH  :  0.333801
+[1;32m=== INFO::FittingTool::GetGroupedImpact: performing grouped systematics impact evaluation for: Theory[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup: -----------------------------------------------------[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup:            breakdown for Theory[0m
+[1;32m=== INFO::FittingTool::FitExcludingGroup: -----------------------------------------------------[0m
+Minuit2Minimizer: Minimize with max-calls 8500 convergence for edm < 0.01 strategy -1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = 51.9246813583514353
+Edm   = 1.77252738033089149e-06
+Nfcn  = 1134
+alpha_JVT	  = 0.0842659	 +/-  0.988332	(limited)
+alpha_PRW_DATASF	  = 0.0123268	 +/-  0.990419	(limited)
+alpha_lumi	  = 0.000388865	 +/-  0.993436	(limited)
+gamma_stat_ljets_5j3b_HT_bin_0	  = 1.03193	 +/-  0.0461642	(limited)
+gamma_stat_ljets_5j3b_HT_bin_1	  = 1.00034	 +/-  0.0272487	(limited)
+gamma_stat_ljets_5j3b_HT_bin_2	  = 0.976011	 +/-  0.0314615	(limited)
+gamma_stat_ljets_5j3b_HT_bin_3	  = 1.01496	 +/-  0.0442545	(limited)
+gamma_stat_ljets_5j3b_HT_bin_4	  = 0.954101	 +/-  0.0642585	(limited)
+gamma_stat_ljets_5j3b_HT_bin_5	  = 1.01166	 +/-  0.0618325	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_0	  = 1.00439	 +/-  0.0326719	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_1	  = 0.998625	 +/-  0.0359863	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_2	  = 1.01747	 +/-  0.0401755	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_3	  = 0.997078	 +/-  0.0420286	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_4	  = 0.985932	 +/-  0.0457938	(limited)
+gamma_stat_ljets_6j4b_BDT_bin_5	  = 1.00511	 +/-  0.0498127	(limited)
+mu_XS_ttH	  = 0.61348	 +/-  0.389746	(limited)
+tt_norm	  = 1.07325	 +/-  0.0486241	(limited)
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS LOWER error for parameter #15 : mu_XS_ttH using max-calls 8500, tolerance 0.01
+******************************************************************************************************
+Minuit2Minimizer::GetMinosError - Run MINOS UPPER error for parameter #15 : mu_XS_ttH using max-calls 8500, tolerance 0.01
+Minos: Lower error for parameter mu_XS_ttH  :  -0.389882
+Minos: Upper error for parameter mu_XS_ttH  :  0.390165
+[1;32m=== INFO::FittingTool::GetGroupedImpact: -----------------------------------------------------[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: replicated nominal fit[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: POI: mu_XS_ttH[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact:      0.613501 +/- 0.467842    ( +0.460673, -0.475010 )[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: -----------------------------------------------------[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: category: FullSyst (fixed to best-fit values for fit)[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: POI is:   0.613201 +/- 0.234491    ( +0.237407, -0.231576 )[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact:            --> impact: 0.404833    ( +0.394788, -0.414738 )[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: -----------------------------------------------------[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: category: Gammas (fixed to best-fit values for fit)[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: POI is:   0.613415 +/- 0.429069    ( +0.425663, -0.432475 )[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact:            --> impact: 0.186483    ( +0.176156, -0.196470 )[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: -----------------------------------------------------[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: category: Instrumental (fixed to best-fit values for fit)[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: POI is:   0.613184 +/- 0.465862    ( +0.458377, -0.473348 )[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact:            --> impact: 0.042989    ( +0.045935, -0.039708 )[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: -----------------------------------------------------[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: category: NormFactors (fixed to best-fit values for fit)[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: POI is:   0.613447 +/- 0.329856    ( +0.333801, -0.325911 )[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact:            --> impact: 0.331769    ( +0.317484, -0.345567 )[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: -----------------------------------------------------[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: category: Theory (fixed to best-fit values for fit)[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: POI is:   0.613480 +/- 0.390023    ( +0.390165, -0.389882 )[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact:            --> impact: 0.258375    ( +0.244930, -0.271343 )[0m
+[1;32m=== INFO::FittingTool::GetGroupedImpact: -----------------------------------------------------[0m
+[1;32m=== INFO::YamlConverter::Write: Writing impact yaml file to: FitExampleNtuple/Fits/GroupedImpact_mu_XS_ttH.yaml[0m

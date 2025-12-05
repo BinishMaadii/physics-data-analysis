@@ -1,0 +1,43 @@
+- Region: t#bar{t}#gamma
+  Samples:
+    - Sample: Hfakes
+      Yield: 3512.6815136594837
+      Error: 1198.984359400993
+    - Sample: Efakes
+      Yield: 7019.17564646118
+      Error: 846.4808293364722
+    - Sample: lep-fakes
+      Yield: 401.04906329793806
+      Error: 87.56300642897111
+    - Sample: Prompt-#gamma W
+      Yield: 2755.315079230279
+      Error: 1424.6194773695947
+    - Sample: Prompt-#gamma Z
+      Yield: 1218.9550475747817
+      Error: 647.7393448602753
+    - Sample: Prompt-#gamma t
+      Yield: 439.8892042638254
+      Error: 222.80614840793407
+    - Sample: Prompt-#gamma others
+      Yield: 221.75725304886708
+      Error: 149.8317202541261
+    - Sample: Prompt-#gamma wt
+      Yield: 36.24397617618271
+      Error: 18.521336174268033
+    - Sample: Prompt-#gamma t#bar{t}
+      Yield: 801.0657266228098
+      Error: 100.9073013075825
+    - Sample: Prompt-#gamma t#bar{t}#gamma-decay
+      Yield: 9682.44305369454
+      Error: 2278.8822479332484
+    - Sample: Wt#gamma
+      Yield: 884.2152422790606
+      Error: 450.1920291504519
+    - Sample: t#bar{t}#gamma-prod
+      Yield: 14407.171368516692
+      Error: 3501.8936417384916
+    - Sample: Total
+      Yield: 41379.96217482563
+      Error: 214.65950520728208
+    - Data: Data 2015-2018
+      Yield: 41380

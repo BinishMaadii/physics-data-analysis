@@ -1,0 +1,20 @@
+- Category: Jet-bjet
+  Impact: 5.610999441625942e-06
+  ImpactUp: 5.610999441625942e-06
+  ImpactDown: 5.610999441625942e-06
+- Category: Test
+  Impact: 0.2543699714569186
+  ImpactUp: 0.2543699714569186
+  ImpactDown: 0.2543699714569186
+- Category: MC stat.
+  Impact: 0.028314377177417523
+  ImpactUp: 0.028314377177417523
+  ImpactDown: -0.028314377177417523
+- Category: Total syst.
+  Impact: 0.2559409821920318
+  ImpactUp: 0.2559409821920318
+  ImpactDown: -0.2559409821920318
+- Category: Stat unc.
+  Impact: 0.06996450310454445
+  ImpactUp: 0.06996450310454445
+  ImpactDown: -0.06996450310454445

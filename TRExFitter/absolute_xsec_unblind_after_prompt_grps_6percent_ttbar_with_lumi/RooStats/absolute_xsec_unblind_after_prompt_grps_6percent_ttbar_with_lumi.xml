@@ -1,0 +1,17 @@
+<!--
+This xml file created automatically on: 
+2025-2-28
+-->
+<!DOCTYPE Combination  SYSTEM 'HistFactorySchema.dtd'>
+
+<Combination OutputFilePrefix="absolute_xsec_unblind_after_prompt_grps_6percent_ttbar_with_lumi/RooStats/absolute_xsec_unblind_after_prompt_grps_6percent_ttbar_with_lumi" >
+
+
+  <Input>./absolute_xsec_unblind_after_prompt_grps_6percent_ttbar_with_lumi/RooStats//absolute_xsec_unblind_after_prompt_grps_6percent_ttbar_with_lumi_SR1.xml</Input>
+
+  <Measurement Name="absolute_xsec_unblind_after_prompt_grps_6percent_ttbar_with_lumi" Lumi="1" LumiRelErr="0.1" ExportOnly="True"  >
+    <POI>Unfolding_Bin_001_mu Unfolding_Bin_002_mu Unfolding_Bin_003_mu Unfolding_Bin_004_mu Unfolding_Bin_005_mu Unfolding_Bin_006_mu Unfolding_Bin_007_mu Unfolding_Bin_008_mu Unfolding_Bin_009_mu Unfolding_Bin_010_mu</POI>  
+    <ParamSetting Const="True">Lumi</ParamSetting>
+  </Measurement> 
+
+</Combination>

@@ -1,0 +1,5 @@
+ |       | Signal Region 1 | Signal Region 2 | Validation region | 
+ | Background | 310 pm 34.5869 | 310 pm 27.8568 | 825 pm 89.7019 | 
+ | Signal | 5.2 pm 0.503362 | 5.2 pm 0.503362 | 0.52 pm 2.63535 | 
+ | Total | 315.2 pm 34.7103 | 315.2 pm 28.0099 | 825.52 pm 91.0585 | 
+ | Data 2015 | 319 | 319 | 886 | 
